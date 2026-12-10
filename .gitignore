@@ -1,0 +1,9 @@
+__pycache__/
+/build-*/
+/firmware/build/
+/firmware/build-*/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/firmware/sdkconfig*.local*
+/panel/target/
+/panel/*.wifi-key

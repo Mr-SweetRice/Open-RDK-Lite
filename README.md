@@ -1,0 +1,158 @@
+# Open-RDK Lite
+
+Kit de robótica para ESP32-S3 com um Hub Web local para modelagem e impressão 3D, programação em blocos e Lua, odometria pelos encoders, configuração do controlador e ajuste dos motores.
+
+Uma tarefa lê os encoders a 500 Hz. O controle pode operar a 100, 125, 250 ou 500 Hz. A calibração do M1 usa 250 Hz, com um ciclo de 4 ms.
+
+## Estrutura do repositório
+
+| Diretório | Responsabilidade |
+| --- | --- |
+| [web/](web/) | Hub em React, editor 3D e ponte local entre o navegador e o ESP32. |
+| [firmware/](firmware/) | Aplicação ESP-IDF com controle dos motores, comunicação e execução Lua. |
+| [panel/](panel/) | Cliente Rust de referência para protocolos USB e Wi-Fi. |
+| [examples/](examples/) | Integração em Python com o SDK do Open-RDK. |
+| [docs/](docs/) | [Arquitetura](docs/arquitetura.md) e [medições de bancada](docs/relatorio-recursos.md). |
+
+## Abrir o Hub
+
+Com Node.js 20.11 ou superior e npm, execute na raiz do projeto.
+
+```powershell
+npm --prefix web ci
+npm --prefix web run build
+npm --prefix web run preview -- --port 5194 --strictPort
+```
+
+Abra `http://127.0.0.1:5194/` no Chrome ou Edge. Para configurar uma placa nova, abra **Controlador**, conecte pelo USB, salve a rede WPA2 de 2,4 GHz e use **Vincular ao Hub por USB**. A ponte guarda a chave em `web/.rdk-device-key`, fora do Git. Para modelar ou editar blocos e Lua offline, abra o arquivo gerado `web/dist/index.html`. [Guia do Hub](web/README.md)
+
+Abra **Ajuste de motores** para calibrar pulsos por volta, ajustar os PIDs de velocidade e posição, filtro, zona morta, polaridades e limite de PWM. **Aplicar** altera o perfil ativo e **Gravar na placa** persiste esse perfil. Escolha o motor, o modo RPM, posição ou PWM e acompanhe a referência e a medição no gráfico. **Parar** e **Esc** encerram o ensaio. O firmware encerra um ensaio sem consultas em cerca de 500 ms. A página oferece Wi-Fi ou USB, um motor por ensaio, leitura das contagens e console de bancada.
+
+O M1 tem um perfil individual de PID e filtro. A referência aceita vai até ±750 RPM e a aproximação do teto usa referência interna de até 725 RPM para dar margem à correção de velocidade. No console, `TUNE M1` lê os ganhos e o filtro, `SYS RATE` lê a frequência do controle e da medição e `SYS CONTROL` informa o período e os contadores do controle.
+
+## Programar em blocos ou Lua
+
+1. Configure os canais e os lados das rodas em **Modelagem 3D → Motores**. O Hub usa os diâmetros e a distância entre os centros das rodas para converter avanço e giro.
+2. Monte o programa abaixo de **Ao iniciar**. **Executar** gera Lua e envia o texto ao ESP32. A aba **Código Lua** permite editar, gerar novamente dos blocos ou escrever outro programa. Os blocos de repetição e chamadas de funções são expandidos na geração do Lua.
+3. Em **Programas na memória do ESP32**, atualize a lista, escolha um espaço, dê um nome e grave. **Carregar** abre uma cópia no editor. **Executar salvo** pede ao firmware que execute o conteúdo do espaço selecionado. A flash oferece oito espaços de até 16 KiB por programa e mantém os textos após reiniciar.
+4. **Parar** interrompe o Lua e aguarda o PWM zerar. A perda da sessão Wi-Fi cancela o programa. A trajetória continua pelos encoders enquanto **Programação** estiver aberta. **Reiniciar pista** redefine a origem da odometria.
+
+### API Lua do robô
+
+```lua
+-- Distância entre os centros das rodas em cm, seguida dos diâmetros M1 a M4.
+-- Positivo: esquerda. Negativo: direita. Zero: fora da tração.
+robo.configurar(11.24, 3.2, 0, 0, -3.2)
+robo.avancar(10, 80)  -- cm e RPM; distância negativa recua
+robo.girar(45, 80)   -- graus e RPM; ângulo positivo vira à direita
+local graus, rpm, contagens = robo.encoder(1)
+if math.abs(graus) > 0 then
+  robo.luz(0, 24, 0)
+end
+robo.esperar(0.25)
+```
+
+- `robo.motor_rpm(motor, rpm, segundos)` e `robo.motor_pwm(motor, pwm, segundos)` acionam um canal pelo tempo informado. RPM pode ir de −750 a −50 ou de 50 a 750. PWM aceita inteiros de −100 a 100. A duração fica entre 0,1 e 10 s.
+- `robo.motor_angulo(motor, graus)`, `robo.motor_incremento(motor, graus)` e `robo.motor_cm(motor, cm)` executam movimentos por posição absoluta, relativa ou distância relativa de uma roda.
+- `robo.lote{[1]={"rpm", 80, 0.5}, [4]={"rpm", 80, 0.5}}` inicia os canais juntos e aguarda a conclusão. Os modos são `rpm`, `pwm`, `angulo`, `incremento` e `cm`. Lotes sucessivos esperam o anterior concluir.
+- `robo.encoder(motor)` devolve graus, RPM e contagem assinada. `robo.luz(r, g, b)` recebe canais RGB de 0 a 255. `robo.esperar(segundos)` aceita até 60 s por chamada.
+- A VM usa Lua 5.4.9 e recebe código-fonte. Estão disponíveis operações básicas, `math`, `table`, `string` e `utf8`. O ambiente da placa não expõe arquivos, processos, rede, módulos externos nem depurador Lua. O tempo total de execução é limitado a 180 s.
+
+## Compilar e gravar
+
+Com o ESP-IDF 5.3 ativo, selecione a interface do controlador em **Open-RDK Lite** no `menuconfig`. A ponte CH343 opera a 512000 baud. Substitua `COM33` pela porta da sua placa no Windows. A primeira atualização para Lua grava também a tabela de partições e preserva a posição da NVS de rede e calibração.
+
+```powershell
+idf.py -C firmware menuconfig
+idf.py -C firmware build
+idf.py -C firmware -p COM33 flash
+```
+
+## Validação local
+
+Os testes de interface usam o Chrome e o HTML produzido por `npm --prefix web run build`.
+
+```powershell
+npm --prefix web test
+npm --prefix web run test:bridge
+npm --prefix web run test:ui
+cargo test --manifest-path panel/Cargo.toml --locked
+```
+
+Os testes que exigem a placa física são opcionais. [Ensaios com o robô](web/README.md#executar-lua-no-robô-via-wi-fi)
+
+## Interface Open-RDK
+
+A placa se identifica como `traction_module` (0x11). O exemplo em `examples/demo.py` usa o SDK para consultar os encoders e a IMU. Com `--motor`, também faz um ensaio de meio segundo. [Open-RDK](https://github.com/Mr-SweetRice/Open-RDK) · [Exemplo em Python](examples/demo.py)
+
+## Pinout de referência
+
+A pinagem do firmware usa a **ESP32-S3-DevKitC-1 v1.1** como referência. Para a
+DevKitC-1 v1.0, configure o RGB no GPIO48. Confira a identificação de outra
+placa antes de ligar. [Guia da Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html)
+
+| Dispositivo | Sinal | GPIO do ESP32-S3 |
+| --- | --- | --- |
+| DRV8833 1, ponte A (M1) | AIN1 / AIN2 | 4 / 5 |
+| DRV8833 1, ponte B (M2) | BIN1 / BIN2 | 6 / 7 |
+| DRV8833 2, ponte A (M3) | AIN1 / AIN2 | 8 / 9 |
+| DRV8833 2, ponte B (M4) | BIN1 / BIN2 | 14 / 15 |
+| Encoder M1 | A / B | 12 / 13 |
+| Encoder M2 | A / B | 10 / 11 |
+| Encoder M3 | A / B | 16 / 17 |
+| Encoder M4 | A / B | 18 / 21 |
+| Ambos os DRV8833 | nSLEEP | 47 |
+| MPU6050 | SDA / SCL | 1 / 2 |
+| LED integrado | Dados WS2812, ordem GRB | 38 na v1.1 ou 48 na v1.0 |
+| USB nativa | D− / D+ | 19 / 20 |
+| Ponte USB-UART | TX0 / RX0 no ESP32-S3 | 43 / 44 |
+
+Ligue cada motor aos terminais OUT da ponte correspondente. O VM dos
+DRV8833 recebe a fonte dos motores, dentro de 2,7 a 10,8 V e compatível
+com a tensão e corrente de partida dos motores. Use GND comum. Em módulos
+com nSLEEP exposto e sem pull-up, ligue um resistor de 10 kΩ do sinal ao
+GND para mantê-lo baixo durante o reset. Confira o circuito de nSLEEP do
+módulo antes de ligar o GPIO47. [Datasheet do DRV8833](https://www.ti.com/lit/ds/symlink/drv8833.pdf)
+
+Mantenha A/B, SDA e SCL em nível lógico de 3,3 V. Saídas A/B de coletor
+aberto precisam de pull-ups para 3,3 V. Use adaptação de nível para sinais
+A/B de 5 V. O firmware detecta o MPU6050 em 0x68 ou 0x69.
+
+### Sensor de tensão da bateria (CH343)
+
+Use o módulo passivo de 25 V com divisor interno de **30 kΩ / 7,5 kΩ**.
+Confirme os resistores antes de ligar. O GPIO19 é usado como ADC apenas na
+variante **USB-to-UART bridge**. Deixe o conector USB nativo desconectado
+enquanto usar o sensor, pois nele GPIO19 é D−.
+
+```text
+Bateria +  -> borne VCC/+ do módulo
+Bateria -  -> borne GND/- do módulo e GND do ESP32-S3
+Saída S    -> resistor 10 kΩ -> nó ADC -> GPIO19
+Nó ADC     -> resistor 10 kΩ -> GND
+```
+
+O divisor completo tem escala nominal 13:1. A 25 V na entrada, o GPIO recebe
+cerca de 1,92 V. O terceiro pino do módulo, se marcado '+', fica livre nessa
+ligação passiva. Nunca ligue a bateria diretamente ao ADC. Este circuito mede
+a tensão da bateria. A alimentação VM do DRV8833 precisa respeitar 10,8 V.
+
+O painel mostra a tensão em volts. No console, `GET BATTERY` retorna
+`BAT,<milivolts>` ou `BAT,-1` quando a leitura está indisponível. Confira a
+leitura com um multímetro na primeira montagem.
+
+### Movimentos do Hub
+
+`DEMO INFO` informa a versão do protocolo. `DEMO MOVE id m1 m2 ticks1 ticks2
+pwm1 pwm2` inicia um alvo relativo para dois encoders e aceita direções
+independentes para os sinais e as pontes. A resposta `OK` confirma o
+recebimento. O controlador informa a conclusão por `DEMO POLL id` em
+`D1,id,estado,c1,c2,c3,c4`. Considere um movimento concluído só quando
+receber `DONE`. O ESP32 desliga cada canal ao alcançar o alvo e espera
+estabilização dos encoders antes de confirmar. Sem progresso, por sentido
+incompatível ou por perda de comunicação, zera as duas saídas. `TUNE STOP`
+interrompe o movimento.
+
+## Licença
+
+O código e a documentação originais do Open-RDK Lite usam Apache 2.0, a mesma licença do Open-RDK. O runtime Lua e os modelos de referência de terceiros conservam seus próprios termos. [Licença Apache 2.0](LICENSE) · [Créditos e avisos](NOTICE)

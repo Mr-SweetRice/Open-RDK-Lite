@@ -1,0 +1,12 @@
+[package]
+name = "open-rdk-tuner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+egui_plot = "0.31.0"
+serialport = "4.10"
+
+[profile.dev]
+debug = 0

@@ -1,0 +1,4 @@
+{
+  "wheelCm": 3.2,
+  "driveRpm": { "default": 80, "min": 30, "max": 750 }
+}

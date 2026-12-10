@@ -1,0 +1,16 @@
+Open-RDK Lite
+Copyright 2026 Henrique Scander Coelho
+
+The Lua runtime in firmware/components/lua is distributed under its own license.
+Copyright (C) 1994-2026 Lua.org, PUC-Rio.
+See firmware/components/lua/doc/readme.html#license.
+
+The visual CAD assemblies include StickyMAX wheel references by RoboCore Engenharia.
+The Apache 2.0 license for Open-RDK Lite covers its original code and documentation.
+Third-party CAD references remain subject to their respective terms.
+
+RoboCore StickyMAX CAD references
+https://grabcad.com/library/stickymax-silicone-wheel-32mm-v1-1-1
+https://grabcad.com/library/stickymax-silicone-wheel-22mm-v1-0-1
+https://www.robocore.net/roda/roda-stickymax-s20-32mm
+https://www.robocore.net/roda/cubo-roda-stickymax-22mm

@@ -1,0 +1,40 @@
+menu "Open-RDK Lite"
+
+    choice RDK_SERIAL_TRANSPORT
+        prompt "USB connection to the Open-RDK service"
+        default RDK_NATIVE_USB
+
+        config RDK_NATIVE_USB
+            bool "Native USB Serial/JTAG"
+
+        config RDK_UART_BRIDGE
+            bool "USB-to-UART bridge (UART0, 512000 baud)"
+    endchoice
+
+    config RDK_RGB_GPIO
+        int "Addressable RGB LED GPIO (-1 disables the LED)"
+        range -1 48
+        default 38
+        help
+            Use GPIO38 for DevKitC-1 v1.1 or GPIO48 for earlier revisions.
+            With the default board wiring, GPIO39 through GPIO42 can also be
+            used for an external pixel if the corresponding JTAG pins are free.
+
+    config RDK_M1_COUNTS_PER_REV
+        int "M1 quadrature counts per output shaft revolution (0 if unknown)"
+        range 0 1000000
+        default 0
+
+    config RDK_WIFI_SSID
+        string "Wi-Fi station SSID (empty disables Wi-Fi)"
+        default ""
+
+    config RDK_WIFI_PASSWORD
+        string "Wi-Fi station password"
+        default ""
+
+    config RDK_WIFI_TOKEN
+        string "Local TCP control key (16 to 64 ASCII characters)"
+        default ""
+
+endmenu
