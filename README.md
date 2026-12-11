@@ -1,6 +1,6 @@
 # Open-RDK Lite
 
-Kit de robótica para ESP32-S3 com um Hub Web local para modelagem e impressão 3D, programação em blocos e Lua, odometria pelos encoders, configuração do controlador e ajuste dos motores.
+Kit de robótica para com controlador baseado no ESP32-S3 com um programa completo Web local para modelagem e programação de robôs em blocos e Lua,  configuração do controlador e ajuste dos motores.
 
 Uma tarefa lê os encoders a 500 Hz. O controle pode operar a 100, 125, 250 ou 500 Hz. A calibração do M1 usa 250 Hz, com um ciclo de 4 ms.
 
