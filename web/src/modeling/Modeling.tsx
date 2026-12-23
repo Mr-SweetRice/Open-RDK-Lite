@@ -58,6 +58,7 @@ import type { Pose } from "./orientation";
 import { isModule } from "./traction";
 import { useModelTimelapse } from "./modelTimelapse";
 import { modelWheels, modelDrive, type ModelDrive } from "./modelDrive";
+import { wheelOptionsCm } from "../../shared/robotGeometry.json";
 const noMarks = new Set<string>();
 function restore() {
   try {
@@ -574,7 +575,7 @@ export function Modeling({
                     o lado da roda olhando na direção de avanço.
                   </p>
                   <div className="model-motor-list">
-                    {wheels.map(({ id, block }, index) => {
+                    {wheels.map(({ id, block, diameterCm }, index) => {
                       const motor = block.motor;
                       const name = `Roda ${index + 1}`;
                       return (
@@ -605,6 +606,7 @@ export function Modeling({
                                   block.position,
                                   channel
                                     ? {
+                                        ...motor,
                                         channel,
                                         side: motor?.side ?? "auxiliary",
                                       }
@@ -646,6 +648,27 @@ export function Modeling({
                               <option value="auxiliary">Auxiliar</option>
                               <option value="left">Esquerda</option>
                               <option value="right">Direita</option>
+                            </select>
+                          </label>
+                          <label>
+                            Diâmetro
+                            <select
+                              aria-label={`Diâmetro da roda ${index + 1}`}
+                              disabled={!motor}
+                              value={diameterCm}
+                              onChange={(event) => {
+                                if (motor)
+                                  assignMotor(block.position, {
+                                    ...motor,
+                                    diameterCm: Number(event.target.value),
+                                  });
+                              }}
+                            >
+                              {wheelOptionsCm.map((cm) => (
+                                <option key={cm} value={cm}>
+                                  {cm * 10} mm
+                                </option>
+                              ))}
                             </select>
                           </label>
                         </fieldset>

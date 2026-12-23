@@ -30,6 +30,7 @@ typedef struct {
     size_t heap, peak;
     int64_t deadline, last_yield;
     float track, wheel[4];
+    unsigned angle_motors;
 } runtime_t;
 
 static const char *const states[] = {"IDLE", "RUN", "DONE", "FAIL", "STOP"};
@@ -81,6 +82,7 @@ static void checkpoint(lua_State *L)
     if (now >= rt->deadline) luaL_error(L, "Tempo limite de 180 s excedido");
     if (now - rt->last_yield >= 3000) {
         rt->last_yield = now;
+        if (rt->angle_motors) rdk_execution_keep_angles();
         vTaskDelay(1);
     }
 }
@@ -108,15 +110,57 @@ static int integer(lua_State *L, int arg, int lo, int hi)
 static void run_axes(lua_State *L, int op, const rdk_lua_axes_t *axes)
 {
     checkpoint(L);
+    runtime_t *rt = context(L);
+    if (rt->angle_motors) {
+        rt->angle_motors = 0;
+        rdk_execution_stop();
+    }
+    // The motor coordinator can still have a sample from before the stop.
+    const int64_t deadline = esp_timer_get_time() + 100000;
+    while (!rdk_execution_idle() && esp_timer_get_time() < deadline) {
+        checkpoint(L);
+        vTaskDelay(1);
+    }
+    checkpoint(L);
     if (!rdk_execution_begin(op, axes)) luaL_error(L, "Controle de motores ocupado");
     char error[112];
     for (;;) {
         checkpoint(L);
         const int result = rdk_execution_result(error, sizeof(error));
-        if (result > 0) return;
+        if (result > 0) {
+            for (unsigned i = 0; i < RDK_LUA_AXES; ++i) {
+                if (axes->modes[i] > 0 && axes->stops[i] != RDK_STOP_COAST)
+                    rt->angle_motors |= 1u << i;
+            }
+            return;
+        }
         if (result < 0) luaL_error(L, "%s", error);
         vTaskDelay(pdMS_TO_TICKS(10));
     }
+}
+
+static int set_angle(lua_State *L)
+{
+    const unsigned motor = integer(L, 1, 1, 4) - 1;
+    const float target = number(L, 2, -36000, 36000);
+    checkpoint(L);
+    const char *reply = rdk_execution_set_angle(motor, target, true);
+    if (strcmp(reply, "OK")) return luaL_error(L, "Falha ao definir ângulo: %s", reply);
+    context(L)->angle_motors |= 1u << motor;
+    return 0;
+}
+
+static int disable_position(lua_State *L)
+{
+    const unsigned motor = integer(L, 1, 1, 4) - 1;
+    checkpoint(L);
+    runtime_t *rt = context(L);
+    if (rt->angle_motors & (1u << motor)) {
+        const char *reply = rdk_execution_set_angle(motor, 0, false);
+        if (strcmp(reply, "OK")) return luaL_error(L, "Falha ao desabilitar posição: %s", reply);
+        rt->angle_motors &= ~(1u << motor);
+    }
+    return 0;
 }
 
 static int configure(lua_State *L)
@@ -131,11 +175,18 @@ static int configure(lua_State *L)
     return 0;
 }
 
+static rdk_stop_t stop_mode(lua_State *L, int arg)
+{
+    static const char *const options[] = {"livre", "freio", "reter", NULL};
+    return (rdk_stop_t)luaL_checkoption(L, arg, "livre", options);
+}
+
 static int drive(lua_State *L, bool turn)
 {
     const runtime_t *rt = context(L);
     float distance = number(L, 1, turn ? -360 : -150, turn ? 360 : 150);
     const float rpm = lua_isnoneornil(L, 2) ? 80 : number(L, 2, 30, 750);
+    const rdk_stop_t stop = stop_mode(L, 3);
     if (turn) {
         if (rt->track < 1) return luaL_error(L, "Configure a distância entre as rodas");
         distance *= (float)M_PI * rt->track / 360;
@@ -159,6 +210,7 @@ static int drive(lua_State *L, bool turn)
         axes.modes[i] = MODE_ANGLE;
         axes.targets[i] = distance * (turn && wheel < 0 ? -360 : 360) / ((float)M_PI * diameter);
         axes.durations[i] = rpm * smallest / diameter;
+        axes.stops[i] = stop;
     }
     run_axes(L, RDK_LUA_DRIVE, &axes);
     return 0;
@@ -182,7 +234,7 @@ static void motor_entry(lua_State *L, rdk_lua_axes_t *axes, int motor, int mode,
         break;
     case 5: {  // Distância individual em centímetros.
         const float wheel = fabsf(context(L)->wheel[motor]);
-        target = number(L, value, -150, 150) * 360 / (M_PI * (wheel ? wheel : 3.2));
+        target = number(L, value, -150, 150) * 360 / (M_PI * (wheel ? wheel : 2.2));
         mode = MODE_RELATIVE;
         break;
     }
@@ -192,6 +244,7 @@ static void motor_entry(lua_State *L, rdk_lua_axes_t *axes, int motor, int mode,
     axes->modes[motor] = mode;
     axes->targets[motor] = target;
     axes->durations[motor] = seconds;
+    axes->stops[motor] = stop_mode(L, value + 1 + (mode == MODE_RPM || mode == MODE_PWM));
 }
 
 static int single_motor(lua_State *L)
@@ -212,12 +265,12 @@ static int batch(lua_State *L)
     for (int i = 0; i < 4; ++i) {
         if (lua_rawgeti(L, 1, i + 1) != LUA_TNIL) {
             if (!lua_istable(L, -1)) return luaL_error(L, "Lote inválido no motor %d", i + 1);
-            for (int j = 1; j <= 3; ++j) lua_rawgeti(L, -j, j);
-            const int value = lua_gettop(L) - 1;
+            for (int j = 1; j <= 4; ++j) lua_rawgeti(L, -j, j);
+            const int value = lua_gettop(L) - 2;
             const int mode = luaL_checkoption(L, value - 1, NULL, names) + 1;
             motor_entry(L, &axes, i, mode, value);
             used = true;
-            lua_pop(L, 3);
+            lua_pop(L, 4);
         }
         lua_pop(L, 1);
     }
@@ -281,7 +334,8 @@ static int prepare_and_run(lua_State *L)
     }
     const luaL_Reg robot[] = {{"configurar", configure}, {"avancar", advance}, {"girar", turn},
         {"esperar", wait_seconds}, {"luz", light}, {"encoder", encoder}, {"marcar", progress},
-        {"lote", batch}, {NULL, NULL}};
+        {"lote", batch}, {"definir_angulo", set_angle},
+        {"desabilitar_posicao", disable_position}, {NULL, NULL}};
     luaL_newlib(L, robot);
     const char *const motors[] = {"motor_rpm", "motor_angulo", "motor_pwm", "motor_incremento", "motor_cm"};
     for (int i = 0; i < 5; ++i) {

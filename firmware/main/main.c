@@ -29,7 +29,7 @@ _Static_assert((configTICK_RATE_HZ * ENCODER_PERIOD_MS) % 1000 == 0,
 static const int64_t link_timeout_us = 1500000;
 static const int64_t tune_timeout_us = 500000;
 
-typedef enum { IDLE, SPEED, POSITION, RAW, DRIVE, AXES } mode_tune_t;
+typedef enum { IDLE, SPEED, POSITION, RAW, DRIVE, AXES, BRAKE } mode_tune_t;
 
 typedef struct {
     int64_t count[MOTOR_COUNT], encoder[MOTOR_COUNT];
@@ -70,8 +70,10 @@ typedef struct {
 typedef struct {
     mode_tune_t mode;
     float target, rpm_limit;
+    int64_t speed_end_us;
     uint32_t generation;
     uint32_t group;
+    bool track_position;
 } axis_command_t;
 
 typedef struct {
@@ -103,6 +105,7 @@ static tuning_config_t config = {
 static nvs_handle_t tuning_store;
 static bool storage_ready;
 static m1_profile_t m1_profile;
+static motor_model_t motor_models[MOTOR_COUNT];
 static int control_period_ms = ENCODER_PERIOD_MS;
 
 static bool valid_control_rate(int hz)
@@ -134,6 +137,13 @@ static void load_config(void)
     if (nvs_get_blob(tuning_store, "pid_m1", &saved_m1, &profile_len) == ESP_OK &&
         profile_len == sizeof(saved_m1) && valid_m1_profile(&saved_m1))
         m1_profile = saved_m1;
+    motor_model_t saved_models[MOTOR_COUNT];
+    size_t models_len = sizeof(saved_models);
+    if (nvs_get_blob(tuning_store, "motor_model1", saved_models, &models_len) == ESP_OK &&
+        models_len == sizeof(saved_models)) {
+        for (unsigned i = 0; i < MOTOR_COUNT; ++i)
+            if (tuning_model_valid(&saved_models[i])) motor_models[i] = saved_models[i];
+    }
     tuning_config_t saved = {0};
     size_t len = sizeof(saved);
     if (nvs_get_blob(tuning_store, "config4", &saved, &len) == ESP_OK &&
@@ -247,6 +257,7 @@ typedef struct {
     const motion_state_t *request;
     const tuning_config_t *settings;
     const m1_profile_t *m1;
+    const motor_model_t *models;
     motor_sample_t *sample;
     int drive_pwm[MOTOR_COUNT];
     float axis_goal[MOTOR_COUNT];
@@ -320,7 +331,10 @@ static float axis_position_tolerance(int cpr, bool rpm_position)
 {
     // A loaded gearmotor can stop several encoder counts from the target.
     const float minimum = rpm_position ? 6 : 2;
-    return cpr > 0 ? fmaxf(minimum, 720.0f / cpr) : minimum;
+    if (cpr <= 0) return minimum;
+    // Targets may fall between encoder counts. Allow the half-count uncertainty
+    // when deciding whether to keep correcting a settled angular move.
+    return fmaxf(minimum + (rpm_position ? 0 : 180.0f / cpr), 720.0f / cpr);
 }
 
 static float brake_release_tolerance(int cpr)
@@ -335,6 +349,8 @@ static void motor_task(void *arg)
     pid_state_t pid = {0};
     uint32_t generation = 0, axis_generation = 0;
     float stopped_time = 0, travel_rpm = 0;
+    position_reference_t position_ref = {0};
+    position_reference_t observer = {0};
     int previous_direction = 0;
     bool braking = false, holding_target = false;
     while (true) {
@@ -342,6 +358,7 @@ static void motor_task(void *arg)
         const motor_tick_t *tick = context->tick;
         const motion_state_t *request = tick->request;
         const tuning_config_t *settings = tick->settings;
+        const motor_model_t *model = &tick->models[motor];
         const bool custom_m1 = motor == 0 && tick->m1->enabled;
         const pid_gains_t *speed_gains = custom_m1 ? &tick->m1->speed : &settings->speed;
         const pid_gains_t *position_gains = custom_m1 ? &tick->m1->position : &settings->position;
@@ -354,6 +371,8 @@ static void motor_task(void *arg)
             pid = (pid_state_t){0};
             stopped_time = 0;
             travel_rpm = 0;
+            position_ref = (position_reference_t){.degrees = sample->degrees[motor]};
+            observer = (position_reference_t){sample->degrees[motor], sample->rpm[motor]};
             holding_target = false;
             previous_direction = 0;
         }
@@ -377,18 +396,21 @@ static void motor_task(void *arg)
         const bool rpm_position = batch_position && axis.rpm_limit > 0;
         const bool m1_position = custom_m1 && mode == POSITION && !rpm_position;
         const int position_limit = settings->pwm_limit;
-        bool brake = false;
+        bool brake = mode == BRAKE;
+        bool modelled_motion = false;
         if (!rpm_position && !m1_position) holding_target = false;
         if ((mode == SPEED || mode == POSITION) && settings->counts_per_rev &&
             tick->dt > 0 && tick->dt <= 0.1f) {
+            const float rpm = tuning_observe_rpm(&observer, model, sample->degrees[motor],
+                                                  sample->rpm[motor], sample->power[motor], tick->dt);
             if (rpm_position) {
                 const float error = target - sample->degrees[motor];
-                const float rpm = sample->rpm[motor];
                 const float tolerance = axis_position_tolerance(settings->counts_per_rev, true);
                 const float rpm_limit = motor == 0 ? fminf(axis.rpm_limit, M1_RPM_CRUISE_LIMIT) :
                     axis.rpm_limit;
                 const float requested = tuning_travel_rpm(
                     error, rpm_limit, tick->axis_rpm_scale[motor], tolerance);
+                const float old_rpm = travel_rpm;
                 if (requested * travel_rpm < 0) travel_rpm = 0;
                 // Ramp up from rest without delaying deceleration near the target.
                 const float acceleration_rpm_s = 240;
@@ -408,27 +430,37 @@ static void motor_task(void *arg)
                     pid = (pid_state_t){0};
                     travel_rpm = 0;
                 } else {
+                    const float feedforward = tuning_feedforward(model, travel_rpm,
+                        (travel_rpm - old_rpm) / tick->dt);
+                    modelled_motion = model->pwm_per_rpm_s > 0;
                     power = (int)lroundf(tuning_pid(&pid, speed_gains, travel_rpm, rpm,
-                                                   tick->dt, (float)position_limit, 0));
+                                                   tick->dt, (float)position_limit, 0, feedforward));
                     if (power * travel_rpm < 0) power = 0;
                 }
             } else {
                 const bool speed = mode == SPEED;
-                const float actual = speed ? sample->rpm[motor] : sample->degrees[motor];
+                const float actual = speed ? rpm : sample->degrees[motor];
                 float goal = !speed && request->mode == AXES ? tick->axis_goal[motor] : target;
-                if (speed && motor == 0) {
-                    const float limited = copysignf(fminf(fabsf(target), M1_RPM_CRUISE_LIMIT), target);
-                    if (fabsf(limited) > 700) {
-                        const float error = limited - travel_rpm;
-                        travel_rpm += copysignf(fminf(fabsf(error), 1600 * tick->dt), error);
-                    } else {
-                        travel_rpm = limited;
-                    }
+                float reference_rpm = 0, old_rpm = 0;
+                if (speed) {
+                    const float limit = motor == 0 ? M1_RPM_CRUISE_LIMIT : fabsf(target);
+                    const float limited = copysignf(fminf(fabsf(target), limit), target);
+                    const float remaining = request->mode == AXES && axis.speed_end_us ?
+                        fmaxf(0, (axis.speed_end_us - sample->time_us) / 1000000.0f) : -1;
+                    old_rpm = travel_rpm;
+                    travel_rpm = tuning_speed_reference(travel_rpm, limited, remaining, tick->dt);
                     goal = travel_rpm;
+                    reference_rpm = travel_rpm;
+                } else if (!(request->mode == AXES && axis.track_position)) {
+                    old_rpm = position_ref.rpm;
+                    tuning_position_reference(&position_ref, goal, tick->dt);
+                    goal = position_ref.degrees;
+                    reference_rpm = position_ref.rpm;
                 }
                 const int direction = tick->axis_direction[motor];
                 const float tolerance = axis_position_tolerance(settings->counts_per_rev, false);
-                if (m1_position && !direction) {
+                const bool final_position = !speed && !direction && goal == target;
+                if (m1_position && final_position) {
                     const float holding_tolerance = fmaxf(1.5f, 720.0f / settings->counts_per_rev);
                     const float hysteresis = holding_tolerance + 360.0f / settings->counts_per_rev;
                     const float release_tolerance = batch_position ? fminf(hysteresis, tolerance) : hysteresis;
@@ -436,16 +468,27 @@ static void motor_task(void *arg)
                     holding_target = holding_target ? error <= release_tolerance :
                         error <= holding_tolerance && fabsf(sample->rpm[motor]) <= 8;
                     brake = holding_target;
+                } else if (batch_position && final_position) {
+                    brake = fabsf(goal - actual) <= tolerance;
+                } else {
+                    holding_target = false;
                 }
                 if (brake || (direction && (goal - actual) * direction <= 0) ||
-                    (batch_position && !direction && fabsf(goal - actual) <= tolerance)) {
+                    (batch_position && final_position && fabsf(goal - actual) <= tolerance)) {
                     pid = (pid_state_t){0};
                 } else {
-                    const float output = !speed && custom_m1
-                        ? tuning_pid_damped(&pid, position_gains, goal - actual, 6 * sample->rpm[motor],
-                                            tick->dt, (float)position_limit, settings->position_integral_window)
-                        : tuning_pid(&pid, speed ? speed_gains : position_gains, goal, actual,
-                                     tick->dt, (float)position_limit, speed ? 0 : settings->position_integral_window);
+                    modelled_motion = model->pwm_per_rpm_s > 0 && (speed || fabsf(reference_rpm) >= 12);
+                    const float feedforward = modelled_motion ? tuning_feedforward(model, reference_rpm,
+                        (reference_rpm - old_rpm) / tick->dt) : 0;
+                    // Static friction can hold the rotor despite applied PWM. Use the encoder
+                    // directly for low-speed angle corrections so predicted motion cannot cancel them.
+                    const float position_rpm = fabsf(reference_rpm) >= 12 && fabsf(sample->rpm[motor]) >= 5 ?
+                        rpm : sample->rpm[motor];
+                    const float output = speed ?
+                        tuning_pid(&pid, speed_gains, goal, actual, tick->dt, (float)position_limit, 0, feedforward) :
+                        tuning_pid_damped(&pid, position_gains, goal - actual,
+                                          6 * (position_rpm - reference_rpm), tick->dt,
+                                          (float)position_limit, settings->position_integral_window, feedforward);
                     power = (int)lroundf(output);
                     if (direction && power * direction < 0) power = 0;
                 }
@@ -454,7 +497,7 @@ static void motor_task(void *arg)
         // Keep cruise output proportional to the speed PID. Final encoder
         // corrections need dead-zone compensation to overcome static friction.
         const bool rpm_trim = rpm_position && fabsf(target - sample->degrees[motor]) < 16;
-        if (power && mode != SPEED && (!rpm_position || rpm_trim)) {
+        if (power && !modelled_motion && mode != SPEED && (!rpm_position || rpm_trim)) {
             const int limit = mode == POSITION ? position_limit : mode == DRIVE ? 70 : 100;
             const int minimum = settings->dead_zone[motor] < limit ? settings->dead_zone[motor] : limit;
             const int magnitude = minimum + (abs(power) * (limit - minimum) + limit / 2) / limit;
@@ -609,6 +652,8 @@ static void control_task(void *arg)
         const motion_state_t request = motion;
         const tuning_config_t settings = config;
         const m1_profile_t profile = m1_profile;
+        motor_model_t models[MOTOR_COUNT];
+        memcpy(models, motor_models, sizeof(models));
         portEXIT_CRITICAL(&motion_lock);
 
         const uint32_t interval_us = (uint32_t)(now - last_us);
@@ -631,7 +676,7 @@ static void control_task(void *arg)
         memcpy(sample.degrees, frame.degrees, sizeof(sample.degrees));
         memcpy(sample.rpm, frame.rpm, sizeof(sample.rpm));
         sample.m1_guard_rpm = frame.m1_guard_rpm;
-        tick = (motor_tick_t){.request = &request, .settings = &settings, .m1 = &profile,
+        tick = (motor_tick_t){.request = &request, .settings = &settings, .m1 = &profile, .models = models,
                               .sample = &sample, .dt = dt};
         if (request.mode == AXES) synchronize_axes(&synchronization, &tick);
         const drive_status_t result = request.mode == DRIVE ?
@@ -708,6 +753,8 @@ static const char *handle_tuning(const char *command, char *response, size_t len
     const tuning_config_t settings = config;
     const m1_profile_t profile = m1_profile;
     const int period = control_period_ms;
+    motor_model_t models[MOTOR_COUNT];
+    memcpy(models, motor_models, sizeof(models));
     const bool driving = motion.mode == DRIVE || motion.mode == AXES;
     bool idle = motion.mode == IDLE;
     portEXIT_CRITICAL(&motion_lock);
@@ -777,6 +824,26 @@ static const char *handle_tuning(const char *command, char *response, size_t len
         portEXIT_CRITICAL(&motion_lock);
         return "OK";
     }
+    if (!strncmp(command, "MODEL ", 6)) {
+        float v[6];
+        if (parse_values(command + 6, v, 1) && whole_in_range(v[0], 1, MOTOR_COUNT)) {
+            const unsigned motor = (unsigned)v[0] - 1;
+            const motor_model_t model = models[motor];
+            snprintf(response, len, "MODEL,%u,%.6g,%.6g,%.6g,%.6g,%.6g", motor + 1,
+                     model.static_pwm[0], model.static_pwm[1], model.pwm_per_rpm[0],
+                     model.pwm_per_rpm[1], model.pwm_per_rpm_s);
+            return response;
+        }
+        if (!idle) return "ERR BUSY";
+        if (!parse_values(command + 6, v, 6) || !whole_in_range(v[0], 1, MOTOR_COUNT)) return "ERR CFG";
+        const motor_model_t model = {{v[1], v[2]}, {v[3], v[4]}, v[5]};
+        if (!tuning_model_valid(&model)) return "ERR CFG";
+        portENTER_CRITICAL(&motion_lock);
+        motor_models[(unsigned)v[0] - 1] = model;
+        ++motion.generation;
+        portEXIT_CRITICAL(&motion_lock);
+        return "OK";
+    }
     if (!strcmp(command, "SAVE")) {
         if (!idle) {
             return "ERR BUSY";
@@ -784,6 +851,7 @@ static const char *handle_tuning(const char *command, char *response, size_t len
         return storage_ready &&
             nvs_set_blob(tuning_store, "config4", &settings, sizeof(settings)) == ESP_OK &&
             nvs_set_blob(tuning_store, "pid_m1", &profile, sizeof(profile)) == ESP_OK &&
+            nvs_set_blob(tuning_store, "motor_model1", models, sizeof(models)) == ESP_OK &&
             nvs_set_u16(tuning_store, "motor_hz", 1000 / period) == ESP_OK &&
             nvs_commit(tuning_store) == ESP_OK ? "OK" : "ERR NVS";
     }
@@ -899,7 +967,8 @@ static const char *handle_tuning(const char *command, char *response, size_t len
 }
 
 static const char *apply_axis_batch(const int modes[MOTOR_COUNT],
-                                    const float targets[MOTOR_COUNT], const float *rpm_limits)
+                                    const float targets[MOTOR_COUNT], const float *rpm_limits,
+                                    const int64_t *speed_end_us, bool track_position)
 {
     portENTER_CRITICAL(&motion_lock);
     const int64_t now = esp_timer_get_time();
@@ -929,8 +998,10 @@ static const char *apply_axis_batch(const int modes[MOTOR_COUNT],
                 *axis = (axis_command_t){
                     .mode = mode, .target = targets[i],
                     .rpm_limit = rpm_limits ? rpm_limits[i] : 0,
+                    .speed_end_us = speed_end_us ? speed_end_us[i] : 0,
                     .generation = axis->generation + 1,
                     .group = mode == POSITION ? group : 0,
+                    .track_position = mode == POSITION && track_position,
                 };
             }
             running |= axis->mode != IDLE;
@@ -986,7 +1057,7 @@ static const char *handle_demo(const char *command, char *response, size_t len)
             targets[i] = target;
         }
         if (!changes) return "ERR AXIS";
-        return apply_axis_batch(modes, targets, NULL);
+        return apply_axis_batch(modes, targets, NULL, NULL, false);
     }
     if (!strncmp(command, "AXIS ", 5)) {
         float v[3];
@@ -1177,11 +1248,13 @@ enum { PROGRAM_LIMIT = 400, P_BATCH = 1, P_DRIVE, P_WAIT, P_LIGHT, P_DRIVE_RPM }
 typedef struct {
     int op, option, modes[MOTOR_COUNT];
     float values[MOTOR_COUNT], seconds[MOTOR_COUNT];
+    rdk_stop_t stops[MOTOR_COUNT];
 } program_step_t;
 typedef struct {
     int mode, group;
     float target, rpm_limit;
     int64_t until, settled;
+    rdk_stop_t stop;
 } program_axis_t;
 typedef struct {
     const char *reason;
@@ -1191,7 +1264,7 @@ typedef struct {
 } program_failure_t;
 static struct {
     int id, count, cursor, pending_count;
-    bool running, barrier;
+    bool running, barrier, retained_output;
     const char *state;
     int64_t wait_until;
     bool loaded[PROGRAM_LIMIT];
@@ -1212,8 +1285,11 @@ static bool execution_active(void)
 
 static void program_finish(const char *state)
 {
-    const int zeros[MOTOR_COUNT] = {0};
-    update_raw(zeros);
+    if (strcmp(state, "DONE") || !program.retained_output) {
+        const int zeros[MOTOR_COUNT] = {0};
+        update_raw(zeros);
+        program.retained_output = false;
+    }
     program.running = false;
     program.state = state;
 }
@@ -1233,6 +1309,7 @@ static void program_record_failure(const char *reason, unsigned motor, float tar
 static bool program_batch(const program_step_t *step, int group, const motor_sample_t *sample, int64_t now)
 {
     int modes[MOTOR_COUNT];
+    int64_t speed_end_us[MOTOR_COUNT] = {0};
     float targets[MOTOR_COUNT], rpm_limits[MOTOR_COUNT] = {0};
     const bool rpm_drive = step->op == P_DRIVE_RPM;
     const bool drive = rpm_drive || step->op == P_DRIVE;
@@ -1247,13 +1324,18 @@ static bool program_batch(const program_step_t *step, int group, const motor_sam
         }
         modes[i] = relative ? POSITION : mode;
         targets[i] = target;
-        if (rpm_drive && mode == POSITION) {
+        if (mode == SPEED) {
+            speed_end_us[i] = now + (int64_t)(step->seconds[i] * 1000000);
+        } else if (rpm_drive && mode == POSITION) {
             rpm_limits[i] = step->seconds[i];
             const float nominal_seconds = fabsf(step->values[i]) / (6 * rpm_limits[i]);
             duration = fmaxf(duration, 4 + 2 * nominal_seconds);
+        } else if (modes[i] == POSITION) {
+            const float nominal_seconds = fabsf(target - sample->degrees[i]) / (6 * TUNING_POSITION_MAX_RPM);
+            duration = fmaxf(duration, 4 + 2 * nominal_seconds);
         }
     }
-    const char *result = apply_axis_batch(modes, targets, rpm_limits);
+    const char *result = apply_axis_batch(modes, targets, rpm_limits, speed_end_us, false);
     if (!strcmp(result, "OK")) {
         for (int i = 0; i < MOTOR_COUNT; ++i) {
             const int mode = modes[i];
@@ -1261,7 +1343,9 @@ static bool program_batch(const program_step_t *step, int group, const motor_sam
             const float seconds = mode == POSITION ? duration : step->seconds[i];
             program.axes[i] = (program_axis_t){
                 .mode = mode, .group = group, .target = targets[i],
-                .rpm_limit = rpm_limits[i], .until = now + (int64_t)(seconds * 1000000),
+                .rpm_limit = rpm_limits[i],
+                .until = mode == SPEED ? speed_end_us[i] : now + (int64_t)(seconds * 1000000),
+                .stop = step->stops[i],
             };
         }
         return true;
@@ -1322,7 +1406,8 @@ static void program_tick(int64_t now)
             return;
         }
     }
-    program_step_t stop = {.op = P_BATCH};
+    int stop_modes[MOTOR_COUNT] = {-1, -1, -1, -1};
+    float stop_targets[MOTOR_COUNT] = {0};
     bool stopping = false;
     for (int i = 0; i < MOTOR_COUNT; ++i) {
         const program_axis_t axis = program.axes[i];
@@ -1335,10 +1420,26 @@ static void program_tick(int64_t now)
                     !program_axis_settled(&peer, now)) done = false;
             }
         }
-        stop.modes[i] = done ? IDLE : -1;
-        stopping |= done;
+        if (!done) continue;
+        stop_modes[i] = axis.stop == RDK_STOP_BRAKE ? BRAKE :
+            axis.stop == RDK_STOP_HOLD ? POSITION : IDLE;
+        if (axis.stop == RDK_STOP_HOLD)
+            stop_targets[i] = axis.mode == POSITION ? axis.target : sample.degrees[i];
+        stopping = true;
     }
-    if (stopping && !program_batch(&stop, -1, &sample, now)) { program_finish("FAIL"); return; }
+    if (stopping) {
+        const char *reply = apply_axis_batch(stop_modes, stop_targets, NULL, NULL, true);
+        if (strcmp(reply, "OK")) {
+            program_record_failure(!strcmp(reply, "ERR CPR") ? "ENCODER_CONFIG" : "BATCH", 0, 0, &sample);
+            program_finish("FAIL");
+            return;
+        }
+        for (unsigned i = 0; i < MOTOR_COUNT; ++i) {
+            if (stop_modes[i] < 0) continue;
+            program.axes[i] = (program_axis_t){0};
+            program.retained_output |= stop_modes[i] != IDLE;
+        }
+    }
 
     for (int pass = 0; pass < 4; ++pass) {
         unsigned blocked = program_active();
@@ -1411,6 +1512,27 @@ bool rdk_execution_idle(void)
     return !execution_active() && motors_idle();
 }
 
+const char *rdk_execution_set_angle(unsigned motor, float target, bool enabled)
+{
+    int modes[MOTOR_COUNT] = {-1, -1, -1, -1};
+    float targets[MOTOR_COUNT] = {0};
+    modes[motor] = enabled ? POSITION : IDLE;
+    targets[motor] = target;
+    xSemaphoreTake(program_lock, portMAX_DELAY);
+    const char *reply = program.running ? "ERR BUSY" : apply_axis_batch(modes, targets, NULL, NULL, enabled);
+    xSemaphoreGive(program_lock);
+    return reply;
+}
+
+void rdk_execution_keep_angles(void)
+{
+    portENTER_CRITICAL(&motion_lock);
+    const int64_t now = esp_timer_get_time();
+    expire_motion(now);
+    if (motion.mode == AXES) motion.deadline = now + tune_timeout_us;
+    portEXIT_CRITICAL(&motion_lock);
+}
+
 bool rdk_execution_begin(int op, const rdk_lua_axes_t *axes)
 {
     xSemaphoreTake(program_lock, portMAX_DELAY);
@@ -1419,12 +1541,14 @@ bool rdk_execution_begin(int op, const rdk_lua_axes_t *axes)
         memset(program.axes, 0, sizeof(program.axes));
         program.cursor = program.pending_count = 0;
         program.barrier = false;
+        program.retained_output = false;
         program.wait_until = 0;
         program.failure = (program_failure_t){0};
         program.steps[0] = (program_step_t){.op = op};
         memcpy(program.steps[0].modes, axes->modes, sizeof(axes->modes));
         memcpy(program.steps[0].values, axes->targets, sizeof(axes->targets));
         memcpy(program.steps[0].seconds, axes->durations, sizeof(axes->durations));
+        memcpy(program.steps[0].stops, axes->stops, sizeof(axes->stops));
         program.count = 1;
         program.state = "RUN";
         program.running = true;
@@ -1440,7 +1564,7 @@ int rdk_execution_result(char *error, size_t len)
     int result = 0;
     if (program.state && !strcmp(program.state, "DONE")) {
         // Wait for the motor coordinator to publish the zero-PWM sample.
-        result = motors_idle() ? 1 : 0;
+        result = program.retained_output || motors_idle() ? 1 : 0;
     } else if (!program.running) {
         const program_failure_t f = program.failure;
         if (f.motor) {

@@ -30,9 +30,15 @@ Abra **Ajuste de motores** para calibrar pulsos por volta, ajustar os PIDs de ve
 
 O M1 tem um perfil individual de PID e filtro. A referência aceita vai até ±750 RPM e a aproximação do teto usa referência interna de até 725 RPM para dar margem à correção de velocidade. No console, `TUNE M1` lê os ganhos e o filtro, `SYS RATE` lê a frequência do controle e da medição e `SYS CONTROL` informa o período e os contadores do controle.
 
+O PID de velocidade acompanha uma referência com rampa. Nos comandos com duração, a rampa de desaceleração começa antes do fim do tempo. Os movimentos por ângulo que aguardam a chegada usam uma trajetória com aceleração, velocidade limitada a 150 RPM e desaceleração antes do alvo. O PID de posição acompanha o ângulo dessa trajetória e usa a velocidade do encoder para amortecer a aproximação. **Definir ângulo absoluto** atualiza a referência diretamente para permitir trocas de alvo em um laço. [Controle de motores no Pybricks](https://docs.pybricks.com/en/stable/pupdevices/motor.html)
+
+Cada canal pode ter um modelo calibrado por `TUNE MODEL motor atrito+ atrito- pwm_por_rpm+ pwm_por_rpm- pwm_por_rpm_s`. Os coeficientes antecipam o PWM para vencer atrito e acelerar. Um observador usa o PWM aplicado para prever a velocidade e a corrige com a posição do encoder. `TUNE MODEL motor` lê os coeficientes e `TUNE SAVE` os grava. Canais sem modelo usam a velocidade filtrada do encoder.
+
+A conclusão dos movimentos angulares considera a tolerância nominal de 2° com uma margem de meia contagem do encoder. Com 574 contagens por volta, a faixa efetiva é de cerca de ±2,31°.
+
 ## Programar em blocos ou Lua
 
-1. Configure os canais e os lados das rodas em **Modelagem 3D → Motores**. O Hub usa os diâmetros e a distância entre os centros das rodas para converter avanço e giro.
+1. Configure os canais, os lados e os diâmetros das rodas em **Modelagem 3D → Motores**. A odometria e os blocos de movimento usam **22 mm** por padrão (6,91 cm por volta), inclusive em projetos antigos sem diâmetro definido. Se a roda instalada tiver 32 mm, selecione esse valor no canal correspondente. A distância entre os centros das rodas vem do modelo 3D.
 2. Monte o programa abaixo de **Ao iniciar**. **Executar** gera Lua e envia o texto ao ESP32. A aba **Código Lua** permite editar, gerar novamente dos blocos ou escrever outro programa. Os blocos de repetição e chamadas de funções são expandidos na geração do Lua.
 3. Em **Programas na memória do ESP32**, atualize a lista, escolha um espaço, dê um nome e grave. **Carregar** abre uma cópia no editor. **Executar salvo** pede ao firmware que execute o conteúdo do espaço selecionado. A flash oferece oito espaços de até 16 KiB por programa e mantém os textos após reiniciar.
 4. **Parar** interrompe o Lua e aguarda o PWM zerar. A perda da sessão Wi-Fi cancela o programa. A trajetória continua pelos encoders enquanto **Programação** estiver aberta. **Reiniciar pista** redefine a origem da odometria.
@@ -42,7 +48,7 @@ O M1 tem um perfil individual de PID e filtro. A referência aceita vai até ±7
 ```lua
 -- Distância entre os centros das rodas em cm, seguida dos diâmetros M1 a M4.
 -- Positivo: esquerda. Negativo: direita. Zero: fora da tração.
-robo.configurar(11.24, 3.2, 0, 0, -3.2)
+robo.configurar(11.24, 2.2, 0, 0, -2.2)
 robo.avancar(10, 80)  -- cm e RPM; distância negativa recua
 robo.girar(45, 80)   -- graus e RPM; ângulo positivo vira à direita
 local graus, rpm, contagens = robo.encoder(1)
@@ -54,6 +60,9 @@ robo.esperar(0.25)
 
 - `robo.motor_rpm(motor, rpm, segundos)` e `robo.motor_pwm(motor, pwm, segundos)` acionam um canal pelo tempo informado. RPM pode ir de −750 a −50 ou de 50 a 750. PWM aceita inteiros de −100 a 100. A duração fica entre 0,1 e 10 s.
 - `robo.motor_angulo(motor, graus)`, `robo.motor_incremento(motor, graus)` e `robo.motor_cm(motor, cm)` executam movimentos por posição absoluta, relativa ou distância relativa de uma roda.
+- O bloco **Definir ângulo absoluto** gera `robo.definir_angulo(motor, graus)`. O próximo bloco roda assim que o alvo é atualizado. Use **Esperar** após o bloco para dar tempo ao motor. O controle do alvo termina com o programa, com **Parar** ou ao iniciar um movimento que aguarda a conclusão.
+- O bloco **Desabilitar controle de posição** gera `robo.desabilitar_posicao(motor)` e libera o canal selecionado do alvo angular.
+- Em movimentos com conclusão, escolha **roda livre**, **frear** ou **reter posição**. Em Lua, passe `"livre"`, `"freio"` ou `"reter"` como último argumento, inclusive em cada entrada de `robo.lote`. Freio e retenção ficam ativos durante a execução, até outro movimento ou o fim do programa. **Parar** libera as saídas imediatamente.
 - `robo.lote{[1]={"rpm", 80, 0.5}, [4]={"rpm", 80, 0.5}}` inicia os canais juntos e aguarda a conclusão. Os modos são `rpm`, `pwm`, `angulo`, `incremento` e `cm`. Lotes sucessivos esperam o anterior concluir.
 - `robo.encoder(motor)` devolve graus, RPM e contagem assinada. `robo.luz(r, g, b)` recebe canais RGB de 0 a 255. `robo.esperar(segundos)` aceita até 60 s por chamada.
 - A VM usa Lua 5.4.9 e recebe código-fonte. Estão disponíveis operações básicas, `math`, `table`, `string` e `utf8`. O ambiente da placa não expõe arquivos, processos, rede, módulos externos nem depurador Lua. O tempo total de execução é limitado a 180 s.

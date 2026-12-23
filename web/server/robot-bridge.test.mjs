@@ -1,9 +1,74 @@
 import assert from "node:assert/strict";
+import { EventEmitter } from "node:events";
+import { Readable } from "node:stream";
 import test from "node:test";
-import { execute, track } from "./robot-bridge.mjs";
+import { execute, robotBridge, track } from "./robot-bridge.mjs";
 
 const settings = "CFG4,574,8,100,2,0,0.3,8,0,1,0,0,45,45,45,45,0";
 const idleTelemetry = ["A2", 80, ...Array(16).fill(0)].join(",");
+
+test("libera a telemetria para a USB e bloqueia novas sessões Wi-Fi até desconectar", async () => {
+  let middleware;
+  robotBridge().configureServer({
+    middlewares: {
+      use: (handler) => {
+        middleware = handler;
+      },
+    },
+  });
+
+  function call(path, body = {}) {
+    const req = Object.assign(Readable.from([JSON.stringify(body)]), {
+      url: `/api/rdk/${path}`,
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        host: "127.0.0.1:5194",
+        origin: "http://127.0.0.1:5194",
+      },
+      socket: { remoteAddress: "127.0.0.1" },
+    });
+    const res = Object.assign(new EventEmitter(), {
+      chunks: [],
+      statusCode: 200,
+      setHeader() {},
+      writeHead(status) {
+        this.statusCode = status;
+        return this;
+      },
+      write(chunk) {
+        this.chunks.push(chunk);
+      },
+      end(chunk) {
+        if (chunk) this.write(chunk);
+        this.destroyed = true;
+        this.emit("close");
+      },
+    });
+    return { res, finished: middleware(req, res, () => assert.fail(path)) };
+  }
+
+  const tracking = call("telemetry");
+  const usb = call("usb");
+  await Promise.all([tracking.finished, usb.finished]);
+  assert.equal(tracking.res.destroyed, true);
+  assert.deepEqual(usb.res.chunks, ['{"type":"ready"}\n']);
+
+  for (const path of ["telemetry", "run", "library", "usb"]) {
+    const busy = call(path);
+    await busy.finished;
+    assert.equal(busy.res.statusCode, 409);
+  }
+  const tuner = call("tuning", { action: "open" });
+  await tuner.finished;
+  assert.equal(tuner.res.statusCode, 400);
+
+  usb.res.end();
+  const next = call("usb");
+  await next.finished;
+  assert.deepEqual(next.res.chunks, ['{"type":"ready"}\n']);
+  next.res.end();
+});
 
 test("grava todos os lotes no ESP32 antes de iniciar uma única vez", async () => {
   const commands = [];

@@ -9,7 +9,7 @@ const profile: RobotProfile = {
 };
 
 describe("odometria pelos encoders reais", () => {
-  it("usa os canais selecionados e a roda de 32 mm para avançar uma volta", () => {
+  it("avança 6,91 cm por volta com a roda padrão de 22 mm nos canais selecionados", () => {
     const pose = advanceOdometry(
       initialPose,
       [0, 0, 0, 0],
@@ -18,7 +18,7 @@ describe("odometria pelos encoders reais", () => {
       100,
     );
     expect(pose.x).toBeCloseTo(initialPose.x);
-    expect(pose.y).toBeCloseTo(initialPose.y - wheelCm * Math.PI);
+    expect(initialPose.y - pose.y).toBeCloseTo(6.9115, 4);
     expect(pose.heading).toBe(0);
   });
 
@@ -32,7 +32,7 @@ describe("odometria pelos encoders reais", () => {
     );
     expect(pose.x).toBeCloseTo(initialPose.x);
     expect(pose.y).toBeCloseTo(initialPose.y);
-    expect(pose.heading).toBeCloseTo((wheelCm * 180) / profile.track);
+    expect(pose.heading).toBeCloseTo(19.8);
   });
 });
 

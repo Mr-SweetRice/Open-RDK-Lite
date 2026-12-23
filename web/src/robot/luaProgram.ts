@@ -9,7 +9,6 @@ export type LuaPlan =
 const motorNames = {
   motor_rpm: "rpm",
   motor_pwm: "pwm",
-  motor_angle: "angulo",
   motor_add: "incremento",
   motor_cm: "cm",
 };
@@ -33,7 +32,11 @@ export function generateLua(
   };
   for (let index = 0; index < steps.length; ) {
     const step = steps[index++];
-    if ("motor" in step) {
+    if (step.kind === "motor_angle") {
+      emit([step], `robo.definir_angulo(${step.motor}, ${step.value})`);
+    } else if (step.kind === "motor_position_off") {
+      emit([step], `robo.desabilitar_posicao(${step.motor})`);
+    } else if ("motor" in step) {
       const uses = [0, 0, 0, 0];
       const waves: { lines: string[]; blocks: Step[] }[] = [];
       let motorStep = step;
@@ -43,10 +46,18 @@ export function generateLua(
         const mode = motorNames[motorStep.kind];
         const args = [JSON.stringify(mode), motorStep.value];
         if ("seconds" in motorStep) args.push(motorStep.seconds);
+        if (motorStep.stop && motorStep.stop !== "livre")
+          args.push(JSON.stringify(motorStep.stop));
         wave.lines.push(`[${axis}]={${args.join(", ")}}`);
         wave.blocks.push(motorStep);
         const next = steps[index];
-        if (!next || !("motor" in next)) break;
+        if (
+          !next ||
+          !("motor" in next) ||
+          next.kind === "motor_angle" ||
+          next.kind === "motor_position_off"
+        )
+          break;
         motorStep = next;
         index++;
       }
@@ -61,7 +72,11 @@ export function generateLua(
       if (step.kind === "turn" && profile.track < 1)
         throw Error("Informe a distância entre rodas para girar o robô.");
       const method = step.kind === "move" ? "avancar" : "girar";
-      emit([step], `robo.${method}(${step.value}, ${step.rpm ?? 80})`);
+      const stop =
+        step.stop && step.stop !== "livre"
+          ? `, ${JSON.stringify(step.stop)}`
+          : "";
+      emit([step], `robo.${method}(${step.value}, ${step.rpm ?? 80}${stop})`);
     } else if (step.kind === "wait") {
       emit([step], `robo.esperar(${step.value})`);
     } else if (step.kind === "light") {

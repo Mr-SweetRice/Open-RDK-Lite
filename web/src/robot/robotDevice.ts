@@ -127,12 +127,14 @@ async function readRobotEvents(
     body: JSON.stringify(body),
     signal,
   });
-  if (response.status === 409)
+  if (response.status === 409) {
+    const message = path === "run" ? await response.text() : "";
     throw Error(
       path === "run"
-        ? "Já existe uma execução no robô."
+        ? message || "Já existe uma execução no robô."
         : "Aguardando a conexão com o robô ficar livre.",
     );
+  }
   if (
     !response.ok ||
     !response.body ||

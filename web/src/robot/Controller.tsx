@@ -6,7 +6,7 @@ type SerialPort = {
   close(): Promise<void>;
   readable: ReadableStream<Uint8Array>;
   writable: WritableStream<Uint8Array>;
-};
+} & Pick<EventTarget, "addEventListener" | "removeEventListener">;
 const serial = (
   navigator as Navigator & {
     serial?: { requestPort(): Promise<SerialPort> };
@@ -25,10 +25,23 @@ const decode = (value: string) =>
 
 class UsbController {
   private sequence = crypto.getRandomValues(new Uint32Array(1))[0] & 0xffffff;
-  constructor(private port: SerialPort) {}
+  constructor(
+    private port: SerialPort,
+    private releaseWifi?: () => void,
+  ) {
+    if (releaseWifi)
+      port.addEventListener("disconnect", releaseWifi, { once: true });
+  }
 
-  close() {
-    return this.port.close();
+  async close() {
+    try {
+      await this.port.close();
+    } finally {
+      if (this.releaseWifi) {
+        this.port.removeEventListener("disconnect", this.releaseWifi);
+        this.releaseWifi();
+      }
+    }
   }
 
   async request(command: string) {
@@ -81,11 +94,47 @@ class UsbController {
 
 export const supportsUsb = Boolean(serial);
 
+async function reserveUsb() {
+  if (!localRobotBridge()) return;
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 4000);
+  try {
+    const response = await fetch("/api/rdk/usb", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{}",
+      signal: controller.signal,
+    });
+    // A static copy of the Hub can use Web Serial without the local bridge.
+    if ([404, 405, 501].includes(response.status)) {
+      controller.abort();
+      return;
+    }
+    if (response.status === 409)
+      throw Error("A conexão com o robô está ocupada por outra sessão.");
+    if (!response.ok || !response.body)
+      throw Error("O Hub não conseguiu liberar a conexão Wi-Fi para o USB.");
+    void response.body.pipeTo(new WritableStream()).catch(() => {});
+    return () => controller.abort();
+  } catch (error) {
+    controller.abort();
+    throw error;
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+
 export async function connectUsb() {
   if (!serial) throw Error("A porta USB requer Chrome ou Edge.");
   const port = await serial.requestPort();
-  await port.open({ baudRate: 512000 });
-  return new UsbController(port);
+  const releaseWifi = await reserveUsb();
+  try {
+    await port.open({ baudRate: 512000 });
+    return new UsbController(port, releaseWifi);
+  } catch (error) {
+    releaseWifi?.();
+    throw error;
+  }
 }
 
 export function Controller() {

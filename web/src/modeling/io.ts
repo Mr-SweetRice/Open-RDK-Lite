@@ -22,6 +22,7 @@ import {
   supportsModuleSource,
 } from "./traction";
 import { validPose, type Pose } from "./orientation";
+import { wheelOptionsCm } from "../../shared/robotGeometry.json";
 export function serialize(blocks: Blocks) {
   const entries = [...blocks.values()];
   const modules = entries.flatMap((block) => {
@@ -133,6 +134,11 @@ export function parseProject(text: string): Blocks {
         );
       channels.add(motor.channel);
       block.motor = { channel: motor.channel, side: motor.side };
+      if (motor.diameterCm !== undefined) {
+        if (!wheelOptionsCm.includes(motor.diameterCm))
+          throw Error("Use rodas de 22 ou 32 mm.");
+        block.motor.diameterCm = motor.diameterCm;
+      }
     }
     blocks.set(key(c), block);
   }

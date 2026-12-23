@@ -21,18 +21,17 @@ export type ModelDrive = {
   problem: string | null;
 };
 
-const wheelSpecs = {
-  traction: { part: "StickyMAX-22mm-Pneu-Loja", diameterCm: 2.2 },
-  motor32: { part: "Roda_StickyMAX-32mm-V1-1 v2 v1", diameterCm: wheelCm },
-} satisfies Record<WheelModule, { part: string; diameterCm: number }>;
+// The CAD part locates the axle. The fitted tire determines distance per turn.
+const wheelParts = {
+  traction: "StickyMAX-22mm-Pneu-Loja",
+  motor32: "Roda_StickyMAX-32mm-V1-1 v2 v1",
+} satisfies Record<WheelModule, string>;
 const centers = new Map<WheelModule, Cell>();
 
 function localCenter(type: WheelModule): Cell {
   const cached = centers.get(type);
   if (cached) return cached;
-  const part = MODULES[type].parts.find(
-    (p) => p.name === wheelSpecs[type].part,
-  )!;
+  const part = MODULES[type].parts.find((p) => p.name === wheelParts[type])!;
   const min = [Infinity, Infinity, Infinity];
   const max = [-Infinity, -Infinity, -Infinity];
   part.positions.forEach((v, i) => {
@@ -57,7 +56,7 @@ export function modelWheels(blocks: Blocks) {
         id,
         block,
         center: modulePoint(localCenter(block.type), block),
-        diameterCm: wheelSpecs[block.type].diameterCm,
+        diameterCm: block.motor?.diameterCm ?? wheelCm,
       },
     ];
   });

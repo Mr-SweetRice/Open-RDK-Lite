@@ -21,6 +21,7 @@ const categories = {
       "rdk_motor_rpm",
       "rdk_motor_pwm",
       "rdk_motor_angle",
+      "rdk_motor_position_off",
       "rdk_motor_add",
       "rdk_motor_cm",
     ],
@@ -45,11 +46,20 @@ const motorField = () =>
     "MOTOR",
     [1, 2, 3, 4].map((n) => [`M${n}`, String(n)]),
   );
+type StopMode = "livre" | "freio" | "reter";
+const stopField = () =>
+  dropdown("STOP", [
+    ["roda livre", "livre"],
+    ["frear", "freio"],
+    ["reter posição", "reter"],
+  ]);
+const stopOf = (block: Blockly.Block): StopMode =>
+  block.getFieldValue("STOP") ?? "livre";
 const nameField = { type: "field_input", name: "NAME", text: "minha função" };
 const motorBlocks = [
   {
     type: "rdk_motor_rpm",
-    message0: "Girar motor %1 %2 a %3 RPM por %4 s",
+    message0: "Girar motor %1 %2 a %3 RPM por %4 s e %5",
     args0: [
       motorField(),
       dropdown("SIGN", [
@@ -58,31 +68,46 @@ const motorBlocks = [
       ]),
       numberField("VALUE", 100, 50, 750),
       numberField("SECONDS", 1, 0.1, 10, 0.1),
+      stopField(),
     ],
   },
   {
     type: "rdk_motor_pwm",
-    message0: "Girar motor %1 a %2 %% PWM por %3 s",
+    message0: "Girar motor %1 a %2 %% PWM por %3 s e %4",
     args0: [
       motorField(),
       numberField("VALUE", 20, -100, 100),
       numberField("SECONDS", 1, 0.1, 10, 0.1),
+      stopField(),
     ],
   },
   {
     type: "rdk_motor_angle",
-    message0: "Girar motor %1 até o ângulo absoluto %2°",
+    message0: "Definir ângulo absoluto do motor %1 em %2°",
     args0: [motorField(), numberField("VALUE", 90, -36000, 36000, 0.1)],
+  },
+  {
+    type: "rdk_motor_position_off",
+    message0: "Desabilitar controle de posição do motor %1",
+    args0: [motorField()],
   },
   {
     type: "rdk_motor_add",
-    message0: "Adicionar %2° ao ângulo do motor %1",
-    args0: [motorField(), numberField("VALUE", 90, -36000, 36000, 0.1)],
+    message0: "Adicionar %2° ao ângulo do motor %1 e %3",
+    args0: [
+      motorField(),
+      numberField("VALUE", 90, -36000, 36000, 0.1),
+      stopField(),
+    ],
   },
   {
     type: "rdk_motor_cm",
-    message0: "Girar motor %1 para percorrer %2 cm",
-    args0: [motorField(), numberField("VALUE", 10, -150, 150, 0.1)],
+    message0: "Girar motor %1 para percorrer %2 cm e %3",
+    args0: [
+      motorField(),
+      numberField("VALUE", 10, -150, 150, 0.1),
+      stopField(),
+    ],
   },
 ];
 
@@ -96,7 +121,7 @@ Blockly.defineBlocksWithJsonArray([
   },
   {
     type: "rdk_move",
-    message0: "%1 %2 cm a %3 RPM",
+    message0: "%1 %2 cm a %3 RPM e %4",
     colour: categories.Movimento.color,
     args0: [
       dropdown("DIRECTION", [
@@ -105,13 +130,14 @@ Blockly.defineBlocksWithJsonArray([
       ]),
       numberField("CM", 30, 5, 150),
       numberField("RPM", driveRpm.default, driveRpm.min, driveRpm.max),
+      stopField(),
     ],
     previousStatement: null,
     nextStatement: null,
   },
   {
     type: "rdk_turn",
-    message0: "Girar %1 %2° a %3 RPM",
+    message0: "Girar %1 %2° a %3 RPM e %4",
     colour: categories.Movimento.color,
     args0: [
       dropdown("DIRECTION", [
@@ -120,6 +146,7 @@ Blockly.defineBlocksWithJsonArray([
       ]),
       numberField("DEG", 90, 5, 360),
       numberField("RPM", driveRpm.default, driveRpm.min, driveRpm.max),
+      stopField(),
     ],
     previousStatement: null,
     nextStatement: null,
@@ -230,21 +257,31 @@ const start = { ...demoBlock("rdk_start", undefined, light), x: 36, y: 42 };
 export const demoProgram = { blocks: { languageVersion: 0, blocks: [start] } };
 
 export type Step =
-  | { id: string; kind: "move" | "turn"; value: number; rpm: number }
+  | {
+      id: string;
+      kind: "move" | "turn";
+      value: number;
+      rpm: number;
+      stop?: StopMode;
+    }
   | { id: string; kind: "wait"; value: number }
   | { id: string; kind: "light"; value: string }
+  | { id: string; kind: "motor_angle"; motor: number; value: number }
+  | { id: string; kind: "motor_position_off"; motor: number }
   | {
       id: string;
       kind: "motor_rpm" | "motor_pwm";
       motor: number;
       value: number;
       seconds: number;
+      stop?: StopMode;
     }
   | {
       id: string;
-      kind: "motor_angle" | "motor_add" | "motor_cm";
+      kind: "motor_add" | "motor_cm";
       motor: number;
       value: number;
+      stop?: StopMode;
     };
 
 export function planProgram(
@@ -273,9 +310,7 @@ export function planProgram(
   const collect = (first: Blockly.Block | null) => {
     for (let block = first; block; block = block.getNextBlock()) {
       if (++visited > 400)
-        throw Error(
-          "A sequência ultrapassa o limite de 400 passos.",
-        );
+        throw Error("A sequência ultrapassa o limite de 400 passos.");
       if (!block.isEnabled()) continue;
       const id = block.id;
       switch (block.type) {
@@ -300,6 +335,14 @@ export function planProgram(
               Number(block.getFieldValue("VALUE")) *
               (block.getFieldValue("SIGN") === "-1" ? -1 : 1),
             seconds: Number(block.getFieldValue("SECONDS")),
+            stop: stopOf(block),
+          });
+          break;
+        case "rdk_motor_position_off":
+          steps.push({
+            id,
+            kind: "motor_position_off",
+            motor: Number(block.getFieldValue("MOTOR")),
           });
           break;
         case "rdk_motor_angle":
@@ -315,6 +358,7 @@ export function planProgram(
                   : "motor_cm",
             motor: Number(block.getFieldValue("MOTOR")),
             value: Number(block.getFieldValue("VALUE")),
+            stop: stopOf(block),
           });
           break;
         case "rdk_move":
@@ -322,6 +366,7 @@ export function planProgram(
             id,
             kind: "move",
             rpm: Number(block.getFieldValue("RPM") ?? driveRpm.default),
+            stop: stopOf(block),
             value:
               Number(block.getFieldValue("CM")) *
               (block.getFieldValue("DIRECTION") === "reverse" ? -1 : 1),
@@ -332,6 +377,7 @@ export function planProgram(
             id,
             kind: "turn",
             rpm: Number(block.getFieldValue("RPM") ?? driveRpm.default),
+            stop: stopOf(block),
             value:
               Number(block.getFieldValue("DEG")) *
               (block.getFieldValue("DIRECTION") === "left" ? -1 : 1),

@@ -388,7 +388,7 @@ function motorSnapshot([tick, ...fields]) {
       .slice(4 * i, 4 * i + 4)
       .map(Number);
     if (
-      !positiveInteger(mode, 0, 4) ||
+      !(positiveInteger(mode, 0, 4) || mode === 6) ||
       !Number.isFinite(degrees) ||
       !Number.isFinite(rpm) ||
       !positiveInteger(power, -100, 100)
@@ -581,6 +581,7 @@ async function streamTracking(res, signal) {
   try {
     res.writeHead(200, streamHeaders);
     const key = await robotKey();
+    signal.throwIfAborted();
     const host = await discovery(signal);
     signal.throwIfAborted();
     robot = new Robot(host);
@@ -603,6 +604,7 @@ export function robotBridge() {
   let cancelActive;
   let tracker;
   let tuner;
+  let usb;
   let openingTuner = false;
   async function releaseTracker() {
     if (!tracker) return;
@@ -617,7 +619,7 @@ export function robotBridge() {
     tuner = undefined;
   }
   const tuneCommand =
-    /^(?:GET (?:ENCODERS|IMU RAW)|SYS (?:PERF|CONTROL|RATE(?: (?:100|125|250|500))?|TASK (?:motors|motor[1-4]|encoders|rdk_link|execution|lua_vm|mpu6050|IDLE[01]))|TUNE (?:GETCFG4|SAVE|STOP|M1(?: GENERAL| [0-9.e+ -]+)?|ZERO [1-4]|POLL [1-4]|CFG4 [0-9.e+ -]+|RUN [1-4] [12] -?[0-9.]+)|DEMO BATCH (?:POLL|[0-9.e+ -]+))$/;
+    /^(?:GET (?:ENCODERS|IMU RAW)|SYS (?:PERF|CONTROL|RATE(?: (?:100|125|250|500))?|TASK (?:motors|motor[1-4]|encoders|rdk_link|execution|lua_vm|mpu6050|IDLE[01]))|TUNE (?:GETCFG4|SAVE|STOP|M1(?: GENERAL| [0-9.e+ -]+)?|MODEL [1-4](?: [0-9.e+ -]+)?|ZERO [1-4]|POLL [1-4]|CFG4 [0-9.e+ -]+|RUN [1-4] [12] -?[0-9.]+)|DEMO BATCH (?:POLL|[0-9.e+ -]+))$/;
   async function tune(req, res) {
     let owner;
     try {
@@ -636,7 +638,7 @@ export function robotBridge() {
         await writeFile(keyPath, pairingKey + "\n", { mode: 0o600 });
         res.end("{}");
       } else if (action === "open") {
-        if (active || tuner || openingTuner)
+        if (active || tuner || openingTuner || usb)
           throw Error("A conexão com o robô está ocupada.");
         openingTuner = true;
         owner = new AbortController();
@@ -701,6 +703,7 @@ export function robotBridge() {
         "/api/rdk/telemetry",
         "/api/rdk/library",
         "/api/rdk/tuning",
+        "/api/rdk/usb",
       ].includes(req.url)
     )
       return next();
@@ -731,9 +734,27 @@ export function robotBridge() {
       await tune(req, res);
       return;
     }
+    if (req.url === "/api/rdk/usb") {
+      req.resume();
+      if (active || tuner || openingTuner || usb) {
+        res.writeHead(409).end("A conexão com o robô está ocupada.");
+        return;
+      }
+      const releasingWifi = Boolean(tracker);
+      usb = res;
+      res.once("close", () => {
+        if (usb === res) usb = undefined;
+      });
+      await releaseTracker();
+      // Give the firmware's link task time to observe the closed TCP session.
+      if (releasingWifi) await delay(100);
+      if (!res.destroyed)
+        res.writeHead(200, streamHeaders).write(encodeEvent({ type: "ready" }));
+      return;
+    }
     if (req.url === "/api/rdk/telemetry") {
       req.resume();
-      if (active || tracker || tuner || openingTuner) {
+      if (active || tracker || tuner || openingTuner || usb) {
         res.writeHead(409).end();
         return;
       }
@@ -743,6 +764,10 @@ export function robotBridge() {
       tracker = { controller, finished };
       await finished;
       tracker = undefined;
+      return;
+    }
+    if (usb) {
+      res.writeHead(409).end("A conexão USB está em uso.");
       return;
     }
     if (active || tuner || openingTuner) {

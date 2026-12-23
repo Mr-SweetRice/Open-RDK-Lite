@@ -56,12 +56,13 @@ test("Controlador lê e salva o nome e a rede pelo USB no Hub", async ({
     });
     Object.defineProperty(navigator, "serial", {
       value: {
-        requestPort: async () => ({
-          readable,
-          writable,
-          open: async () => {},
-          close: async () => {},
-        }),
+        requestPort: async () =>
+          Object.assign(new EventTarget(), {
+            readable,
+            writable,
+            open: async () => {},
+            close: async () => {},
+          }),
       },
     });
   });
@@ -249,7 +250,7 @@ test("Robô via Wi-Fi usa descoberta automática e conserva o perfil salvo", asy
   }, profile);
   await page.route("**/api/rdk/run", async (route) => {
     const request = route.request().postDataJSON();
-    expect(request.script).toContain("robo.configurar(18, 0, 0, 3.2, -3.2)");
+    expect(request.script).toContain("robo.configurar(18, 0, 0, 2.2, -2.2)");
     const motion = request.script
       .split("\n")
       .filter((line: string) => /robo\.(avancar|girar)\(/.test(line));
@@ -379,7 +380,7 @@ test("Pista e Debug acompanham os encoders ociosos, durante e depois da execuç�
   }
 
   const position = page.getByLabel("Posição estimada do robô");
-  await expect(position).toContainText("10,05 cm");
+  await expect(position).toContainText("6,91 cm");
   const idleConnections = Number(
     await page.locator("html").getAttribute("data-tracking-connections"),
   );
@@ -389,7 +390,7 @@ test("Pista e Debug acompanham os encoders ociosos, durante e depois da execuç�
     "1",
   );
   await send("run", counts(1100, 300), counts(1200, 400));
-  await expect(position).toContainText("20,11 cm");
+  await expect(position).toContainText("13,82 cm");
   await send("run", { type: "done" });
   await expect(page.getByText("Programa concluído no robô")).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute(
@@ -397,16 +398,16 @@ test("Pista e Debug acompanham os encoders ociosos, durante e depois da execuç�
     String(idleConnections + 1),
   );
   await send("idle", counts(1300, 500));
-  await expect(position).toContainText("30,16 cm");
+  await expect(position).toContainText("20,73 cm");
   await send("idle", counts(0, 100), counts(100, 200));
-  await expect(position).toContainText("40,21 cm");
+  await expect(position).toContainText("27,65 cm");
   await page.getByRole("button", { name: "Reiniciar pista" }).click();
   await expect(page.locator(".robot-arena polyline")).toHaveAttribute(
     "points",
     "153,139",
   );
   await send("idle", counts(200, 300));
-  await expect(position).toContainText("10,05 cm");
+  await expect(position).toContainText("6,91 cm");
 });
 
 test("usa os canais e a distância das rodas do modelador na programação", async ({
@@ -481,6 +482,8 @@ test("usa os canais e a distância das rodas do modelador na programação", asy
   ).toHaveJSProperty("disabled", true);
   await motors.getByLabel("Canal da roda 2").selectOption("1");
   await motors.getByLabel("Lado da roda 2").selectOption("right");
+  await expect(motors.getByLabel("Diâmetro da roda 1")).toHaveValue("2.2");
+  await expect(motors.getByLabel("Diâmetro da roda 2")).toHaveValue("2.2");
   await expect(motors.getByRole("status")).toContainText("11,24 cm");
   await expect(page.locator(".wheel-channel-label")).toHaveText(["M3", "M1"]);
   await motors.getByRole("button", { name: "Fechar motores" }).click();
@@ -496,7 +499,7 @@ test("usa os canais e a distância das rodas do modelador na programação", asy
       .split(",")
       .map(Number);
     expect(config[0]).toBeCloseTo(11.24);
-    expect(config.slice(1)).toEqual([-3.2, 0, 3.2, 0]);
+    expect(config.slice(1)).toEqual([-2.2, 0, 2.2, 0]);
     const motors = Array.from({ length: 4 }, () => ({
       rpm: 0,
       degrees: 0,
@@ -533,7 +536,7 @@ test("usa os canais e a distância das rodas do modelador na programação", asy
   await page.getByRole("button", { name: "Executar", exact: true }).click();
   await expect(page.getByText("Programa concluído no robô")).toBeVisible();
   await expect(page.getByLabel("Posição estimada do robô")).toContainText(
-    "102,49°",
+    "70,46°",
   );
 });
 

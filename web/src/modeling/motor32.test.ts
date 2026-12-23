@@ -148,7 +148,28 @@ it("mede 112,4 mm entre os centros das rodas do chassi e conserva os canais no J
     side: "right",
   });
   expect(modelDrive(modelWheels(history.blocks))?.track).toBeCloseTo(11.74);
+  expect(modelWheels(parseProject(project)).map((w) => w.diameterCm)).toEqual([
+    2.2, 2.2,
+  ]);
+  expect(
+    history.assignMotor(left.position, {
+      channel: 3,
+      side: "left",
+      diameterCm: 3.2,
+    }),
+  ).toBe(true);
+  const saved = parseProject(serialize(history.blocks));
+  expect(
+    modelWheels(saved).find((w) => w.block.motor?.channel === 3)?.diameterCm,
+  ).toBe(3.2);
+  history.undo();
+  expect(modelWheels(history.blocks).every((w) => w.diameterCm === 2.2)).toBe(
+    true,
+  );
   const invalid = JSON.parse(project);
+  invalid.blocks[1].motor.diameterCm = 0;
+  expect(() => parseProject(JSON.stringify(invalid))).toThrow(/rodas/);
+  delete invalid.blocks[1].motor.diameterCm;
   invalid.blocks[1].motor.channel = 3;
   expect(() => parseProject(JSON.stringify(invalid))).toThrow(/distintos/);
 });

@@ -18,6 +18,7 @@ export const MOTOR_CHANNELS = [1, 2, 3, 4] as const;
 export type MotorAssignment = {
   channel: (typeof MOTOR_CHANNELS)[number];
   side: "left" | "right" | "auxiliary";
+  diameterCm?: number;
 };
 export type Block = {
   position: Cell;
@@ -274,7 +275,8 @@ export class History {
     if (!before || !isWheelModule(before.type)) return false;
     if (
       before.motor?.channel === motor?.channel &&
-      before.motor?.side === motor?.side
+      before.motor?.side === motor?.side &&
+      before.motor?.diameterCm === motor?.diameterCm
     )
       return false;
     if (
