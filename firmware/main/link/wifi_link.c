@@ -109,6 +109,9 @@ static bool valid_key(const char *key)
 static void load_network(void)
 {
     storage_ready = nvs_open("rdk_wifi", NVS_READWRITE, &wifi_store) == ESP_OK;
+    // Remove only the obsolete hotspot password on upgrade.
+    if (storage_ready && nvs_erase_key(wifi_store, "ap_pass") == ESP_OK)
+        nvs_commit(wifi_store);
     char saved_name[sizeof(controller_name)];
     size_t name_size = sizeof(saved_name);
     if (storage_ready && nvs_get_str(wifi_store, "name", saved_name, &name_size) == ESP_OK &&

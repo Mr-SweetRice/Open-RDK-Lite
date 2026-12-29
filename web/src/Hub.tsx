@@ -171,3 +171,6 @@ function Home() {
     </main>
   );
 }
+
+if(location.protocol==="https:" && ["openrdk.com","www.openrdk.com"].includes(location.hostname) && "serviceWorker" in navigator)
+  void navigator.serviceWorker.register("/offline.js").catch(()=>console.warn("Cache offline indisponível"));

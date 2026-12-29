@@ -148,3 +148,20 @@ lados, perpendicular à direção de avanço. Dois motores de um mesmo lado
 contribuem pela média de suas distâncias medidas pelos encoders. A largura e
 o diâmetro dos módulos também determinam os alvos dos blocos de giro. Calibre
 as contagens por volta e o sentido de cada canal no controlador.
+
+## Hub no ESP32-S3 e execução direta
+
+A configuração padrão usa flash de 16 MiB. Confira o tamanho físico em menuconfig antes de gravar. A tabela com o Hub requer pelo menos 8 MiB. Com o ESP-IDF ativo, a partir da raiz do repositório, ajuste a porta e execute
+
+```sh
+npm --prefix web ci
+npm --prefix web run build
+python web/scripts/pack-hub.py
+idf.py -C firmware menuconfig
+idf.py -C firmware -p COM33 flash
+python -m esptool --chip esp32s3 -p COM33 write-flash 0x200000 web/dist/hub.bin
+```
+
+Em **Controlador**, use o USB pelo Chrome ou Edge no site HTTPS para configurar o Wi-Fi de 2,4 GHz e consultar o IP e a chave de execução. O controlador usa apenas a rede existente (STA). Para trabalhar sem internet, abra o endereço HTTP da placa na mesma rede e informe a chave em **Programação**. Use apenas em rede de confiança, pois a conexão HTTP local transmite dados sem criptografia. Mantenha a aba ativa durante a execução.
+
+A execução direta aceita blocos e Lua. A biblioteca da placa e o ajuste por Wi-Fi continuam usando a ponte local. Para o site público, o servidor opcional em `server/hub.py` serve `/opt/openrdk/index.html` e o cache offline em `/offline.js`.

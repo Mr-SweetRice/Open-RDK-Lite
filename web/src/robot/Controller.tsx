@@ -137,7 +137,104 @@ export async function connectUsb() {
   }
 }
 
+export const direct =
+  /^http:$/.test(location.protocol) &&
+  /^(192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[01])\.)/.test(location.hostname);
+function Wireless({ address }: { address: string }) {
+  const [status, show] = useState("Consultando a placa…");
+  const [ip, setIp] = useState(address);
+  useEffect(() => {
+    if (address) setIp(address);
+  }, [address]);
+  useEffect(() => {
+    if (!direct) return;
+    const controller = new AbortController();
+    let timer = 0;
+    async function poll() {
+      const cancel = new AbortController();
+      const abort = () => cancel.abort();
+      controller.signal.addEventListener("abort", abort);
+      const timeout = window.setTimeout(abort, 3000);
+      try {
+        const res = await fetch("/hub/status", {
+          signal: cancel.signal,
+          cache: "no-store",
+        });
+        const data = await res.json();
+        if (data.hub !== 1 || !Array.isArray(data.counts)) throw Error();
+        show("Wi-Fi conectado · Encoders M1 a M4 — " + data.counts.join(" / "));
+      } catch {
+        show(
+          "Sem resposta. Confira se os dois dispositivos estão na mesma rede local.",
+        );
+      } finally {
+        clearTimeout(timeout);
+        controller.signal.removeEventListener("abort", abort);
+        if (!controller.signal.aborted) timer = window.setTimeout(poll, 1000);
+      }
+    }
+    void poll();
+    return () => {
+      controller.abort();
+      clearTimeout(timer);
+    };
+  }, []);
+  if (direct)
+    return (
+      <section className="program-panel controller-form">
+        <h2>Controlador local</h2>
+        <p>{status}</p>
+        <p>
+          Abra Programação para executar blocos e Lua. Consulte a chave de
+          execução pelo USB no Hub público.
+        </p>
+      </section>
+    );
+  return (
+    <section className="program-panel controller-form">
+      <h2>Wi-Fi sem internet</h2>
+      <p>
+        Conecte o dispositivo e o controlador à mesma rede local. Não é preciso
+        ter internet. Para configurar o Wi-Fi de 2,4 GHz ou consultar o IP da
+        placa, use a conexão USB.
+      </p>
+      <label>
+        IP do controlador{" "}
+        <input
+          inputMode="decimal"
+          value={ip}
+          onChange={(e) => setIp(e.target.value.trim())}
+        />
+      </label>
+      <button
+        className="hub-button hub-primary"
+        disabled={
+          !/^(192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[01])\.)/.test(ip) ||
+          ip.split(".").length !== 4 ||
+          !ip
+            .split(".")
+            .every((n) => /^(0|[1-9]\d{0,2})$/.test(n) && Number(n) < 256)
+        }
+        onClick={() =>
+          window.open(
+            "http://" + ip + "/#controlador",
+            "_blank",
+            "noopener,noreferrer",
+          )
+        }
+      >
+        Conectar por Wi-Fi
+      </button>
+      <small>
+        Abre o Hub da placa em outra aba. Salve o endereço local nos favoritos
+        para acessar sem internet.
+      </small>
+    </section>
+  );
+}
 export function Controller() {
+  const [webKey, setWebKey] = useState("");
+  const [address, setAddress] = useState("");
   const connection = useRef<UsbController | null>(null);
   const disposed = useRef(false);
   const [connected, setConnected] = useState(false);
@@ -182,6 +279,7 @@ export function Controller() {
     if (version !== "WC1")
       throw Error("Atualize o firmware para configurar a rede pelo USB.");
     if (readSsid) setSsid(decode(encoded));
+    setAddress(ip === "-" ? "" : ip);
     setNetwork(
       ip !== "-"
         ? `IP ${ip}`
@@ -204,6 +302,8 @@ export function Controller() {
       const reply = await device.request("CONTROLLER NAME GET");
       setCanName(reply.startsWith("NAME,"));
       setName(reply.startsWith("NAME,") ? decode(reply.slice(5)) : "");
+      const key = await device.request("WEB KEY");
+      setWebKey(/^[a-f0-9]{24}$/.test(key) ? key : "");
       setConnected(true);
     } catch (error) {
       connection.current = null;
@@ -309,35 +409,50 @@ export function Controller() {
   return (
     <main className="hub-program controller-page">
       <h1>Controlador</h1>
-      {!connected && (
-        <p>Conecte o controlador ao computador pelo cabo USB de dados.</p>
+      <Wireless address={address} />
+      {connected && webKey && (
+        <details>
+          <summary>Ver chave de execução Wi-Fi</summary>
+          <code>{webKey}</code>
+          <p>Use somente em uma rede local de confiança.</p>
+        </details>
       )}
-      {!serial && (
-        <p>Abra o Hub local no Chrome ou no Edge para acessar a porta USB.</p>
-      )}
-      {!connected ? (
-        <button
-          className="hub-button hub-primary"
-          disabled={!serial || busy}
-          onClick={() => void run(connect)}
-        >
-          Conectar por USB
-        </button>
-      ) : (
-        <button
-          className="hub-button"
-          disabled={busy}
-          onClick={() =>
-            onDevice(async (device) => {
-              await device.close();
-              connection.current = null;
-              setPassword("");
-              setNetworks([]);
-            })
-          }
-        >
-          Desconectar
-        </button>
+      {direct ? null : (
+        <>
+          <h2>USB</h2>
+          {!connected && (
+            <p>Conecte o controlador ao computador pelo cabo USB de dados.</p>
+          )}
+          {!serial && (
+            <p>
+              Abra o Hub local no Chrome ou no Edge para acessar a porta USB.
+            </p>
+          )}
+          {!connected ? (
+            <button
+              className="hub-button hub-primary"
+              disabled={!serial || busy}
+              onClick={() => void run(connect)}
+            >
+              Conectar por USB
+            </button>
+          ) : (
+            <button
+              className="hub-button"
+              disabled={busy}
+              onClick={() =>
+                onDevice(async (device) => {
+                  await device.close();
+                  connection.current = null;
+                  setPassword("");
+                  setNetworks([]);
+                })
+              }
+            >
+              Desconectar
+            </button>
+          )}
+        </>
       )}
       {connected && (
         <>

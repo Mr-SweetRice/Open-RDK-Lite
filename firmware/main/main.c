@@ -1765,6 +1765,42 @@ static const char *wifi_setup(const char *command, char *response, size_t length
     return idle ? wifi_link_set_config(command + 9) : "ERR BUSY";
 }
 
+
+#include "esp_random.h"
+static char web_key[25];
+static unsigned web_id;
+static int64_t web_deadline;
+static void load_web_key(void) {
+    nvs_handle_t store;
+    if(nvs_open("rdk_wifi",NVS_READWRITE,&store)!=ESP_OK) return;
+    size_t size=sizeof(web_key);
+    if(nvs_get_str(store,"web_key",web_key,&size)!=ESP_OK || size!=sizeof(web_key)){
+        uint8_t bytes[12];
+        esp_fill_random(bytes,sizeof(bytes));
+        for(int i=0;i<12;i++) snprintf(web_key+i*2,3,"%02x",bytes[i]);
+        if(nvs_set_str(store,"web_key",web_key)!=ESP_OK || nvs_commit(store)!=ESP_OK) web_key[0]=0;
+    }
+    nvs_close(store);
+}
+// Called only by the serial link task, which owns the Lua upload buffer.
+static const char *web_command(const char *cmd,char *out,size_t cap) {
+    unsigned id;
+    char op[8];
+    if(sscanf(cmd,"%7s %u",op,&id)!=2 || !id || id>16777215 ||
+        (strcmp(op,"BEGIN") && strcmp(op,"PUT") && strcmp(op,"RUN") &&
+         strcmp(op,"STOP") && strcmp(op,"POLL") && strcmp(op,"TRACE") && strcmp(op,"FAIL"))) return "ERR CMD";
+    if(rdk_lua_busy() && (web_id!=id || !strcmp(op,"RUN"))) return "ERR BUSY";
+    const char *r=rdk_lua_command(cmd,out,cap,false);
+    if(!strcmp(op,"RUN") && !strcmp(r,"OK")) {
+        web_id=id;
+        web_deadline=esp_timer_get_time()+800000;
+    }
+    if(!strncmp(r,"LR,",3)){
+        if(web_id==id && !strncmp(r,"LR,RUN,",7)) web_deadline=esp_timer_get_time()+800000;
+        return append_motor_sample(out,cap,strlen(out));
+    }
+    return r;
+}
 static size_t respond(const uint8_t *request, uint8_t *frame, bool network)
 {
     const size_t len = request[0];
@@ -1784,6 +1820,10 @@ static size_t respond(const uint8_t *request, uint8_t *frame, bool network)
     char response[RDK_MAX_PAYLOAD + 1];
     const char *key = wifi_link_key();
     if (memchr(command, '\0', len)) return rdk_reply(frame, type, seq, "ERR");
+    if (!network && type == RDK_CMD && !strcmp(command,"WEB KEY"))
+        return rdk_reply(frame,type,seq,web_key[0]?web_key:"ERR");
+    if (!network && type == RDK_CMD && !strncmp(command,"WEB ",4))
+        return rdk_reply(frame,type,seq,web_command(command+4,response,sizeof(response)));
     if (type == RDK_CMD && !strncmp(command, "LUA ", 4)) {
         const char *reply = rdk_lua_command(command + 4, response, sizeof(response), network);
         if (reply == response && !strncmp(response, "LR,", 3))
@@ -1859,10 +1899,87 @@ static bool parse_byte(link_parser_t *parser, uint8_t byte, int64_t now)
     return rdk_feed(&parser->frame, byte);
 }
 
+
+#include "esp_http_server.h"
+#include "esp_partition.h"
+static esp_err_t page_get(httpd_req_t *req) {
+    const esp_partition_t *part=esp_partition_find_first(ESP_PARTITION_TYPE_DATA,0x40,"hub");
+    uint32_t len=0;
+    if(!part || esp_partition_read(part,0,&len,4)!=ESP_OK || len<100 || len>part->size-4)
+        return httpd_resp_send_500(req);
+    httpd_resp_set_type(req,"text/html; charset=utf-8");
+    httpd_resp_set_hdr(req,"Content-Encoding","gzip");
+    httpd_resp_set_hdr(req,"Cache-Control","no-cache");
+    httpd_resp_set_hdr(req,"X-Frame-Options","DENY");
+    char chunk[2048];
+    for(uint32_t i=0;i<len;){
+        size_t n=len-i>sizeof(chunk)?sizeof(chunk):len-i;
+        if(esp_partition_read(part,4+i,chunk,n)!=ESP_OK || httpd_resp_send_chunk(req,chunk,n)!=ESP_OK) return ESP_FAIL;
+        i+=n;
+    }
+    return httpd_resp_send_chunk(req,NULL,0);
+}
+static esp_err_t status_get(httpd_req_t *req){
+    motor_sample_t s={0};
+    xQueuePeek(motor_samples,&s,0);
+    char json[192];
+    snprintf(json,sizeof(json),"{\"hub\":1,\"ms\":%" PRId64 ",\"counts\":[%" PRId64 ",%" PRId64 ",%" PRId64 ",%" PRId64 "]}",
+        esp_timer_get_time()/1000,s.count[0],s.count[1],s.count[2],s.count[3]);
+    httpd_resp_set_type(req,"application/json");
+    httpd_resp_set_hdr(req,"Cache-Control","no-store");
+    return httpd_resp_sendstr(req,json);
+}
+
+typedef struct { uint32_t token; int64_t expires; char text[201]; } web_msg_t;
+static QueueHandle_t web_in,web_out;
+static esp_err_t lua_post(httpd_req_t *req){
+    char origin[80], host[64], expected[80], key[25];
+    if(!web_key[0] || httpd_req_get_hdr_value_str(req,"Host",host,sizeof(host))!=ESP_OK ||
+       httpd_req_get_hdr_value_str(req,"Origin",origin,sizeof(origin))!=ESP_OK ||
+       snprintf(expected,sizeof(expected),"http://%s",host)<0 || strcmp(expected,origin) ||
+       httpd_req_get_hdr_value_str(req,"X-RDK-Key",key,sizeof(key))!=ESP_OK ||
+       strcmp(key,web_key)) return httpd_resp_send_err(req,HTTPD_403_FORBIDDEN,"Chave inválida");
+    static uint32_t seq;
+    web_msg_t msg={.token=++seq};
+    if(req->content_len<1 || req->content_len>196) return httpd_resp_send_err(req,HTTPD_400_BAD_REQUEST,"Invalid request");
+    for(int off=0;off<req->content_len;){
+        int n=httpd_req_recv(req,msg.text+off,req->content_len-off);
+        if(n<=0) return ESP_FAIL;
+        off+=n;
+    }
+    if(strlen(msg.text)!=req->content_len) return httpd_resp_send_err(req,HTTPD_400_BAD_REQUEST,"Invalid request");
+    msg.expires=esp_timer_get_time()+200000;
+    if(!xQueueSend(web_in,&msg,0)) return httpd_resp_send_500(req);
+    while(xQueueReceive(web_out,&msg,pdMS_TO_TICKS(300))){
+        if(msg.token!=seq) continue;
+        httpd_resp_set_type(req,"text/plain; charset=utf-8");
+        httpd_resp_set_hdr(req,"Cache-Control","no-store");
+        return httpd_resp_sendstr(req,msg.text);
+    }
+    return httpd_resp_send_500(req);
+}
+static void start_http(void){
+    load_web_key();
+    web_in=xQueueCreate(1,sizeof(web_msg_t));
+    web_out=xQueueCreate(1,sizeof(web_msg_t));
+    if(!web_in || !web_out) return;
+    httpd_config_t cfg=HTTPD_DEFAULT_CONFIG();
+    cfg.stack_size=8192;
+    cfg.max_open_sockets=3;
+    cfg.lru_purge_enable=true;
+    httpd_handle_t server=NULL;
+    if(httpd_start(&server,&cfg)!=ESP_OK) return;
+    httpd_uri_t page={.uri="/",.method=HTTP_GET,.handler=page_get};
+    httpd_uri_t status={.uri="/hub/status",.method=HTTP_GET,.handler=status_get};
+    httpd_uri_t lua={.uri="/hub/lua",.method=HTTP_POST,.handler=lua_post};
+    httpd_register_uri_handler(server,&lua);
+    httpd_register_uri_handler(server,&page);
+    httpd_register_uri_handler(server,&status);
+}
 static void link_task(void *arg)
 {
     (void)arg;
-    wifi_link_start(); // USB remains usable if the network is unavailable.
+    if(wifi_link_start()==ESP_OK) start_http(); // USB remains usable if the network is unavailable.
     link_parser_t usb = {0}, network = {0};
     int fd = -1;
     bool authenticated = false;
@@ -1873,6 +1990,18 @@ static void link_task(void *arg)
         uint8_t bytes[128], reply[RDK_FRAME_MAX];
         const int received = serial_link_read(bytes, sizeof(bytes));
         int64_t now = esp_timer_get_time();
+        if(web_id && (!rdk_lua_busy() || now>=web_deadline)){
+            if(rdk_lua_busy()) rdk_lua_cancel();
+            web_id=0;
+        }
+        web_msg_t msg;
+        if(web_in && xQueueReceive(web_in,&msg,0)){
+            char out[201];
+            const char *result=(authenticated || now>=msg.expires) ? "ERR BUSY" :
+                web_command(msg.text,out,sizeof(out));
+            strlcpy(msg.text,result,sizeof(msg.text));
+            xQueueOverwrite(web_out,&msg);
+        }
         if (!authenticated) {
             for (int i = 0; i < received; ++i) {
                 if (parse_byte(&usb, bytes[i], now)) {

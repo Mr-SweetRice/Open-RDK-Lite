@@ -1,3 +1,5 @@
+import { direct, supportsUsb } from "./Controller";
+import { executeDirect } from "./executeDirect";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Bot,
@@ -50,8 +52,11 @@ type Point = Pick<RobotPose, "x" | "y">;
 type EncoderSample = Extract<RobotEvent, { type: "counts" }>;
 const online = "Encoders conectados";
 const connecting = "Conectando ao robô via Wi-Fi…";
-const localHubRequired =
-  "Abra o Hub pelo servidor local para conectar ao robô.";
+const localHubRequired = direct
+  ? "Execução por Wi-Fi local"
+  : supportsUsb
+    ? "Executar abre a seleção USB. Para Wi-Fi, abra o IP da placa em Controlador."
+    : "Para executar por Wi-Fi, abra o IP da placa em Controlador.";
 const motorNumber = new Intl.NumberFormat("pt-BR", {
   minimumFractionDigits: 1,
   maximumFractionDigits: 2,
@@ -95,6 +100,7 @@ export function Programming({ drive }: { drive: ModelDrive | null }) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [status, setStatus] = useState("Pronto para executar");
   const [storageError, setStorageError] = useState("");
+  const [runKey, setRunKey] = useState("");
   const [connection, setConnection] = useState(
     localRobotBridge() ? connecting : localHubRequired,
   );
@@ -425,13 +431,15 @@ export function Programming({ drive }: { drive: ModelDrive | null }) {
     };
     let outcome = "";
     try {
-      await runRobot(plan, controller.signal, (event) => {
+      const receive = (event: RobotEvent) => {
         if (controller.signal.aborted) return;
         if (event.type === "block") highlight(event.id);
         if (event.type === "light")
           draw({ ...currentPose.current, light: event.value });
         receiveTelemetry(event);
-      });
+      };
+      if (localRobotBridge()) await runRobot(plan, controller.signal, receive);
+      else await executeDirect(plan, controller.signal, receive, runKey.trim());
       outcome = "Programa concluído no robô";
     } catch (error) {
       outcome = (error as Error).message;
@@ -467,6 +475,10 @@ export function Programming({ drive }: { drive: ModelDrive | null }) {
               className="hub-button hub-stop"
               onClick={() => {
                 setStatus("Solicitando parada…");
+                if (!localRobotBridge()) {
+                  run.current?.abort();
+                  return;
+                }
                 void fetch("/api/rdk/stop", {
                   method: "POST",
                   headers: { "Content-Type": "application/json" },
@@ -484,7 +496,9 @@ export function Programming({ drive }: { drive: ModelDrive | null }) {
             <button
               className="hub-button hub-primary"
               onClick={() => void execute()}
-              disabled={!localRobotBridge() || libraryBusy}
+              disabled={
+                (!localRobotBridge() && !direct && !supportsUsb) || libraryBusy
+              }
             >
               <Play size={17} /> Executar
             </button>
@@ -493,6 +507,19 @@ export function Programming({ drive }: { drive: ModelDrive | null }) {
       </div>
       <div className="program-target">
         <span role="status">{connection}</span>
+        {direct && (
+          <label>
+            Chave de execução{" "}
+            <input
+              type="password"
+              autoComplete="off"
+              placeholder="Obtida via USB"
+              disabled={running}
+              value={runKey}
+              onChange={(e) => setRunKey(e.target.value)}
+            />
+          </label>
+        )}
         <button
           type="button"
           className="hub-button"
