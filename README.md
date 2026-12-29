@@ -1,8 +1,39 @@
 # Open-RDK Lite
+O Open-RDK Lite é um kit de robótica com um ambiente de desenvolvimento completo, que integra três etapas principais:
 
-Kit de robótica para com controlador baseado no ESP32-S3 com um programa completo Web local para modelagem e programação de robôs em blocos e Lua,  configuração do controlador e ajuste dos motores.
+Construção digital do robô → Programação → Simulação ou montagem física
 
-Uma tarefa lê os encoders a 500 Hz. O controle pode operar a 100, 125, 250 ou 500 Hz. A calibração do M1 usa 250 Hz, com um ciclo de 4 ms.
+A proposta consiste em um controlador principal programável, equipado com diversos recursos e interfaces para a conexão de sensores e atuadores, permitindo o desenvolvimento de diferentes projetos robóticos.
+
+No Open-RDK Lite Hub, o usuário constrói seu robô por meio de blocos que representam o controlador, os sensores e os atuadores, criando um modelo digital completo em uma interface intuitiva e interativa.
+
+Após a construção digital e a programação, o usuário pode optar por dois caminhos:
+- Simulação: testar o funcionamento do robô em um ambiente virtual, validar a programação e realizar ajustes antes da montagem física.
+- Montagem física: construir o robô utilizando os componentes físicos correspondentes ao modelo digital e transferir a programação para o controlador.
+Essa integração entre os ambientes físico e virtual proporciona maior flexibilidade ao processo de aprendizagem e desenvolvimento de projetos robóticos.
+Descrição do hardware:
+
+1. Controlador
+O controlador principal possui os seguintes recursos:
+- Display OLED;
+- Unidade de medição inercial (IMU);
+- Oito portas I²C independentes, destinadas principalmente à conexão de sensores;
+- Quatro portas para motores com encoder;
+- Seis portas para servomotores;
+- Entrada de alimentação para baterias 2S de 7,4 V.
+2. Sensores
+Atualmente, ainda não foram integrados sensores externos à plataforma. Para a fase alfa do projeto, está prevista a integração dos seguintes sensores:
+- TCS34725 – sensor de cor;
+- VL53L0X – sensor de distância por tempo de voo (ToF);
+- VL53L1X – sensor de distância de maior alcance por tempo de voo (ToF).
+Também está previsto o desenvolvimento de um sensor de linha próprio, com oito canais de leitura e comunicação via I²C.
+
+Adicionalmente, considera-se a integração de sensores de pressão, umidade, temperatura e frequência cardíaca.
+3. Atuadores
+Atualmente, a plataforma dispõe de um sistema de controle completo para os seguintes motores de corrente contínua (CC) com encoder:
+- JGA25-371;
+- N20.
+A plataforma também oferece suporte a servomotores de 9 g, permitindo a conexão de até seis unidades simultaneamente para aplicações que envolvam controle de posição, mecanismos articulados, garras e braços robóticos.
 
 ## Estrutura do repositório
 
