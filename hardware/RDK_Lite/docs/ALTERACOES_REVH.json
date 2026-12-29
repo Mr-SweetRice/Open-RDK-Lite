@@ -1,0 +1,35 @@
+{
+  "revision": "H",
+  "i2c": {
+    "sda_gpio": 1,
+    "scl_gpio": 2,
+    "upstream": [
+      "U12",
+      "U13",
+      "J27"
+    ],
+    "external_channels": 8,
+    "pullups": [
+      "R94",
+      "R95"
+    ],
+    "removed": [
+      "R112",
+      "R113"
+    ]
+  },
+  "servo_gpios": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "new_connectors": [
+    "J29",
+    "J30"
+  ],
+  "pca9685": false,
+  "fuses_unchanged": true
+}

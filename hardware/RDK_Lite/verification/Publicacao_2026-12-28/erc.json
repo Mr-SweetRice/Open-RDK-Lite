@@ -1,0 +1,89 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-28T22:12:13-0300",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062",
+            "violations": []
+        },
+        {
+            "path": "/01_USB/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/8bd377ba-c025-5100-a6da-89424791e2f0",
+            "violations": []
+        },
+        {
+            "path": "/02_Bateria/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/78b8d880-3d76-5c50-a70c-55a4b38e99fe",
+            "violations": []
+        },
+        {
+            "path": "/03_Buck_5V/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/2a1f987c-b476-53f2-bee5-92e06015f8e1",
+            "violations": []
+        },
+        {
+            "path": "/04_Seletor_5V/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/639cd310-ce83-5b84-b09a-474c18eb8d39",
+            "violations": []
+        },
+        {
+            "path": "/05_Regulador_3V3/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/51d9e695-c461-5f82-84e5-6a6c488bc977",
+            "violations": []
+        },
+        {
+            "path": "/06_ESP32/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374",
+            "violations": []
+        },
+        {
+            "path": "/07_Motores/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/2f1c72d2-d527-515e-b30c-c54403afbae5",
+            "violations": []
+        },
+        {
+            "path": "/08_Motores/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/e85b545f-c677-5886-9ed5-52c4ea3ada2e",
+            "violations": []
+        },
+        {
+            "path": "/09_Servos/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/7ca6e83c-b0cd-51e8-ab28-837098c1cca5",
+            "violations": []
+        },
+        {
+            "path": "/10_Expansor_I2C/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/bba5aee0-fdc8-5465-8c97-005736b09550",
+            "violations": []
+        },
+        {
+            "path": "/11_IMU_OLED/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/2cd08472-1349-5280-ac4d-e2643fbd5d90",
+            "violations": []
+        },
+        {
+            "path": "/12_Botoes/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/6d0dadf3-8042-5bd8-89c8-85cd1468413f",
+            "violations": []
+        },
+        {
+            "path": "/13_RGB/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/27078543-fd48-53ac-bd9e-a9fa62c9c3c6",
+            "violations": []
+        },
+        {
+            "path": "/14_Buzzer/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/8485ee33-bf09-5614-9c31-8f1f919a58c5",
+            "violations": []
+        },
+        {
+            "path": "/15_Indicadores/",
+            "uuid_path": "/3de55a3c-d96a-5dc7-8355-222c0a276062/baf89c4e-9791-54f5-80d1-95b57ccc474c",
+            "violations": []
+        }
+    ],
+    "source": "RDK_Lite.kicad_sch"
+}

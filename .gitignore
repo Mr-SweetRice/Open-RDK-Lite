@@ -7,3 +7,14 @@ __pycache__/
 /firmware/sdkconfig*.local*
 /panel/target/
 /panel/*.wifi-key
+
+# KiCad: local settings, locks, caches and generated output
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.lck
+**/*-backups/
+**/_autosave-*
+**/fp-info-cache
+/hardware/RDK_Lite/Output/
+/hardware/RDK_Lite/Output.zip

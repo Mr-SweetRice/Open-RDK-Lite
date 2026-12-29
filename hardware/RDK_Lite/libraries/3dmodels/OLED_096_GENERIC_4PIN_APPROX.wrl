@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Approximate package envelope; not a manufacturer mechanical model.
+Transform { translation 0.00000 0.00000 0.63780 children [ Shape { appearance Appearance { material Material { diffuseColor 0.16 0.18 0.20 } } geometry Box { size 10.62992 10.62992 1.18110 } } ] }
+Transform { translation 0.00000 -0.00000 0.03150 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.73 0.76 } } geometry Box { size 0.66929 0.66929 0.06299 } } ] }
+Transform { translation 0.00000 -1.00000 0.03150 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.73 0.76 } } geometry Box { size 0.66929 0.66929 0.06299 } } ] }
+Transform { translation 0.00000 -2.00000 0.03150 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.73 0.76 } } geometry Box { size 0.66929 0.66929 0.06299 } } ] }
+Transform { translation 0.00000 -3.00000 0.03150 children [ Shape { appearance Appearance { material Material { diffuseColor 0.72 0.73 0.76 } } geometry Box { size 0.66929 0.66929 0.06299 } } ] }

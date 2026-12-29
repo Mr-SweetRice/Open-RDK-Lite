@@ -1,0 +1,565 @@
+{
+  "sha256": "824e6619cc54ce19ef4c7ff298b22e1bae47cd7053170ba715bb0678713421db",
+  "capacitors": [
+    {
+      "cap": "C66",
+      "value": "10u 10V",
+      "ic": "U9",
+      "pin": "2",
+      "net": "3V3",
+      "pad_center_distance_mm": 6.277,
+      "cap_pad_xy": [
+        206.475,
+        72.4
+      ],
+      "ic_pad_xy": [
+        212.75,
+        72.25
+      ]
+    },
+    {
+      "cap": "C67",
+      "value": "1u 10V",
+      "ic": "U9",
+      "pin": "2",
+      "net": "3V3",
+      "pad_center_distance_mm": 2.46,
+      "cap_pad_xy": [
+        210.3,
+        72.475
+      ],
+      "ic_pad_xy": [
+        212.75,
+        72.25
+      ]
+    },
+    {
+      "cap": "C68",
+      "value": "100n 10V",
+      "ic": "U9",
+      "pin": "2",
+      "net": "3V3",
+      "pad_center_distance_mm": 4.507,
+      "cap_pad_xy": [
+        208.25,
+        72.5
+      ],
+      "ic_pad_xy": [
+        212.75,
+        72.25
+      ]
+    },
+    {
+      "cap": "C51",
+      "value": "10u 16V",
+      "ic": "U7",
+      "pin": "8",
+      "net": "VBAT_SYSTEM",
+      "pad_center_distance_mm": 1.831,
+      "cap_pad_xy": [
+        197.97,
+        115.466134
+      ],
+      "ic_pad_xy": [
+        196.14,
+        115.536134
+      ]
+    },
+    {
+      "cap": "C52",
+      "value": "10u 16V",
+      "ic": "U7",
+      "pin": "8",
+      "net": "VBAT_SYSTEM",
+      "pad_center_distance_mm": 3.05,
+      "cap_pad_xy": [
+        197.97,
+        118.476134
+      ],
+      "ic_pad_xy": [
+        196.14,
+        116.036134
+      ]
+    },
+    {
+      "cap": "C53",
+      "value": "100n 16V",
+      "ic": "U7",
+      "pin": "8",
+      "net": "VBAT_SYSTEM",
+      "pad_center_distance_mm": 3.197,
+      "cap_pad_xy": [
+        198.17,
+        112.566134
+      ],
+      "ic_pad_xy": [
+        196.14,
+        115.036134
+      ]
+    },
+    {
+      "cap": "C49",
+      "value": "100n 16V",
+      "ic": "U7",
+      "pin": "7",
+      "net": "Net-(U7-BOOT)",
+      "pad_center_distance_mm": 1.594,
+      "cap_pad_xy": [
+        196.1,
+        118.696134
+      ],
+      "ic_pad_xy": [
+        195.59,
+        117.186134
+      ]
+    },
+    {
+      "cap": "C62",
+      "value": "10u 16V",
+      "ic": "U8",
+      "pin": "3",
+      "net": "5V_SERVO",
+      "pad_center_distance_mm": 4.211,
+      "cap_pad_xy": [
+        207.25,
+        88.5
+      ],
+      "ic_pad_xy": [
+        207.55,
+        84.3
+      ]
+    },
+    {
+      "cap": "C63",
+      "value": "100n 16V",
+      "ic": "U8",
+      "pin": "3",
+      "net": "5V_SERVO",
+      "pad_center_distance_mm": 2.035,
+      "cap_pad_xy": [
+        207.175,
+        86.3
+      ],
+      "ic_pad_xy": [
+        207.55,
+        84.3
+      ]
+    },
+    {
+      "cap": "C64",
+      "value": "22u 10V tantalo",
+      "ic": "U8",
+      "pin": "2",
+      "net": "3V3",
+      "pad_center_distance_mm": 2.915,
+      "cap_pad_xy": [
+        203.75,
+        75.5
+      ],
+      "ic_pad_xy": [
+        205.25,
+        78.0
+      ]
+    },
+    {
+      "cap": "C70",
+      "value": "10n 16V",
+      "ic": "U10",
+      "pin": "11",
+      "net": "Net-(U10-VCP)",
+      "pad_center_distance_mm": 2.421,
+      "cap_pad_xy": [
+        227.1,
+        113.1
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        114.025
+      ]
+    },
+    {
+      "cap": "C71",
+      "value": "2.2u 10V",
+      "ic": "U10",
+      "pin": "14",
+      "net": "Net-(U10-VINT)",
+      "pad_center_distance_mm": 2.261,
+      "cap_pad_xy": [
+        227.1,
+        116.3
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        115.975
+      ]
+    },
+    {
+      "cap": "C72",
+      "value": "100n 16V",
+      "ic": "U10",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 6.862,
+      "cap_pad_xy": [
+        231.3,
+        108.1
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        114.675
+      ]
+    },
+    {
+      "cap": "C73",
+      "value": "22u 16V",
+      "ic": "U10",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 4.266,
+      "cap_pad_xy": [
+        230.6,
+        110.6
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        114.675
+      ]
+    },
+    {
+      "cap": "C74",
+      "value": "100u 16V low ESR",
+      "ic": "U10",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 9.494,
+      "cap_pad_xy": [
+        222.0,
+        120.7
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        114.675
+      ]
+    },
+    {
+      "cap": "C75",
+      "value": "10n 16V",
+      "ic": "U11",
+      "pin": "11",
+      "net": "Net-(U11-VCP)",
+      "pad_center_distance_mm": 2.461,
+      "cap_pad_xy": [
+        227.1,
+        119.4
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        120.425
+      ]
+    },
+    {
+      "cap": "C76",
+      "value": "2.2u 10V",
+      "ic": "U11",
+      "pin": "14",
+      "net": "Net-(U11-VINT)",
+      "pad_center_distance_mm": 2.241,
+      "cap_pad_xy": [
+        227.1,
+        122.5
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        122.375
+      ]
+    },
+    {
+      "cap": "C77",
+      "value": "100n 16V",
+      "ic": "U11",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 7.364,
+      "cap_pad_xy": [
+        231.2,
+        128.2
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        121.075
+      ]
+    },
+    {
+      "cap": "C78",
+      "value": "22u 16V",
+      "ic": "U11",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 4.854,
+      "cap_pad_xy": [
+        230.45,
+        125.8
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        121.075
+      ]
+    },
+    {
+      "cap": "C79",
+      "value": "100u 16V low ESR",
+      "ic": "U11",
+      "pin": "12",
+      "net": "VM_MOTOR",
+      "pad_center_distance_mm": 8.647,
+      "cap_pad_xy": [
+        222.0,
+        116.5
+      ],
+      "ic_pad_xy": [
+        229.3375,
+        121.075
+      ]
+    },
+    {
+      "cap": "C84",
+      "value": "100n 10V",
+      "ic": "U12",
+      "pin": "24",
+      "net": "3V3",
+      "pad_center_distance_mm": 6.845,
+      "cap_pad_xy": [
+        245.875,
+        107.3
+      ],
+      "ic_pad_xy": [
+        252.575,
+        105.9
+      ]
+    },
+    {
+      "cap": "C85",
+      "value": "1u 10V",
+      "ic": "U12",
+      "pin": "24",
+      "net": "3V3",
+      "pad_center_distance_mm": 6.682,
+      "cap_pad_xy": [
+        245.9,
+        105.6
+      ],
+      "ic_pad_xy": [
+        252.575,
+        105.9
+      ]
+    },
+    {
+      "cap": "C94",
+      "value": "100n 10V",
+      "ic": "U13",
+      "pin": "8",
+      "net": "3V3",
+      "pad_center_distance_mm": 2.491,
+      "cap_pad_xy": [
+        242.2025,
+        102.7
+      ],
+      "ic_pad_xy": [
+        240.7725,
+        100.66
+      ]
+    },
+    {
+      "cap": "C95",
+      "value": "100n 10V",
+      "ic": "U13",
+      "pin": "5",
+      "net": "3V3",
+      "pad_center_distance_mm": 2.368,
+      "cap_pad_xy": [
+        240.5525,
+        102.7
+      ],
+      "ic_pad_xy": [
+        239.11,
+        100.8225
+      ]
+    },
+    {
+      "cap": "C96",
+      "value": "1u 10V",
+      "ic": "U13",
+      "pin": "8",
+      "net": "3V3",
+      "pad_center_distance_mm": 2.75,
+      "cap_pad_xy": [
+        238.9225,
+        102.695
+      ],
+      "ic_pad_xy": [
+        240.7725,
+        100.66
+      ]
+    },
+    {
+      "cap": "C97",
+      "value": "10u 10V",
+      "ic": "U13",
+      "pin": "8",
+      "net": "3V3",
+      "pad_center_distance_mm": 4.252,
+      "cap_pad_xy": [
+        237.0525,
+        102.72
+      ],
+      "ic_pad_xy": [
+        240.7725,
+        100.66
+      ]
+    },
+    {
+      "cap": "C103",
+      "value": "100n 10V",
+      "ic": "D3",
+      "pin": "1",
+      "net": "3V3",
+      "pad_center_distance_mm": 21.949,
+      "cap_pad_xy": [
+        183.65,
+        104.3
+      ],
+      "ic_pad_xy": [
+        204.26,
+        96.75
+      ]
+    }
+  ],
+  "usb": {
+    "USB_DP": {
+      "total_planar_copper_length_mm": 49.44941727985557,
+      "widths_mm": [
+        0.2
+      ],
+      "vias": [
+        {
+          "xy": [
+            210.0,
+            87.8
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "nearest_gnd_via_mm": null
+        },
+        {
+          "xy": [
+            182.7,
+            94.2
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "nearest_gnd_via_mm": null
+        }
+      ]
+    },
+    "USB_DM": {
+      "total_planar_copper_length_mm": 45.90137494688774,
+      "widths_mm": [
+        0.2
+      ],
+      "vias": [
+        {
+          "xy": [
+            186.0,
+            82.7
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "nearest_gnd_via_mm": null
+        },
+        {
+          "xy": [
+            204.4,
+            87.2
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "nearest_gnd_via_mm": null
+        },
+        {
+          "xy": [
+            181.1,
+            84.5
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "nearest_gnd_via_mm": null
+        },
+        {
+          "xy": [
+            209.6,
+            87.2
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "nearest_gnd_via_mm": null
+        }
+      ]
+    }
+  },
+  "bad_vias": [
+    {
+      "xy": [
+        200.94,
+        90.07
+      ],
+      "net": "5V_SERVO",
+      "diameter": 0.5,
+      "drill": 1.0
+    },
+    {
+      "xy": [
+        195.67,
+        115.136134
+      ],
+      "net": "VBAT_SYSTEM",
+      "diameter": 0.5,
+      "drill": 1.0
+    },
+    {
+      "xy": [
+        181.479,
+        94.4
+      ],
+      "net": "3V3",
+      "diameter": 0.5,
+      "drill": 1.0
+    },
+    {
+      "xy": [
+        205.25,
+        77.9
+      ],
+      "net": "3V3",
+      "diameter": 0.5,
+      "drill": 1.0
+    },
+    {
+      "xy": [
+        204.1,
+        77.9
+      ],
+      "net": "3V3",
+      "diameter": 0.5,
+      "drill": 1.0
+    },
+    {
+      "xy": [
+        181.479,
+        104.3
+      ],
+      "net": "3V3",
+      "diameter": 0.5,
+      "drill": 1.0
+    }
+  ]
+}

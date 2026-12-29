@@ -1,0 +1,21 @@
+Open-RDK Lite — Hardware
+Copyright 2026 Henrique Scander Coelho
+
+The original hardware design sources and accompanying technical documentation
+under hardware/ are explicitly licensed under CERN-OHL-P-2.0, except for
+third-party material and software as identified in README.md and THIRD_PARTY.md.
+See LICENSE for the complete licence and warranty disclaimer.
+
+Source location:
+https://github.com/Mr-SweetRice/Open-RDK-Lite/tree/main/hardware
+
+Original Python automation and audit scripts remain under the repository's
+Apache-2.0 software licence. Third-party symbols, footprints, 3D models and
+reference documents retain their respective copyright and licence notices.
+
+Publication notice — 2026-12-28:
+Imported the existing KiCad design into hardware/RDK_Lite, included portable
+libraries and review evidence, and added project context and licence notices.
+Changed only the PCB plot output path to the relative directory Output;
+electrical design, placement and routing were not modified by this import.
+This development revision is not approved for manufacturing.

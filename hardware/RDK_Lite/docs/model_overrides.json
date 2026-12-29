@@ -1,0 +1,99 @@
+{
+  "Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12": {
+    "filename": "HRO_TYPE-C-31-M-12_DETAILED.step",
+    "offset": [
+      -4.45,
+      -3.65,
+      0
+    ],
+    "rotate": [
+      -90,
+      0,
+      0
+    ],
+    "models": [
+      "HRO_TYPE-C-31-M-12_DETAILED.step"
+    ],
+    "source": "https://github.com/keebio/Keebio-Parts.pretty/blob/master/3dmodels/HRO%20%20TYPE-C-31-M-12.step",
+    "quality": "STEP detalhado - modelo comunitario do HRO TYPE-C-31-M-12",
+    "license": "MIT (repositorio Keebio)"
+  },
+  "Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal": {
+    "filename": "AMASS_XT30PW-M_DETAILED.step",
+    "offset": [
+      -2.5,
+      10,
+      0
+    ],
+    "rotate": [
+      -90,
+      0,
+      0
+    ],
+    "models": [
+      "AMASS_XT30PW-M_DETAILED.step"
+    ],
+    "source": "https://github.com/mjbots/moteus/blob/main/hw/c1/3d/XT30PW-M.step",
+    "quality": "STEP detalhado - modelo do XT30PW-M distribuido por mjbots",
+    "license": "Apache-2.0 (repositorio moteus)"
+  },
+  "OLED_096_GENERIC_4PIN": {
+    "filename": "OLED_096_GENERIC_4PIN_DETAILED.wrl",
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotate": [
+      0,
+      0,
+      0
+    ],
+    "models": [
+      "OLED_096_GENERIC_4PIN_DETAILED.wrl",
+      "OLED_096_GENERIC_4PIN_DETAILED.step"
+    ],
+    "source": "Modelo parametrico local; scripts/build_oled_3d.py; OLED generico autorizado pelo usuario",
+    "quality": "generico detalhado - placa, vidro, area ativa, flex e header; dimensoes nominais, nao de fabricante",
+    "license": "Gerado para este projeto"
+  },
+  "Button_Switch_SMD__SW_SPDT_CK_JS102011SAQN": {
+    "filename": "JS102011SAQN_RECONSTRUCTED.wrl",
+    "models": [
+      "JS102011SAQN_RECONSTRUCTED.wrl"
+    ],
+    "source": "https://www.ckswitches.com/media/1422/js.pdf",
+    "quality": "Reconstrucao visual local baseada no desenho dimensional; nao CAD do fabricante",
+    "license": "Gerado para este projeto",
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotate": [
+      0,
+      0,
+      0
+    ]
+  },
+  "Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias": {
+    "filename": "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.step",
+    "models": [
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.step",
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.wrl"
+    ],
+    "source": "KiCad Package_SO.3dshapes/HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm",
+    "quality": "Modelo comunitario KiCad do encapsulamento HTSSOP-16; mascara/vias pertencem ao footprint",
+    "license": "KiCad library license; embedded model notices preserved",
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotate": [
+      0,
+      0,
+      0
+    ]
+  }
+}

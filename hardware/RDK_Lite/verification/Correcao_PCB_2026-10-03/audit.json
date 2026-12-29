@@ -1,0 +1,57 @@
+{
+  "footprints_unchanged": true,
+  "footprints": 107,
+  "gnd_vias": 135,
+  "usb": {
+    "USB_DP": {
+      "sum_planar_length_mm": 45.68910971873093,
+      "vias": [
+        {
+          "position": [
+            180.0,
+            85.7
+          ],
+          "copper_mm": 0.6,
+          "drill_mm": 0.3,
+          "nearest_gnd_via_mm": 2.549510658930656
+        },
+        {
+          "position": [
+            210.0,
+            85.7
+          ],
+          "copper_mm": 0.6,
+          "drill_mm": 0.3,
+          "nearest_gnd_via_mm": 1.2041594578792318
+        }
+      ],
+      "opposite_gnd_centerline_samples": 455,
+      "total_samples": 927
+    },
+    "USB_DM": {
+      "sum_planar_length_mm": 45.65853600114042,
+      "vias": [
+        {
+          "position": [
+            180.0,
+            84.9
+          ],
+          "copper_mm": 0.6,
+          "drill_mm": 0.3,
+          "nearest_gnd_via_mm": 1.8601083301789234
+        },
+        {
+          "position": [
+            210.0,
+            84.9
+          ],
+          "copper_mm": 0.6,
+          "drill_mm": 0.3,
+          "nearest_gnd_via_mm": 0.9000000000000057
+        }
+      ],
+      "opposite_gnd_centerline_samples": 535,
+      "total_samples": 927
+    }
+  }
+}

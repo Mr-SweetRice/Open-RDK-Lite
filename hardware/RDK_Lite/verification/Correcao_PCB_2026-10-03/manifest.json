@@ -1,0 +1,29 @@
+{
+  "pcb_sha256": "d12427164de4626d537dcb8a937ee1ea55f055c78bad45934751f55d06c18a3d",
+  "pro_sha256": "6ce9fe88cc69095c6264b5fabc5b9638c80fdc4ab11ee37aa34456ca9704f223",
+  "schematics_sha256": {
+    "08_Motores.kicad_sch": "0668a5bab2b2a28f1a4ff3ef1b541642cddc900ce2deef6c06da824c8006b1eb",
+    "03_Buck_5V.kicad_sch": "b76547bdae43e4409fc02b1303a1e46baf4e1c2472f9a31191e6f33b652d58a2",
+    "09_Servos.kicad_sch": "6f69a9b17db8996576b1ad0f42c3a0b140d40c958f58252180d5cd66be225aa8",
+    "13_RGB.kicad_sch": "738013cb72d8bbc6f6ff76206422d1a2a5e9971e697bb30e28d11912f7da2cee",
+    "12_Botoes.kicad_sch": "c8b48f1cc2db93c2279092c791b9e365f08789629e6a375eb6431a782371fb57",
+    "04_Seletor_5V.kicad_sch": "43b7db27d414c09376128179bf4e0b4fbe3ee5673b6df589b46e37a0dd33c5fd",
+    "14_Buzzer.kicad_sch": "776cc9a9a5233ed18a7ecffb6af8211213bf7626847861aaf1dcdf99d330bef2",
+    "10_Expansor_I2C.kicad_sch": "8eea4af042a24e66c2f0a1ebeee3020172285a1007c927068a51655260fadd1b",
+    "11_IMU_OLED.kicad_sch": "111a4bb384268cd8dc7792cbb71079cf8b2b5fff40cd2bf5837f796b6cee4d8d",
+    "06_ESP32.kicad_sch": "3e632c882e5313b243578ae17c0e2aff59957025ad8c20f7ad7858bbccb0d4cf",
+    "15_Indicadores.kicad_sch": "268746dc647699ef5250f3734376c476ff2b8f7d99893509b45b3c8aa2d64294",
+    "02_Bateria.kicad_sch": "5f73e5e497ddf7a351c3cac4d6ad03f438172832114139d0593fc7d09c54d127",
+    "05_Regulador_3V3.kicad_sch": "ce27bd47217292b6690dfb034f52b2da393bc13d6351fd97ba19beaf4556218b",
+    "01_USB.kicad_sch": "b36864a50ac40e151753cfb5c4baec7bb1c7b6ec53ff9fb0ff704e38c5013c5a",
+    "07_Motores.kicad_sch": "314719250b89992a7394d1028e4216f0677f30888ebcfe987d0db02fac29a249",
+    "RDK_Lite.kicad_sch": "b15e936f5c18852b22d65320a5a1d7d723694e99928717c2b97548fd1a652596"
+  },
+  "footprints_unchanged": true,
+  "footprints": 107,
+  "warnings_by_type": {
+    "silk_overlap": 59,
+    "silk_over_copper": 36,
+    "silk_edge_clearance": 5
+  }
+}

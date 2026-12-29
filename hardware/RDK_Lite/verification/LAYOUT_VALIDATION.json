@@ -1,0 +1,94 @@
+{
+  "connectivity_preserved": true,
+  "component_metadata_and_uuids_preserved": true,
+  "pin_nodes_compared": 465,
+  "physical_components": 133,
+  "sheets": 16,
+  "one_port_per_external_net_per_sheet": true,
+  "local_labels": 0,
+  "erc_errors": 0,
+  "existing_erc_warnings": 8,
+  "note": "Warnings concern pre-existing encoder GPIOs tied to 3V3. This report validates the layout rewrite, not electrical fitness.",
+  "pages": {
+    "08_Motores": {
+      "symbols": 11,
+      "wires": 81,
+      "ports": 8
+    },
+    "03_Buck_5V": {
+      "symbols": 17,
+      "wires": 73,
+      "ports": 4
+    },
+    "09_Servos": {
+      "symbols": 6,
+      "wires": 43,
+      "ports": 8
+    },
+    "13_RGB": {
+      "symbols": 6,
+      "wires": 37,
+      "ports": 3
+    },
+    "12_Botoes": {
+      "symbols": 8,
+      "wires": 34,
+      "ports": 5
+    },
+    "04_Seletor_5V": {
+      "symbols": 12,
+      "wires": 60,
+      "ports": 4
+    },
+    "14_Buzzer": {
+      "symbols": 6,
+      "wires": 32,
+      "ports": 3
+    },
+    "10_Expansor_I2C": {
+      "symbols": 13,
+      "wires": 124,
+      "ports": 5
+    },
+    "11_IMU_OLED": {
+      "symbols": 7,
+      "wires": 45,
+      "ports": 4
+    },
+    "06_ESP32": {
+      "symbols": 12,
+      "wires": 107,
+      "ports": 29
+    },
+    "15_Indicadores": {
+      "symbols": 6,
+      "wires": 32,
+      "ports": 4
+    },
+    "02_Bateria": {
+      "symbols": 13,
+      "wires": 62,
+      "ports": 4
+    },
+    "05_Regulador_3V3": {
+      "symbols": 5,
+      "wires": 18,
+      "ports": 3
+    },
+    "01_USB": {
+      "symbols": 9,
+      "wires": 49,
+      "ports": 5
+    },
+    "07_Motores": {
+      "symbols": 11,
+      "wires": 81,
+      "ports": 8
+    },
+    "RDK_Lite": {
+      "symbols": 0,
+      "wires": 0,
+      "ports": 0
+    }
+  }
+}

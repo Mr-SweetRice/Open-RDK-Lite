@@ -1,0 +1,3586 @@
+{
+  "sha256": "d12427164de4626d537dcb8a937ee1ea55f055c78bad45934751f55d06c18a3d",
+  "assumptions": {
+    "copper_um": 35,
+    "via_plating_um": 25,
+    "thickness_mm": 1.6,
+    "rho_cu_ohm_m": 1.724e-08,
+    "temperature_C": 20,
+    "warning": "Whole-segment route sums, not equivalent-network resistances; no ground return/contact/component resistance; via plating assumed. Thermal formula is screening, not a board simulation."
+  },
+  "paths": [
+    {
+      "label": "Bateria \u00e0 chave",
+      "from": "J4.1",
+      "to": "SW1.2",
+      "net": "Net-(J4-Pin_1)",
+      "screening_current_A": 6,
+      "sum_segment_length_mm": 10.95574818618083,
+      "sum_segment_R_ohm": 0.005396488535135929,
+      "min_trace_width_mm": 1.0,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "fa9e31d2-d08f-47ec-b222-f245a5a1dbaf",
+          "type": "track",
+          "start": [
+            184.3,
+            116.08
+          ],
+          "end": [
+            178.83,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.73574818618083,
+          "r_ohm": 0.003810408535135929,
+          "net": "Net-(J4-Pin_1)"
+        },
+        {
+          "uuid": "68735229-2c71-4afd-8ce1-643127f5329a",
+          "type": "track",
+          "start": [
+            184.3,
+            119.3
+          ],
+          "end": [
+            184.3,
+            116.08
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.22,
+          "r_ohm": 0.0015860800000000001,
+          "net": "Net-(J4-Pin_1)"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "75cf4ea1-fc62-49a3-9a2e-5d2e83851fda",
+          "type": "pad",
+          "ref": "J4",
+          "pin": "1",
+          "position": [
+            184.3,
+            119.3
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(J4-Pin_1)"
+        },
+        {
+          "uuid": "68735229-2c71-4afd-8ce1-643127f5329a",
+          "type": "track",
+          "start": [
+            184.3,
+            119.3
+          ],
+          "end": [
+            184.3,
+            116.08
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.22,
+          "r_ohm": 0.0015860800000000001,
+          "net": "Net-(J4-Pin_1)"
+        },
+        {
+          "uuid": "fa9e31d2-d08f-47ec-b222-f245a5a1dbaf",
+          "type": "track",
+          "start": [
+            184.3,
+            116.08
+          ],
+          "end": [
+            178.83,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.73574818618083,
+          "r_ohm": 0.003810408535135929,
+          "net": "Net-(J4-Pin_1)"
+        },
+        {
+          "uuid": "7073d75b-c5a3-44e9-b1a5-121bc6a9b398",
+          "type": "pad",
+          "ref": "SW1",
+          "pin": "2",
+          "position": [
+            178.83,
+            110.61
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(J4-Pin_1)"
+        }
+      ]
+    },
+    {
+      "label": "Chave ao buck",
+      "from": "SW1.3",
+      "to": "U7.8",
+      "net": "VBAT_SYSTEM",
+      "screening_current_A": 4,
+      "sum_segment_length_mm": 14.014786087917987,
+      "sum_segment_R_ohm": 0.007983930576817198,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "af592a92-04d0-4f5f-9010-78e03aa4c70a",
+          "type": "track",
+          "start": [
+            183.53,
+            110.61
+          ],
+          "end": [
+            191.143866,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.613866,
+          "r_ohm": 0.0037503728525714285,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "1e644ae9-2ce0-498f-aef2-bc83b7154cae",
+          "type": "track",
+          "start": [
+            191.143866,
+            110.61
+          ],
+          "end": [
+            195.67,
+            115.136134
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 6.400920087917986,
+          "r_ohm": 0.0031529103518773164,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "e3fdc7ed-6dff-48f5-b39e-e55873492d2d",
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "e9c89485-c5e3-497a-aeef-c6c5b3d7c5d6",
+          "type": "pad",
+          "ref": "SW1",
+          "pin": "3",
+          "position": [
+            183.53,
+            110.61
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "af592a92-04d0-4f5f-9010-78e03aa4c70a",
+          "type": "track",
+          "start": [
+            183.53,
+            110.61
+          ],
+          "end": [
+            191.143866,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.613866,
+          "r_ohm": 0.0037503728525714285,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "1e644ae9-2ce0-498f-aef2-bc83b7154cae",
+          "type": "track",
+          "start": [
+            191.143866,
+            110.61
+          ],
+          "end": [
+            195.67,
+            115.136134
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 6.400920087917986,
+          "r_ohm": 0.0031529103518773164,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "e3fdc7ed-6dff-48f5-b39e-e55873492d2d",
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "322bbb44-eb60-41fa-a008-250f2faad873",
+          "type": "pad",
+          "ref": "U7",
+          "pin": "8",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ]
+    },
+    {
+      "label": "Chave a F1",
+      "from": "SW1.3",
+      "to": "F1.1",
+      "net": "VBAT_SYSTEM",
+      "screening_current_A": 4.8,
+      "sum_segment_length_mm": 48.24030161667174,
+      "sum_segment_R_ohm": 0.024842441654409048,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "5c7aef69-1cc5-4f98-af34-ffa45190b1b8",
+          "type": "track",
+          "start": [
+            207.748,
+            108.6
+          ],
+          "end": [
+            215.0,
+            108.6
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.252,
+          "r_ohm": 0.003572128,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "27922706-50a2-462f-a099-d74c2854afbf",
+          "type": "track",
+          "start": [
+            206.048,
+            106.9
+          ],
+          "end": [
+            207.748,
+            108.6
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.4041630560342617,
+          "r_ohm": 0.0011842220310294479,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "54d74917-4f20-4e68-84aa-d09d06b13669",
+          "type": "track",
+          "start": [
+            202.158866,
+            106.9
+          ],
+          "end": [
+            206.048,
+            106.9
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.889134,
+          "r_ohm": 0.0019156762902857144,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "318b6508-6ec3-4959-ae47-7897f437fc92",
+          "type": "track",
+          "start": [
+            201.199,
+            107.859866
+          ],
+          "end": [
+            202.158866,
+            106.9
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.3574555152608132,
+          "r_ohm": 0.0006686438023741834,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "c0fe5fca-31bd-4051-b20a-569e21716443",
+          "type": "track",
+          "start": [
+            201.199,
+            119.356268
+          ],
+          "end": [
+            201.199,
+            107.859866
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 11.496402,
+          "r_ohm": 0.005662799156571429,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "8181a069-1538-4317-a35d-4244cf3cbe81",
+          "type": "track",
+          "start": [
+            199.984268,
+            120.571
+          ],
+          "end": [
+            201.199,
+            119.356268
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.7178904690485945,
+          "r_ohm": 0.0008461837624685077,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "ffadf96e-f1c7-4a8d-8b86-c44598781385",
+          "type": "track",
+          "start": [
+            197.97,
+            119.37
+          ],
+          "end": [
+            199.171,
+            120.571
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.6984704884100874,
+          "r_ohm": 0.0008366180348625688,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "9611614f-bc4a-4047-a4cc-bcc1927b3c0a",
+          "type": "track",
+          "start": [
+            197.97,
+            115.466134
+          ],
+          "end": [
+            197.97,
+            118.476134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.01,
+          "r_ohm": 0.00148264,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "246d901a-2679-4be3-85a0-431a8522bab3",
+          "type": "track",
+          "start": [
+            196.14,
+            115.036134
+          ],
+          "end": [
+            197.54,
+            115.036134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.4,
+          "r_ohm": 0.0006896,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "af592a92-04d0-4f5f-9010-78e03aa4c70a",
+          "type": "track",
+          "start": [
+            183.53,
+            110.61
+          ],
+          "end": [
+            191.143866,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.613866,
+          "r_ohm": 0.0037503728525714285,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "1e644ae9-2ce0-498f-aef2-bc83b7154cae",
+          "type": "track",
+          "start": [
+            191.143866,
+            110.61
+          ],
+          "end": [
+            195.67,
+            115.136134
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 6.400920087917986,
+          "r_ohm": 0.0031529103518773164,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "e3fdc7ed-6dff-48f5-b39e-e55873492d2d",
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "e9c89485-c5e3-497a-aeef-c6c5b3d7c5d6",
+          "type": "pad",
+          "ref": "SW1",
+          "pin": "3",
+          "position": [
+            183.53,
+            110.61
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "af592a92-04d0-4f5f-9010-78e03aa4c70a",
+          "type": "track",
+          "start": [
+            183.53,
+            110.61
+          ],
+          "end": [
+            191.143866,
+            110.61
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.613866,
+          "r_ohm": 0.0037503728525714285,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "1e644ae9-2ce0-498f-aef2-bc83b7154cae",
+          "type": "track",
+          "start": [
+            191.143866,
+            110.61
+          ],
+          "end": [
+            195.67,
+            115.136134
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 6.400920087917986,
+          "r_ohm": 0.0031529103518773164,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "e3fdc7ed-6dff-48f5-b39e-e55873492d2d",
+          "type": "via",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "322bbb44-eb60-41fa-a008-250f2faad873",
+          "type": "pad",
+          "ref": "U7",
+          "pin": "8",
+          "position": [
+            195.67,
+            115.136134
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "246d901a-2679-4be3-85a0-431a8522bab3",
+          "type": "track",
+          "start": [
+            196.14,
+            115.036134
+          ],
+          "end": [
+            197.54,
+            115.036134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.4,
+          "r_ohm": 0.0006896,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "a88093c5-8516-4d8f-8a76-0c0e47646a45",
+          "type": "pad",
+          "ref": "C51",
+          "pin": "1",
+          "position": [
+            197.97,
+            115.466134
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "9611614f-bc4a-4047-a4cc-bcc1927b3c0a",
+          "type": "track",
+          "start": [
+            197.97,
+            115.466134
+          ],
+          "end": [
+            197.97,
+            118.476134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.01,
+          "r_ohm": 0.00148264,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "ffadf96e-f1c7-4a8d-8b86-c44598781385",
+          "type": "track",
+          "start": [
+            197.97,
+            119.37
+          ],
+          "end": [
+            199.171,
+            120.571
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.6984704884100874,
+          "r_ohm": 0.0008366180348625688,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "8181a069-1538-4317-a35d-4244cf3cbe81",
+          "type": "track",
+          "start": [
+            199.984268,
+            120.571
+          ],
+          "end": [
+            201.199,
+            119.356268
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.7178904690485945,
+          "r_ohm": 0.0008461837624685077,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "c0fe5fca-31bd-4051-b20a-569e21716443",
+          "type": "track",
+          "start": [
+            201.199,
+            119.356268
+          ],
+          "end": [
+            201.199,
+            107.859866
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 11.496402,
+          "r_ohm": 0.005662799156571429,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "318b6508-6ec3-4959-ae47-7897f437fc92",
+          "type": "track",
+          "start": [
+            201.199,
+            107.859866
+          ],
+          "end": [
+            202.158866,
+            106.9
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.3574555152608132,
+          "r_ohm": 0.0006686438023741834,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "54d74917-4f20-4e68-84aa-d09d06b13669",
+          "type": "track",
+          "start": [
+            202.158866,
+            106.9
+          ],
+          "end": [
+            206.048,
+            106.9
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.889134,
+          "r_ohm": 0.0019156762902857144,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "27922706-50a2-462f-a099-d74c2854afbf",
+          "type": "track",
+          "start": [
+            206.048,
+            106.9
+          ],
+          "end": [
+            207.748,
+            108.6
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.4041630560342617,
+          "r_ohm": 0.0011842220310294479,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "5c7aef69-1cc5-4f98-af34-ffa45190b1b8",
+          "type": "track",
+          "start": [
+            207.748,
+            108.6
+          ],
+          "end": [
+            215.0,
+            108.6
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.252,
+          "r_ohm": 0.003572128,
+          "net": "VBAT_SYSTEM"
+        },
+        {
+          "uuid": "1b98fb41-1d5c-4365-ada9-461fb6f1cbbf",
+          "type": "pad",
+          "ref": "F1",
+          "pin": "1",
+          "position": [
+            215.0,
+            108.6
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBAT_SYSTEM"
+        }
+      ]
+    },
+    {
+      "label": "F1 a U10",
+      "from": "F1.2",
+      "to": "U10.12",
+      "net": "VM_MOTOR",
+      "screening_current_A": 3,
+      "sum_segment_length_mm": 17.7331367132979,
+      "sum_segment_R_ohm": 0.017469672967843186,
+      "min_trace_width_mm": 0.5,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "3f233233-1fb3-4655-bde6-83ebd7793fe6",
+          "type": "track",
+          "start": [
+            223.825,
+            114.675
+          ],
+          "end": [
+            229.3375,
+            114.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.5125,
+          "r_ohm": 0.005430600000000001,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "05511eda-e69c-4088-939a-da33b377d937",
+          "type": "track",
+          "start": [
+            222.0,
+            116.5
+          ],
+          "end": [
+            223.825,
+            114.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.5809397513308987,
+          "r_ohm": 0.002542594360739697,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "5841576c-fa48-48dc-9447-1ab0467e99aa",
+          "type": "track",
+          "start": [
+            222.0,
+            114.07758
+          ],
+          "end": [
+            222.0,
+            116.5
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.42242,
+          "r_ohm": 0.00238642976,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "4af5ca9a-4421-4945-a3fe-774e88f1dec6",
+          "type": "track",
+          "start": [
+            217.8,
+            109.87758
+          ],
+          "end": [
+            222.0,
+            114.07758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.939696961967,
+          "r_ohm": 0.005851450035674919,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "aa833fb3-36a0-459a-a2d5-79dec4fdfba0",
+          "type": "track",
+          "start": [
+            217.8,
+            108.6
+          ],
+          "end": [
+            217.8,
+            109.87758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.27758,
+          "r_ohm": 0.0012585988114285713,
+          "net": "VM_MOTOR"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "43892955-57b5-49b2-b860-27ae204921b4",
+          "type": "pad",
+          "ref": "F1",
+          "pin": "2",
+          "position": [
+            217.8,
+            108.6
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "aa833fb3-36a0-459a-a2d5-79dec4fdfba0",
+          "type": "track",
+          "start": [
+            217.8,
+            108.6
+          ],
+          "end": [
+            217.8,
+            109.87758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.27758,
+          "r_ohm": 0.0012585988114285713,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "4af5ca9a-4421-4945-a3fe-774e88f1dec6",
+          "type": "track",
+          "start": [
+            217.8,
+            109.87758
+          ],
+          "end": [
+            222.0,
+            114.07758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.939696961967,
+          "r_ohm": 0.005851450035674919,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "5841576c-fa48-48dc-9447-1ab0467e99aa",
+          "type": "track",
+          "start": [
+            222.0,
+            114.07758
+          ],
+          "end": [
+            222.0,
+            116.5
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.42242,
+          "r_ohm": 0.00238642976,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "05511eda-e69c-4088-939a-da33b377d937",
+          "type": "track",
+          "start": [
+            222.0,
+            116.5
+          ],
+          "end": [
+            223.825,
+            114.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.5809397513308987,
+          "r_ohm": 0.002542594360739697,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "3f233233-1fb3-4655-bde6-83ebd7793fe6",
+          "type": "track",
+          "start": [
+            223.825,
+            114.675
+          ],
+          "end": [
+            229.3375,
+            114.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.5125,
+          "r_ohm": 0.005430600000000001,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "83d363de-b4d0-41f1-bca0-553cbd678fc8",
+          "type": "pad",
+          "ref": "U10",
+          "pin": "12",
+          "position": [
+            229.3375,
+            114.675
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VM_MOTOR"
+        }
+      ]
+    },
+    {
+      "label": "F1 a U11",
+      "from": "F1.2",
+      "to": "U11.12",
+      "net": "VM_MOTOR",
+      "screening_current_A": 3,
+      "sum_segment_length_mm": 20.802196961967,
+      "sum_segment_R_ohm": 0.020493135749960634,
+      "min_trace_width_mm": 0.5,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "84d229a7-4eb1-46c0-ba8b-93317734f4ba",
+          "type": "track",
+          "start": [
+            222.375,
+            121.075
+          ],
+          "end": [
+            229.3375,
+            121.075
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 6.9625,
+          "r_ohm": 0.006859057142857144,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "f222e737-5a7f-47d5-a200-f0077e0278b4",
+          "type": "track",
+          "start": [
+            222.0,
+            116.5
+          ],
+          "end": [
+            222.0,
+            120.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.2,
+          "r_ohm": 0.0041376,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "5841576c-fa48-48dc-9447-1ab0467e99aa",
+          "type": "track",
+          "start": [
+            222.0,
+            114.07758
+          ],
+          "end": [
+            222.0,
+            116.5
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.42242,
+          "r_ohm": 0.00238642976,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "4af5ca9a-4421-4945-a3fe-774e88f1dec6",
+          "type": "track",
+          "start": [
+            217.8,
+            109.87758
+          ],
+          "end": [
+            222.0,
+            114.07758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.939696961967,
+          "r_ohm": 0.005851450035674919,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "aa833fb3-36a0-459a-a2d5-79dec4fdfba0",
+          "type": "track",
+          "start": [
+            217.8,
+            108.6
+          ],
+          "end": [
+            217.8,
+            109.87758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.27758,
+          "r_ohm": 0.0012585988114285713,
+          "net": "VM_MOTOR"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "43892955-57b5-49b2-b860-27ae204921b4",
+          "type": "pad",
+          "ref": "F1",
+          "pin": "2",
+          "position": [
+            217.8,
+            108.6
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "aa833fb3-36a0-459a-a2d5-79dec4fdfba0",
+          "type": "track",
+          "start": [
+            217.8,
+            108.6
+          ],
+          "end": [
+            217.8,
+            109.87758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.27758,
+          "r_ohm": 0.0012585988114285713,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "4af5ca9a-4421-4945-a3fe-774e88f1dec6",
+          "type": "track",
+          "start": [
+            217.8,
+            109.87758
+          ],
+          "end": [
+            222.0,
+            114.07758
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 5.939696961967,
+          "r_ohm": 0.005851450035674919,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "5841576c-fa48-48dc-9447-1ab0467e99aa",
+          "type": "track",
+          "start": [
+            222.0,
+            114.07758
+          ],
+          "end": [
+            222.0,
+            116.5
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.42242,
+          "r_ohm": 0.00238642976,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "f222e737-5a7f-47d5-a200-f0077e0278b4",
+          "type": "track",
+          "start": [
+            222.0,
+            116.5
+          ],
+          "end": [
+            222.0,
+            120.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.2,
+          "r_ohm": 0.0041376,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "61f898b3-bf5c-4cd4-8e5c-986853fdc180",
+          "type": "pad",
+          "ref": "C74",
+          "pin": "1",
+          "position": [
+            222.0,
+            120.7
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "84d229a7-4eb1-46c0-ba8b-93317734f4ba",
+          "type": "track",
+          "start": [
+            222.375,
+            121.075
+          ],
+          "end": [
+            229.3375,
+            121.075
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 6.9625,
+          "r_ohm": 0.006859057142857144,
+          "net": "VM_MOTOR"
+        },
+        {
+          "uuid": "a6e7df04-981c-4967-8329-1a173435885f",
+          "type": "pad",
+          "ref": "U11",
+          "pin": "12",
+          "position": [
+            229.3375,
+            121.075
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VM_MOTOR"
+        }
+      ]
+    },
+    {
+      "label": "USB a D8",
+      "from": "J1.A4",
+      "to": "D8.2",
+      "net": "VBUS_USB",
+      "screening_current_A": 3,
+      "sum_segment_length_mm": 6.914334652057825,
+      "sum_segment_R_ohm": 0.0068116073943701085,
+      "min_trace_width_mm": 0.5,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "9bd64313-8c93-41dc-84a8-2a779a450044",
+          "type": "track",
+          "start": [
+            178.86,
+            83.34
+          ],
+          "end": [
+            179.796,
+            82.404
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.323703894381217,
+          "r_ohm": 0.001304037436521839,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "6e3eddd0-a7a9-4d37-bda4-45a31c5c19d4",
+          "type": "track",
+          "start": [
+            179.796,
+            82.404
+          ],
+          "end": [
+            182.359484,
+            82.404
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.563484,
+          "r_ohm": 0.002525397952,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "1f3d6993-ad75-4bbf-8411-471a4e355cc0",
+          "type": "track",
+          "start": [
+            182.359484,
+            82.404
+          ],
+          "end": [
+            184.5,
+            84.544516
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 3.027146757676608,
+          "r_ohm": 0.0029821720058482697,
+          "net": "VBUS_USB"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "1c28d30d-4d23-4781-97d4-deb7d742583c",
+          "type": "pad",
+          "ref": "J1",
+          "pin": "A4",
+          "position": [
+            178.0,
+            83.34
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "9bd64313-8c93-41dc-84a8-2a779a450044",
+          "type": "track",
+          "start": [
+            178.86,
+            83.34
+          ],
+          "end": [
+            179.796,
+            82.404
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.323703894381217,
+          "r_ohm": 0.001304037436521839,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "6e3eddd0-a7a9-4d37-bda4-45a31c5c19d4",
+          "type": "track",
+          "start": [
+            179.796,
+            82.404
+          ],
+          "end": [
+            182.359484,
+            82.404
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.563484,
+          "r_ohm": 0.002525397952,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "1f3d6993-ad75-4bbf-8411-471a4e355cc0",
+          "type": "track",
+          "start": [
+            182.359484,
+            82.404
+          ],
+          "end": [
+            184.5,
+            84.544516
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 3.027146757676608,
+          "r_ohm": 0.0029821720058482697,
+          "net": "VBUS_USB"
+        },
+        {
+          "uuid": "0e1acf81-d807-4b84-a196-45bd3032bbba",
+          "type": "pad",
+          "ref": "D8",
+          "pin": "2",
+          "position": [
+            184.5,
+            85.7
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "VBUS_USB"
+        }
+      ]
+    },
+    {
+      "label": "D8 a F2",
+      "from": "D8.1",
+      "to": "F2.1",
+      "net": "Net-(D8-K)",
+      "screening_current_A": 3,
+      "sum_segment_length_mm": 11.030113267570425,
+      "sum_segment_R_ohm": 0.010866237299023664,
+      "min_trace_width_mm": 0.5,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "2c942dbc-5c3b-4b4b-b53f-90b2dc87c1db",
+          "type": "track",
+          "start": [
+            188.8,
+            85.7
+          ],
+          "end": [
+            193.65,
+            85.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.85,
+          "r_ohm": 0.004777942857142857,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "71b5cbe9-4d3d-4008-957c-4e6acc05d2bf",
+          "type": "track",
+          "start": [
+            193.65,
+            85.7
+          ],
+          "end": [
+            198.02,
+            90.07
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 6.180113267570426,
+          "r_ohm": 0.006088294441880808,
+          "net": "Net-(D8-K)"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "1397eb8d-70f9-4e41-afd6-95a6eca8fc5c",
+          "type": "pad",
+          "ref": "D8",
+          "pin": "1",
+          "position": [
+            188.8,
+            85.7
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "2c942dbc-5c3b-4b4b-b53f-90b2dc87c1db",
+          "type": "track",
+          "start": [
+            188.8,
+            85.7
+          ],
+          "end": [
+            193.65,
+            85.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.85,
+          "r_ohm": 0.004777942857142857,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "71b5cbe9-4d3d-4008-957c-4e6acc05d2bf",
+          "type": "track",
+          "start": [
+            193.65,
+            85.7
+          ],
+          "end": [
+            198.02,
+            90.07
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 6.180113267570426,
+          "r_ohm": 0.006088294441880808,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "61931289-cc3c-489f-9df0-bea79bd5e4e2",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "1",
+          "position": [
+            198.02,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(D8-K)"
+        }
+      ]
+    },
+    {
+      "label": "D9 a F2",
+      "from": "D9.1",
+      "to": "F2.1",
+      "net": "Net-(D8-K)",
+      "screening_current_A": 4,
+      "sum_segment_length_mm": 19.37479364188578,
+      "sum_segment_R_ohm": 0.00954346978246031,
+      "min_trace_width_mm": 1.0,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "d3b2d654-ac1f-479e-8bd8-e16e8d1a5c0b",
+          "type": "track",
+          "start": [
+            199.22,
+            108.72
+          ],
+          "end": [
+            196.2,
+            105.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.270924958366747,
+          "r_ohm": 0.0021037356080640776,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "25e451f4-a715-499e-a571-c177943a26c6",
+          "type": "track",
+          "start": [
+            196.2,
+            105.7
+          ],
+          "end": [
+            196.2,
+            93.17
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 12.53,
+          "r_ohm": 0.00617192,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "6900866e-4183-491b-b23c-8fef36d00044",
+          "type": "track",
+          "start": [
+            196.2,
+            93.17
+          ],
+          "end": [
+            198.02,
+            91.35
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.5738686835190334,
+          "r_ohm": 0.0012678141743962324,
+          "net": "Net-(D8-K)"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "f94aa959-1079-4751-96fe-c42c580d8aaa",
+          "type": "pad",
+          "ref": "D9",
+          "pin": "1",
+          "position": [
+            199.22,
+            108.72
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "d3b2d654-ac1f-479e-8bd8-e16e8d1a5c0b",
+          "type": "track",
+          "start": [
+            199.22,
+            108.72
+          ],
+          "end": [
+            196.2,
+            105.7
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.270924958366747,
+          "r_ohm": 0.0021037356080640776,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "25e451f4-a715-499e-a571-c177943a26c6",
+          "type": "track",
+          "start": [
+            196.2,
+            105.7
+          ],
+          "end": [
+            196.2,
+            93.17
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 12.53,
+          "r_ohm": 0.00617192,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "6900866e-4183-491b-b23c-8fef36d00044",
+          "type": "track",
+          "start": [
+            196.2,
+            93.17
+          ],
+          "end": [
+            198.02,
+            91.35
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.5738686835190334,
+          "r_ohm": 0.0012678141743962324,
+          "net": "Net-(D8-K)"
+        },
+        {
+          "uuid": "61931289-cc3c-489f-9df0-bea79bd5e4e2",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "1",
+          "position": [
+            198.02,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "Net-(D8-K)"
+        }
+      ]
+    },
+    {
+      "label": "Indutor a D9",
+      "from": "L3.2",
+      "to": "D9.2",
+      "net": "5V_BUCK",
+      "screening_current_A": 4,
+      "sum_segment_length_mm": 22.827662199007797,
+      "sum_segment_R_ohm": 0.011244254180311268,
+      "min_trace_width_mm": 1.0,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "f2677b4f-bc1c-4c1c-82a8-bbc761ac107a",
+          "type": "track",
+          "start": [
+            203.52,
+            108.72
+          ],
+          "end": [
+            203.52,
+            110.455134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.735134,
+          "r_ohm": 0.0008546774331428572,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "6ca89f96-7665-47c0-8f10-37c9a0a4016d",
+          "type": "track",
+          "start": [
+            203.52,
+            110.455134
+          ],
+          "end": [
+            205.43,
+            112.365134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.7011479041326116,
+          "r_ohm": 0.0013305082819213207,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "f6840839-195e-44c3-ba48-82ced9283d3a",
+          "type": "track",
+          "start": [
+            202.43,
+            114.366134
+          ],
+          "end": [
+            204.431,
+            112.365134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.8298413383085634,
+          "r_ohm": 0.0013938989906411325,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "d9843caf-a4c8-42d1-a336-01bf91762c17",
+          "type": "track",
+          "start": [
+            202.425,
+            126.496134
+          ],
+          "end": [
+            202.425,
+            114.371134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 12.125,
+          "r_ohm": 0.005972428571428571,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "841733b5-0383-4e91-895d-aff34d67a95f",
+          "type": "track",
+          "start": [
+            199.995,
+            124.066134
+          ],
+          "end": [
+            202.425,
+            126.496134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.436538956566621,
+          "r_ohm": 0.0016927409031773871,
+          "net": "5V_BUCK"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "4709c2e4-abe4-49ab-b6b3-f04fa08518a5",
+          "type": "pad",
+          "ref": "L3",
+          "pin": "2",
+          "position": [
+            199.17,
+            124.066134
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "841733b5-0383-4e91-895d-aff34d67a95f",
+          "type": "track",
+          "start": [
+            199.995,
+            124.066134
+          ],
+          "end": [
+            202.425,
+            126.496134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 3.436538956566621,
+          "r_ohm": 0.0016927409031773871,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "d9843caf-a4c8-42d1-a336-01bf91762c17",
+          "type": "track",
+          "start": [
+            202.425,
+            126.496134
+          ],
+          "end": [
+            202.425,
+            114.371134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 12.125,
+          "r_ohm": 0.005972428571428571,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "f6840839-195e-44c3-ba48-82ced9283d3a",
+          "type": "track",
+          "start": [
+            202.43,
+            114.366134
+          ],
+          "end": [
+            204.431,
+            112.365134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.8298413383085634,
+          "r_ohm": 0.0013938989906411325,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "6ca89f96-7665-47c0-8f10-37c9a0a4016d",
+          "type": "track",
+          "start": [
+            203.52,
+            110.455134
+          ],
+          "end": [
+            205.43,
+            112.365134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 2.7011479041326116,
+          "r_ohm": 0.0013305082819213207,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "f2677b4f-bc1c-4c1c-82a8-bbc761ac107a",
+          "type": "track",
+          "start": [
+            203.52,
+            108.72
+          ],
+          "end": [
+            203.52,
+            110.455134
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.735134,
+          "r_ohm": 0.0008546774331428572,
+          "net": "5V_BUCK"
+        },
+        {
+          "uuid": "1ee77e75-d766-4218-ad0c-eb7cd96a954c",
+          "type": "pad",
+          "ref": "D9",
+          "pin": "2",
+          "position": [
+            203.52,
+            108.72
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_BUCK"
+        }
+      ]
+    },
+    {
+      "label": "5V ao regulador",
+      "from": "F2.2",
+      "to": "U8.3",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 10.410010460205266,
+      "sum_segment_R_ohm": 0.0069748165809696795,
+      "min_trace_width_mm": 0.5,
+      "vias": [],
+      "mandatory_items": [
+        {
+          "uuid": "2e049a78-996d-4274-bdfd-c7524b22e8e3",
+          "type": "track",
+          "start": [
+            207.175,
+            86.3
+          ],
+          "end": [
+            207.175,
+            84.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.625,
+          "r_ohm": 0.001600857142857143,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "82c7aa25-feed-4085-8077-00ba04569f7c",
+          "type": "track",
+          "start": [
+            207.25,
+            88.5
+          ],
+          "end": [
+            207.25,
+            86.375
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.125,
+          "r_ohm": 0.0020934285714285716,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "b1371224-465f-4aef-a426-08459508df4f",
+          "type": "track",
+          "start": [
+            206.405,
+            90.07
+          ],
+          "end": [
+            207.25,
+            89.225
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.1950104602052654,
+          "r_ohm": 0.0005886280095411078,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "cf9221bf-47b9-438f-a7fd-2ae07bc12f2a",
+          "type": "track",
+          "start": [
+            200.94,
+            90.07
+          ],
+          "end": [
+            206.405,
+            90.07
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 5.465,
+          "r_ohm": 0.002691902857142857,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "cf9221bf-47b9-438f-a7fd-2ae07bc12f2a",
+          "type": "track",
+          "start": [
+            200.94,
+            90.07
+          ],
+          "end": [
+            206.405,
+            90.07
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 5.465,
+          "r_ohm": 0.002691902857142857,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "b1371224-465f-4aef-a426-08459508df4f",
+          "type": "track",
+          "start": [
+            206.405,
+            90.07
+          ],
+          "end": [
+            207.25,
+            89.225
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 1.1950104602052654,
+          "r_ohm": 0.0005886280095411078,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "82c7aa25-feed-4085-8077-00ba04569f7c",
+          "type": "track",
+          "start": [
+            207.25,
+            88.5
+          ],
+          "end": [
+            207.25,
+            86.375
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 2.125,
+          "r_ohm": 0.0020934285714285716,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "2e049a78-996d-4274-bdfd-c7524b22e8e3",
+          "type": "track",
+          "start": [
+            207.175,
+            86.3
+          ],
+          "end": [
+            207.175,
+            84.675
+          ],
+          "layer": "F.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.625,
+          "r_ohm": 0.001600857142857143,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "11d31b62-4803-45d2-939d-2e9a2cd58a3a",
+          "type": "pad",
+          "ref": "U8",
+          "pin": "3",
+          "position": [
+            207.55,
+            84.3
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J28",
+      "from": "F2.2",
+      "to": "J28.3",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 14.808230211608679,
+      "sum_segment_R_ohm": 0.011566624960055536,
+      "min_trace_width_mm": 0.5,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            194.2,
+            83.9
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "r_ohm": 0.001277128712799081,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "1d999646-d9bf-4a0a-829c-d8b1952479d5",
+          "type": "track",
+          "start": [
+            200.407265,
+            90.07
+          ],
+          "end": [
+            194.236265,
+            83.899
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 8.72711189340437,
+          "r_ohm": 0.004298725972636895,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "03582eb8-d2f0-4b33-b998-4b5c6c2a25b8",
+          "type": "via",
+          "position": [
+            194.2,
+            83.9
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "r_ohm": 0.001277128712799081,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "6468f9df-cf93-4f73-a425-7204f8c961ca",
+          "type": "track",
+          "start": [
+            197.6,
+            80.5
+          ],
+          "end": [
+            194.2,
+            83.9
+          ],
+          "layer": "B.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.8083261120685235,
+          "r_ohm": 0.004736888124117791,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "8a36e553-385d-465d-ba4b-71d93f323f72",
+          "type": "track",
+          "start": [
+            198.5,
+            79.2
+          ],
+          "end": [
+            197.6,
+            80.1
+          ],
+          "layer": "B.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.2727922061357857,
+          "r_ohm": 0.0012538821505017684,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "1d999646-d9bf-4a0a-829c-d8b1952479d5",
+          "type": "track",
+          "start": [
+            200.407265,
+            90.07
+          ],
+          "end": [
+            194.236265,
+            83.899
+          ],
+          "layer": "F.Cu",
+          "width_mm": 1.0,
+          "length_mm": 8.72711189340437,
+          "r_ohm": 0.004298725972636895,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "03582eb8-d2f0-4b33-b998-4b5c6c2a25b8",
+          "type": "via",
+          "position": [
+            194.2,
+            83.9
+          ],
+          "diameter_mm": 0.5,
+          "drill_mm": 0.25,
+          "r_ohm": 0.001277128712799081,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "6468f9df-cf93-4f73-a425-7204f8c961ca",
+          "type": "track",
+          "start": [
+            197.6,
+            80.5
+          ],
+          "end": [
+            194.2,
+            83.9
+          ],
+          "layer": "B.Cu",
+          "width_mm": 0.5,
+          "length_mm": 4.8083261120685235,
+          "r_ohm": 0.004736888124117791,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "8a36e553-385d-465d-ba4b-71d93f323f72",
+          "type": "track",
+          "start": [
+            198.5,
+            79.2
+          ],
+          "end": [
+            197.6,
+            80.1
+          ],
+          "layer": "B.Cu",
+          "width_mm": 0.5,
+          "length_mm": 1.2727922061357857,
+          "r_ohm": 0.0012538821505017684,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "fc95bd7a-88f3-4300-8442-7dfaca599cdf",
+          "type": "pad",
+          "ref": "J28",
+          "pin": "3",
+          "position": [
+            199.0,
+            78.92
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J17",
+      "from": "F2.2",
+      "to": "J17.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 60.247207199157096,
+      "sum_segment_R_ohm": 0.030756700289896122,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "61c6a845-7d9d-4c03-a7e5-3cd65c39485a",
+          "type": "pad",
+          "ref": "J17",
+          "pin": "2",
+          "position": [
+            238.01,
+            80.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J30",
+      "from": "F2.2",
+      "to": "J30.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 60.247207199157096,
+      "sum_segment_R_ohm": 0.030756700289896122,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "1fe609db-c361-4674-8b4d-739c474d2c9a",
+          "type": "pad",
+          "ref": "J30",
+          "pin": "2",
+          "position": [
+            238.04,
+            72.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J29",
+      "from": "F2.2",
+      "to": "J29.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 60.247207199157096,
+      "sum_segment_R_ohm": 0.030756700289896122,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "887407d3-cf5b-4323-b2b5-75f9fe04ef8f",
+          "type": "pad",
+          "ref": "J29",
+          "pin": "2",
+          "position": [
+            238.06,
+            76.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J15",
+      "from": "F2.2",
+      "to": "J15.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 60.247207199157096,
+      "sum_segment_R_ohm": 0.030756700289896122,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "a0e38663-6c5a-4460-9aa5-b9eab409cd40",
+          "type": "pad",
+          "ref": "J15",
+          "pin": "2",
+          "position": [
+            238.0,
+            88.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J16",
+      "from": "F2.2",
+      "to": "J16.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 60.247207199157096,
+      "sum_segment_R_ohm": 0.030756700289896122,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "9633a852-d6f5-4ae4-a832-b6b35477488a",
+          "type": "track",
+          "start": [
+            238.04,
+            91.92
+          ],
+          "end": [
+            238.04,
+            72.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 19.92,
+          "r_ohm": 0.009812022857142859,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "b9bf67c5-1298-4585-8517-f2e8319078fb",
+          "type": "pad",
+          "ref": "J16",
+          "pin": "2",
+          "position": [
+            238.0,
+            84.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    },
+    {
+      "label": "5V a J14",
+      "from": "F2.2",
+      "to": "J14.2",
+      "net": "5V_SERVO",
+      "screening_current_A": 0.5,
+      "sum_segment_length_mm": 40.327207199157094,
+      "sum_segment_R_ohm": 0.020944677432753262,
+      "min_trace_width_mm": 1.0,
+      "vias": [
+        {
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "mandatory_items": [
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ],
+      "path": [
+        {
+          "uuid": "de9c7d18-40d3-493a-8838-9add0b072bcd",
+          "type": "pad",
+          "ref": "F2",
+          "pin": "2",
+          "position": [
+            200.82,
+            90.07
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "58d75fd1-6d24-4b47-a9c0-a5ad828a6d3e",
+          "type": "via",
+          "position": [
+            200.94,
+            90.07
+          ],
+          "diameter_mm": 0.6,
+          "drill_mm": 0.3,
+          "r_ohm": 0.0010806473723684532,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "e59f3855-dec8-4a57-b880-3c1f4f99f197",
+          "type": "track",
+          "start": [
+            201.24,
+            90.39
+          ],
+          "end": [
+            206.351,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 7.22804551728889,
+          "r_ohm": 0.003560328706230299,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "3b42e0b3-0c22-4b7b-87d8-e06d55f3b511",
+          "type": "track",
+          "start": [
+            206.351,
+            95.501
+          ],
+          "end": [
+            234.499,
+            95.501
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 28.148,
+          "r_ohm": 0.013864900571428572,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "00257e7c-3c93-461d-aecc-cf51b1c4a5f7",
+          "type": "track",
+          "start": [
+            234.499,
+            95.501
+          ],
+          "end": [
+            238.0,
+            92.0
+          ],
+          "layer": "B.Cu",
+          "width_mm": 1.0,
+          "length_mm": 4.951161681868205,
+          "r_ohm": 0.002438800782725939,
+          "net": "5V_SERVO"
+        },
+        {
+          "uuid": "95ad06df-db32-434d-9dd1-ac9283d67815",
+          "type": "pad",
+          "ref": "J14",
+          "pin": "2",
+          "position": [
+            238.06,
+            92.0
+          ],
+          "r_ohm": 0,
+          "length_mm": 0,
+          "net": "5V_SERVO"
+        }
+      ]
+    }
+  ],
+  "trace_screening": [
+    {
+      "width_mm": 0.2,
+      "I_10C_A": 0.8287203613034809,
+      "I_20C_A": 1.1719875743701142,
+      "dT_3A_C": 131.04682116789385,
+      "dT_4A_C": 232.97212652070016
+    },
+    {
+      "width_mm": 0.3,
+      "I_10C_A": 1.0463102585014588,
+      "I_20C_A": 1.4797061580228619,
+      "dT_3A_C": 82.20941214725613,
+      "dT_4A_C": 146.15006603956647
+    },
+    {
+      "width_mm": 0.5,
+      "I_10C_A": 1.4035358637473276,
+      "I_20C_A": 1.9848994537885072,
+      "dT_3A_C": 45.68729868643632,
+      "dT_4A_C": 81.22186433144235
+    },
+    {
+      "width_mm": 1,
+      "I_10C_A": 2.09081574490885,
+      "I_20C_A": 2.9568599828733007,
+      "dT_3A_C": 20.587849538294957,
+      "dT_4A_C": 36.60062140141326
+    },
+    {
+      "width_mm": 1.5,
+      "I_10C_A": 2.639783049487998,
+      "I_20C_A": 3.7332169903085344,
+      "dT_3A_C": 12.9153457736375,
+      "dT_4A_C": 22.960614708688887
+    },
+    {
+      "width_mm": 2,
+      "I_10C_A": 3.1146410947328182,
+      "I_20C_A": 4.404767678095735,
+      "dT_3A_C": 9.27740446027525,
+      "dT_4A_C": 16.493163484933778
+    },
+    {
+      "width_mm": 3,
+      "I_10C_A": 3.9324253163555922,
+      "I_20C_A": 5.561289215409387,
+      "dT_3A_C": 5.819980676634814,
+      "dT_4A_C": 10.346632314017446
+    }
+  ],
+  "usb_pin_continuity": {
+    "USB_DP": {
+      "A6": true,
+      "B6": true
+    },
+    "USB_DM": {
+      "A7": true,
+      "B7": true
+    }
+  },
+  "capacitor_distances": [
+    {
+      "capacitor": "C103",
+      "target": "D3.1",
+      "pad_center_distance_mm": 21.94936445549163
+    },
+    {
+      "capacitor": "C72",
+      "target": "U10.12",
+      "pad_center_distance_mm": 6.861634735979471
+    },
+    {
+      "capacitor": "C77",
+      "target": "U11.12",
+      "pad_center_distance_mm": 7.364409769289032
+    },
+    {
+      "capacitor": "C84",
+      "target": "U12.24",
+      "pad_center_distance_mm": 6.844705983459028
+    },
+    {
+      "capacitor": "C85",
+      "target": "U12.24",
+      "pad_center_distance_mm": 6.681738172062699
+    },
+    {
+      "capacitor": "C68",
+      "target": "U9.2",
+      "pad_center_distance_mm": 4.5069390943299865
+    },
+    {
+      "capacitor": "C67",
+      "target": "U9.2",
+      "pad_center_distance_mm": 2.4603099398246435
+    },
+    {
+      "capacitor": "C66",
+      "target": "U9.2",
+      "pad_center_distance_mm": 6.276792572644094
+    },
+    {
+      "capacitor": "C64",
+      "target": "U8.2",
+      "pad_center_distance_mm": 2.9154759474226504
+    }
+  ],
+  "gnd_zone_count": 2
+}

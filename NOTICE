@@ -1,6 +1,12 @@
 Open-RDK Lite
 Copyright 2026 Henrique Scander Coelho
 
+The original hardware design sources and technical documentation under
+hardware/ use CERN-OHL-P-2.0. See hardware/LICENSE and hardware/NOTICE.
+Software, firmware, original automation/audit scripts and general project
+documentation remain under Apache-2.0. Hardware libraries and reference
+models retain their own terms; see hardware/THIRD_PARTY.md.
+
 The Lua runtime in firmware/components/lua is distributed under its own license.
 Copyright (C) 1994-2026 Lua.org, PUC-Rio.
 See firmware/components/lua/doc/readme.html#license.

@@ -1,0 +1,108 @@
+Referencia,Valor,MPN,Footprint,Folha,Nota
+R126,5.1k 1%,5.1k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,01_USB,
+R127,5.1k 1%,5.1k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,01_USB,
+C3,1u 50V,1u 50V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,01_USB,
+J1,USB-C 5V + dados,HRO TYPE-C-31-M-12,RDK_Lite:Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12,01_USB,Sem PD. Fonte USB-C 5 V/3 A dedicada; corrente total compartilhada. Sem deteccao de Rp ou bloqueio de servos; nao assume disponibilidade de 3 A em portas de PC.
+J4,BAT 2S XT30,AMASS XT30PW-M,RDK_Lite:Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal,02_Bateria,XT30PW-M: pino 2 positivo; pino 1 GND. Polaridade alinhada ao footprint.
+SW1,1101M2S2CQE2 / 6A DC,1101M2S2CQE2,RDK_Lite:SW_CK_1101M2S2CQE2,02_Bateria,"Chave deslizante na PCB; 6 A a 28 V DC. 2 comum bateria; 3 saida; 1 NC. Corrente total bateria ate 6 A, incluindo buck."
+C36,22u 16V,22u 16V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,02_Bateria,
+F1,6A 24V lento,0469006.WR,RDK_Lite:Fuse__Fuse_1206_3216Metric,02_Bateria,Littelfuse 469; exclusivo das duas pontes H; interrupcao 60 A a 24 VDC. Confirmar corrente de curto da bateria e I2t de partida; 4.8 A continuo a 25 C antes de derating termico.
+R128,100k 1%,100k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,02_Bateria,Divisor superior ADC; leitura apos chave geral
+R129,47k 1%,47k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,02_Bateria,Divisor inferior ADC; ganho nominal 147/47
+C104,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,02_Bateria,Filtro ADC; instalar junto ao GPIO3
+C49,100n 16V,100n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,03_Buck_5V,
+C50,150p,150p,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,03_Buck_5V,
+C59,470u 10V low ESR,470u 10V low ESR 8x10.2 - selecionar serie,RDK_Lite:Capacitor_SMD__CP_Elec_8x10,03_Buck_5V,
+C51,10u 16V,10u 16V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,03_Buck_5V,
+C57,22u 10V,22u 10V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,03_Buck_5V,
+C53,100n 16V,100n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,03_Buck_5V,
+R46,82k 1%,82k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,03_Buck_5V,Vbuck=0.6*(1+82k/10k)=5.52 V nominal; compensacao aproximada da queda em D9.
+R49,20k,20k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,03_Buck_5V,
+C54,22u 10V,22u 10V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,03_Buck_5V,
+C52,10u 16V,10u 16V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,03_Buck_5V,
+C55,22u 10V,22u 10V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,03_Buck_5V,
+C56,22u 10V,22u 10V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,03_Buck_5V,
+C58,470u 10V low ESR,470u 10V low ESR 8x10.2 - selecionar serie,RDK_Lite:Capacitor_SMD__CP_Elec_8x10,03_Buck_5V,
+L3,3.3u Isat>=10A,IHLP3232DZER3R3M11,RDK_Lite:Inductor_SMD__L_Vishay_IHLP-3232,03_Buck_5V,
+U7,TPS56637RPAR,TPS56637RPAR,RDK_Lite:TPS56637_RPA0010A,03_Buck_5V,"EN intencionalmente aberto: habilitacao automatica por pull-up interno, conforme tabela de pinos TI. Evita dependencia circular 5V/3V3."
+R47,10k 1%,10k 1%,RDK_Lite:Resistor_SMD__R_0603_1608Metric,03_Buck_5V,
+D8,SS54B 5A 40V,SS54B00000S040,RDK_Lite:Diode_SMD__D_SMB,04_Seletor_5V,Schottky SMB 5 A/40 V. 1 catodo / 2 anodo. Corrente util depende da dissipacao e temperatura.
+D9,SS54B 5A 40V,SS54B00000S040,RDK_Lite:Diode_SMD__D_SMB,04_Seletor_5V,Schottky SMB 5 A/40 V. 1 catodo / 2 anodo. Corrente util depende da dissipacao e temperatura.
+F2,5A 32V lento,0469005.WR,RDK_Lite:Fuse__Fuse_1206_3216Metric,04_Seletor_5V,Littelfuse 469; fusivel comum apos os diodos USB/buck. Referencia continua de 4 A a 25 C antes de derating termico.
+C62,10u 16V,10u 16V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,05_Regulador_3V3,
+U8,AMS1117-3.3,AMS1117-3.3,RDK_Lite:Package_TO_SOT_SMD__SOT-223-3_TabPin2,05_Regulador_3V3,"Entrada 5V; pino 1 GND, 2/aba 3V3, 3 VIN. Dissipacao aproximada 1.7 x Iout; corrente continua depende do cobre e temperatura."
+C64,22u 10V tantalo,22uF 10V tantalo solido EIA3528-21,RDK_Lite:Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B,05_Regulador_3V3,"Capacitor de estabilidade AMS1117; tantalo convencional, nao substituir por apenas ceramico sem validar o CI do fornecedor."
+C63,100n 16V,100n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,05_Regulador_3V3,
+SW3,BOOT,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,06_ESP32,
+C69,1u 10V,1u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,06_ESP32,
+R55,10k,10k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,06_ESP32,
+R124,10k,10k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,06_ESP32,
+C68,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,06_ESP32,
+R123,10k,10k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,06_ESP32,
+SW2,RESET,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,06_ESP32,
+R54,10k,10k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,06_ESP32,
+J28,GPIO45/46 / pino 4 NC,GPIO LIVRES / STRAP,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical,06_ESP32,GPIO3 reservado exclusivamente ao ADC da bateria; pino 4 nao conectado.
+C66,10u 10V,10u 10V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,06_ESP32,
+U9,ESP32-S3-WROOM-1-N8R2,ESP32-S3-WROOM-1-N8R2,RDK_Lite:RF_Module__ESP32-S3-WROOM-1,06_ESP32,
+C67,1u 10V,1u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,06_ESP32,
+C73,22u 16V,22u 16V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,07_Motores,
+J9,M1 MOTOR + ENCODER,B6B-XH-A,RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,07_Motores,
+C71,2.2u 10V,2.2u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,07_Motores,
+C74,100u 16V low ESR,100u 16V low ESR,RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7,07_Motores,
+C72,100n 16V,100n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,07_Motores,
+C70,10n 16V,10n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,07_Motores,
+U10,DRV8833PWP,DRV8833PWPR,RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias,07_Motores,
+J10,M2 MOTOR + ENCODER,B6B-XH-A,RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,07_Motores,
+J13,M4 MOTOR + ENCODER,B6B-XH-A,RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,08_Motores,
+C76,2.2u 10V,2.2u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,08_Motores,
+C77,100n 16V,100n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,08_Motores,
+C75,10n 16V,10n 16V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,08_Motores,
+U11,DRV8833PWP,DRV8833PWPR,RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias,08_Motores,
+C79,100u 16V low ESR,100u 16V low ESR,RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7,08_Motores,
+J12,M3 MOTOR + ENCODER,B6B-XH-A,RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,08_Motores,
+C78,22u 16V,22u 16V,RDK_Lite:Capacitor_SMD__C_1210_3225Metric,08_Motores,
+J16,SERVO 3 SG90,SERVO 3 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,
+J14,SERVO 1 SG90,SERVO 1 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,
+J17,SERVO 4 SG90,SERVO 4 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,
+J29,SERVO 5 SG90,SERVO 5 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,PWM direto GPIO39; mesmo pinout dos quatro servos existentes.
+J15,SERVO 2 SG90,SERVO 2 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,
+J30,SERVO 6 SG90,SERVO 6 SG90,RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,09_Servos,PWM direto GPIO40; mesmo pinout dos quatro servos existentes.
+J23,I2C CH5,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+R95,4.7k,4.7k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,10_Expansor_I2C,Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.
+J18,I2C CH0,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+J21,I2C CH3,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+J22,I2C CH4,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+R94,4.7k,4.7k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,10_Expansor_I2C,Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.
+J19,I2C CH1,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+C84,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,10_Expansor_I2C,
+J20,I2C CH2,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+C85,1u 10V,1u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,10_Expansor_I2C,
+U12,TCA9548APWR,TCA9548APWR,RDK_Lite:Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm,10_Expansor_I2C,
+J24,I2C CH6,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+J25,I2C CH7,B4B-PH-K,RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,10_Expansor_I2C,
+U13,LSM6DS3TR-C,LSM6DS3TR-C,RDK_Lite:Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,11_IMU_OLED,
+C97,10u 10V,10u 10V,RDK_Lite:Capacitor_SMD__C_0805_2012Metric,11_IMU_OLED,
+C94,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,11_IMU_OLED,
+C96,1u 10V,1u 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,11_IMU_OLED,
+J27,OLED 128x64 I2C,Modulo OLED SSD1306 3V3 - pinout GND VCC SCL SDA,RDK_Lite:OLED_096_GENERIC_4PIN,11_IMU_OLED,Modelo 3D do conector; modulo exato ainda nao escolhido
+C95,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,11_IMU_OLED,
+SW7,BTN4,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,12_Botoes,
+SW6,BTN3,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,12_Botoes,
+SW4,BTN1,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,12_Botoes,
+SW5,BTN2,TL3342F160QG,RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342,12_Botoes,
+R119,100k,100k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,13_RGB,
+C103,100n 10V,100n 10V,RDK_Lite:Capacitor_SMD__C_0603_1608Metric,13_RGB,
+D3,WS2812B-V6,WS2812B-V6,RDK_Lite:LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,13_RGB,"V6 obrigatorio; 5050. 1 VDD=3V3, 2 DOUT NC, 3 GND, 4 DIN. Sem conversor de nivel."
+R118,330,330,RDK_Lite:Resistor_SMD__R_0603_1608Metric,13_RGB,
+R122,1k,1k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,14_Buzzer,Descarga do piezo quando MOSFET desliga
+Q10,AO3400A,AO3400A,RDK_Lite:Package_TO_SOT_SMD__SOT-23,14_Buzzer,
+D4,SS14,SS14,RDK_Lite:Diode_SMD__D_SMA,14_Buzzer,
+R121,100k,100k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,14_Buzzer,
+R120,1k,1k,RDK_Lite:Resistor_SMD__R_0603_1608Metric,14_Buzzer,
+BZ1,Buzzer passivo 5V,PKMCS0909E4000-R1,RDK_Lite:Buzzer_Beeper__Buzzer_Murata_PKMCS0909E,14_Buzzer,
+R137,680 1% 0.1W,680 1% 0.1W,RDK_Lite:Resistor_SMD__R_0603_1608Metric,15_Indicadores,Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.
+D5,Verde 0603,APT1608SGC,RDK_Lite:LED_SMD__LED_0603_1608Metric,15_Indicadores,"Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SGC"
+D6,Amarelo 0603,APT1608YC,RDK_Lite:LED_SMD__LED_0603_1608Metric,15_Indicadores,"Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608YC"
+D7,Vermelho 0603,APT1608SURCK,RDK_Lite:LED_SMD__LED_0603_1608Metric,15_Indicadores,"Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SURCK"
+R135,3.3k 1% 0.1W,3.3k 1% 0.1W,RDK_Lite:Resistor_SMD__R_0603_1608Metric,15_Indicadores,Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.
+R136,1.5k 1% 0.1W,1.5k 1% 0.1W,RDK_Lite:Resistor_SMD__R_0603_1608Metric,15_Indicadores,Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.

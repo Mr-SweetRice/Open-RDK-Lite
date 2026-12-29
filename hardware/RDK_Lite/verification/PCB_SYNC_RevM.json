@@ -1,0 +1,23 @@
+{
+  "added": [
+    "SW1"
+  ],
+  "removed": [
+    "J31"
+  ],
+  "footprints": 107,
+  "missing": [],
+  "extra": [],
+  "existing_positions_UUIDs_preserved": 106,
+  "existing_tracks_preserved": 56,
+  "new_courtyard_bbox_overlaps": [],
+  "new_positions_mm": {
+    "SW1": [
+      153,
+      127,
+      0
+    ]
+  },
+  "source_sha256": "0132f8b509dacf071c6362a41570317fe5ab96d186d53a57ecd269b7f4ac3291",
+  "routing_complete": false
+}

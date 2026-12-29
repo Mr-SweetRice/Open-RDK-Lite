@@ -1,0 +1,33 @@
+{
+  "pcb_only_model_nodes_changed": true,
+  "footprints_only_model_nodes_changed": true,
+  "models": {
+    "HRO_TYPE-C-31-M-12_DETAILED.step": {
+      "valid": true,
+      "solids": 1,
+      "native_dimensions_mm": [
+        8.94,
+        4.21,
+        7.9
+      ]
+    },
+    "AMASS_XT30PW-M_DETAILED.step": {
+      "valid": true,
+      "solids": 7,
+      "native_dimensions_mm": [
+        13.3,
+        7.0,
+        13.95
+      ]
+    },
+    "OLED_096_GENERIC_4PIN_DETAILED.step": {
+      "valid": true,
+      "solids": 68,
+      "native_dimensions_mm": [
+        27.0,
+        27.0,
+        10.025
+      ]
+    }
+  }
+}

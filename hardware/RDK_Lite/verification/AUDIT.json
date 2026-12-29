@@ -1,0 +1,15 @@
+{
+  "revision": "N",
+  "connectivity_and_library_errors": [],
+  "pins_compared": 389,
+  "bom_entries": 107,
+  "on_board_components": 107,
+  "local_models_checked": 107,
+  "erc": {},
+  "erc_severity": {},
+  "manufacturing_ready": false,
+  "limitations": [
+    "PCB has all components; placement, outline and routing pending. See PCB_SYNC_RevN.json and DRC_RevN.json.",
+    "Buck 5.52 V nominal; diode compensation approximate. USB drop uncompensated; AMS1117 preserved."
+  ]
+}

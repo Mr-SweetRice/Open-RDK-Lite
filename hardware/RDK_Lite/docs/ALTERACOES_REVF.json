@@ -1,0 +1,11 @@
+{
+  "pcb_files_deleted": [
+    "RDK_Lite.kicad_pcb",
+    "pcb_work/recuperacao_original.kicad_pcb",
+    "pcb_work/proposta_100x90/roteamento.kicad_pcb",
+    "pcb_work/proposta_100x90/posicionamento.kicad_pcb"
+  ],
+  "regulator": "AMS1117-3.3",
+  "input": "5V_SERVO",
+  "output": "3V3"
+}

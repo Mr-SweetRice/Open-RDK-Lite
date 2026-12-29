@@ -6,8 +6,11 @@ Uma tarefa lê os encoders a 500 Hz. O controle pode operar a 100, 125, 250 ou 5
 
 ## Estrutura do repositório
 
+[Contexto do projeto e pendências de integração](CONTEXTO_PROJETO.md) · [Projeto eletrônico KiCad](hardware/README.md)
+
 | Diretório | Responsabilidade |
 | --- | --- |
+| [hardware/](hardware/) | Projeto KiCad da placa, bibliotecas portáteis, BOM, documentação e verificações. |
 | [web/](web/) | Hub em React, editor 3D e ponte local entre o navegador e o ESP32. |
 | [firmware/](firmware/) | Aplicação ESP-IDF com controle dos motores, comunicação e execução Lua. |
 | [panel/](panel/) | Cliente Rust de referência para protocolos USB e Wi-Fi. |
@@ -96,6 +99,8 @@ A placa se identifica como `traction_module` (0x11). O exemplo em `examples/demo
 
 ## Pinout de referência
 
+**Esta seção descreve a montagem DevKit usada pelo firmware atual.** A PCB em [hardware/](hardware/) tem diferenças de GPIO, IMU e alimentação. Consulte a [comparação de integração](CONTEXTO_PROJETO.md#diferenças-entre-pcb-e-firmware-atual) antes de adaptar ou gravar o firmware na PCB.
+
 A pinagem do firmware usa a **ESP32-S3-DevKitC-1 v1.1** como referência. Para a
 DevKitC-1 v1.0, configure o RGB no GPIO48. Confira a identificação de outra
 placa antes de ligar. [Guia da Espressif](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html)
@@ -164,4 +169,4 @@ interrompe o movimento.
 
 ## Licença
 
-O código e a documentação originais do Open-RDK Lite usam Apache 2.0, a mesma licença do Open-RDK. O runtime Lua e os modelos de referência de terceiros conservam seus próprios termos. [Licença Apache 2.0](LICENSE) · [Créditos e avisos](NOTICE)
+O software, firmware, scripts e a documentação geral originais usam [Apache 2.0](LICENSE). O projeto de hardware original e sua documentação técnica em `hardware/` usam [CERN-OHL-P-2.0](hardware/LICENSE). O runtime Lua, as bibliotecas KiCad e os modelos de terceiros conservam seus próprios termos. [Créditos e avisos](NOTICE) · [Licenças de terceiros do hardware](hardware/THIRD_PARTY.md)

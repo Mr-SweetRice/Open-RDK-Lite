@@ -1,0 +1,563 @@
+[
+  {
+    "footprint": "Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "source": "https://github.com/keebio/Keebio-Parts.pretty/blob/master/3dmodels/HRO%20%20TYPE-C-31-M-12.step",
+    "models": [
+      "HRO_TYPE-C-31-M-12_DETAILED.step"
+    ],
+    "quality": "STEP detalhado - modelo comunitario do HRO TYPE-C-31-M-12",
+    "custom_footprint": false,
+    "license": "MIT (repositorio Keebio)",
+    "transform": {
+      "offset": [
+        -4.45,
+        -3.65,
+        0
+      ],
+      "rotate": [
+        -90,
+        0,
+        0
+      ]
+    },
+    "sha256": {
+      "HRO_TYPE-C-31-M-12_DETAILED.step": "272b7208e6c8beb3f21766a3a1c444a005e1706a99f6e2ab6c035c4f558c2d9d"
+    }
+  },
+  {
+    "footprint": "Package_DFN_QFN__Texas_REF0038A_WQFN-38-2EP_6x4mm_P0.4",
+    "source": "Package_DFN_QFN:Texas_REF0038A_WQFN-38-2EP_6x4mm_P0.4",
+    "models": [
+      "Package_DFN_QFN__Texas_REF0038A_WQFN-38-2EP_6x4mm_P0.4_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Resistor_SMD__R_0603_1608Metric",
+    "source": "Resistor_SMD:R_0603_1608Metric",
+    "models": [
+      "Resistor_SMD__R_0603_1608Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Capacitor_SMD__C_0805_2012Metric",
+    "source": "Capacitor_SMD:C_0805_2012Metric",
+    "models": [
+      "Capacitor_SMD__C_0805_2012Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Capacitor_SMD__C_0603_1608Metric",
+    "source": "Capacitor_SMD:C_0603_1608Metric",
+    "models": [
+      "Capacitor_SMD__C_0603_1608Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD__SOT-23-6",
+    "source": "Package_TO_SOT_SMD:SOT-23-6",
+    "models": [
+      "Package_TO_SOT_SMD__SOT-23-6.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_DFN_QFN__WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm",
+    "source": "Package_DFN_QFN:WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm",
+    "models": [
+      "Package_DFN_QFN__WQFN-38-1EP_5x7mm_P0.5mm_EP3.15x5.15mm.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Resistor_SMD__R_2512_6332Metric",
+    "source": "Resistor_SMD:R_2512_6332Metric",
+    "models": [
+      "Resistor_SMD__R_2512_6332Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD__TDSON-8-1",
+    "source": "Package_TO_SOT_SMD:TDSON-8-1",
+    "models": [
+      "Package_TO_SOT_SMD__TDSON-8-1.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Inductor_SMD__L_Coilcraft_XAL1010-XXX",
+    "source": "Inductor_SMD:L_Coilcraft_XAL1010-XXX",
+    "models": [
+      "Inductor_SMD__L_Coilcraft_XAL1010-XXX.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_SON__Diodes_PowerDI3333-8",
+    "source": "Package_SON:Diodes_PowerDI3333-8",
+    "models": [
+      "Package_SON__Diodes_PowerDI3333-8.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Diode_SMD__D_SMA",
+    "source": "Diode_SMD:D_SMA",
+    "models": [
+      "Diode_SMD__D_SMA.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Capacitor_SMD__C_1210_3225Metric",
+    "source": "Capacitor_SMD:C_1210_3225Metric",
+    "models": [
+      "Capacitor_SMD__C_1210_3225Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_JST__JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+    "source": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+    "models": [
+      "Connector_JST__JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+    "models": [
+      "Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal",
+    "source": "https://github.com/mjbots/moteus/blob/main/hw/c1/3d/XT30PW-M.step",
+    "models": [
+      "AMASS_XT30PW-M_DETAILED.step"
+    ],
+    "quality": "STEP detalhado - modelo do XT30PW-M distribuido por mjbots",
+    "custom_footprint": false,
+    "license": "Apache-2.0 (repositorio moteus)",
+    "transform": {
+      "offset": [
+        -2.5,
+        10,
+        0
+      ],
+      "rotate": [
+        -90,
+        0,
+        0
+      ]
+    },
+    "sha256": {
+      "AMASS_XT30PW-M_DETAILED.step": "07feeef65874564b2bea27cf7e6e8ff5aaad157e80c07d0404778b874427112e"
+    }
+  },
+  {
+    "footprint": "Connector_JST__JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical",
+    "source": "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical",
+    "models": [
+      "Connector_JST__JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Fuse__Fuse_1812_4532Metric",
+    "source": "Fuse:Fuse_1812_4532Metric",
+    "models": [
+      "Fuse__Fuse_1812_4532Metric_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_DFN_QFN__DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm",
+    "source": "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm",
+    "models": [
+      "Package_DFN_QFN__DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "models": [
+      "Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Button_Switch_SMD__SW_SPDT_CK_JS102011SAQN",
+    "source": "https://www.ckswitches.com/media/1422/js.pdf",
+    "models": [
+      "JS102011SAQN_RECONSTRUCTED.wrl"
+    ],
+    "quality": "Reconstrucao visual local baseada no desenho dimensional; nao CAD do fabricante",
+    "custom_footprint": false,
+    "license": "Gerado para este projeto",
+    "transform": {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sha256": {
+      "JS102011SAQN_RECONSTRUCTED.wrl": "9ac04ada0493122d3d108d71cfcafff28ede2054780d2d3c2074f763ba71a5b0"
+    }
+  },
+  {
+    "footprint": "Package_DFN_QFN__Texas_VQFN-RHL-20",
+    "source": "Package_DFN_QFN:Texas_VQFN-RHL-20",
+    "models": [
+      "Package_DFN_QFN__Texas_VQFN-RHL-20_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Inductor_SMD__L_Vishay_IHLP-4040",
+    "source": "Inductor_SMD:L_Vishay_IHLP-4040",
+    "models": [
+      "Inductor_SMD__L_Vishay_IHLP-4040.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "TPS56637_RPA0010A",
+    "source": "TI TPS56637 datasheet RPA0010A land pattern 4224047/A 01/2018; local reconstruction",
+    "models": [
+      "TPS56637_RPA0010A_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": true
+  },
+  {
+    "footprint": "Inductor_SMD__L_Vishay_IHLP-3232",
+    "source": "Inductor_SMD:L_Vishay_IHLP-3232",
+    "models": [
+      "Inductor_SMD__L_Vishay_IHLP-3232.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Capacitor_SMD__CP_Elec_8x10",
+    "source": "Capacitor_SMD:CP_Elec_8x10",
+    "models": [
+      "Capacitor_SMD__CP_Elec_8x10.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Inductor_SMD__L_Bourns_SRP7028A_7.3x6.6mm",
+    "source": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
+    "models": [
+      "Inductor_SMD__L_Bourns_SRP7028A_7.3x6.6mm_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "RF_Module__ESP32-S3-WROOM-1",
+    "source": "RF_Module:ESP32-S3-WROOM-1",
+    "models": [
+      "RF_Module__ESP32-S3-WROOM-1.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Button_Switch_SMD__SW_SPST_TL3342",
+    "source": "Button_Switch_SMD:SW_SPST_TL3342",
+    "models": [
+      "Button_Switch_SMD__SW_SPST_TL3342.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias",
+    "source": "KiCad Package_SO.3dshapes/HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm",
+    "models": [
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.step",
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.wrl"
+    ],
+    "quality": "Modelo comunitario KiCad do encapsulamento HTSSOP-16; mascara/vias pertencem ao footprint",
+    "custom_footprint": false,
+    "license": "KiCad library license; embedded model notices preserved",
+    "transform": {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sha256": {
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.step": "162c198aebee57d60d962a52091321dc07d3f4e6e991d64310c77e10a802cf8f",
+      "HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm.wrl": "e9ff79b767466aa51bdc9c757eb3b208bdba5059afa6add8190cc8e7b3e4c546"
+    }
+  },
+  {
+    "footprint": "Capacitor_SMD__CP_Elec_6.3x7.7",
+    "source": "Capacitor_SMD:CP_Elec_6.3x7.7",
+    "models": [
+      "Capacitor_SMD__CP_Elec_6.3x7.7.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Resistor_SMD__R_1206_3216Metric",
+    "source": "Resistor_SMD:R_1206_3216Metric",
+    "models": [
+      "Resistor_SMD__R_1206_3216Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "source": "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "models": [
+      "Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+    "models": [
+      "Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm",
+    "source": "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm",
+    "models": [
+      "Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "source": "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "models": [
+      "Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+    "source": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+    "models": [
+      "Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "OLED_096_GENERIC_4PIN",
+    "source": "Modelo parametrico local; scripts/build_oled_3d.py; OLED generico autorizado pelo usuario",
+    "models": [
+      "OLED_096_GENERIC_4PIN_DETAILED.wrl",
+      "OLED_096_GENERIC_4PIN_DETAILED.step"
+    ],
+    "quality": "generico detalhado - placa, vidro, area ativa, flex e header; dimensoes nominais, nao de fabricante",
+    "custom_footprint": true,
+    "license": "Gerado para este projeto",
+    "transform": {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sha256": {
+      "OLED_096_GENERIC_4PIN_DETAILED.wrl": "8b3bb2fe29aa325d5b81638492bf25089333733963c527430a263e2168a3f626",
+      "OLED_096_GENERIC_4PIN_DETAILED.step": "a9badf11888b9de6afcb854d1f7e6498e00dcca6349baa4f3e24b2ed75ba583e"
+    }
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD__SOT-23-5",
+    "source": "Package_TO_SOT_SMD:SOT-23-5",
+    "models": [
+      "Package_TO_SOT_SMD__SOT-23-5.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "LED_SMD__LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+    "source": "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm",
+    "models": [
+      "LED_SMD__LED_WS2812B-2020_PLCC4_2.0x2.0mm_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD__SOT-23",
+    "source": "Package_TO_SOT_SMD:SOT-23",
+    "models": [
+      "Package_TO_SOT_SMD__SOT-23.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Buzzer_Beeper__Buzzer_Murata_PKMCS0909E",
+    "source": "Buzzer_Beeper:Buzzer_Murata_PKMCS0909E",
+    "models": [
+      "Buzzer_Beeper__Buzzer_Murata_PKMCS0909E.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical",
+    "source": "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "models": [
+      "Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_TO_SOT_SMD__SOT-223-3_TabPin2",
+    "source": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+    "models": [
+      "Package_TO_SOT_SMD__SOT-223.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B",
+    "source": "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B",
+    "models": [
+      "Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Fuse__Fuse_1206_3216Metric",
+    "source": "Fuse:Fuse_1206_3216Metric",
+    "models": [
+      "Fuse__Fuse_1206_3216Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Package_DFN_QFN__Texas_VQFN-HR-12_2x2.5mm_P0.5mm",
+    "source": "Package_DFN_QFN:Texas_VQFN-HR-12_2x2.5mm_P0.5mm",
+    "models": [
+      "Package_DFN_QFN__Texas_VQFN-HR-12_2x2.5mm_P0.5mm_APPROX.wrl"
+    ],
+    "quality": "aproximado - envelope",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "LED_SMD__LED_0603_1608Metric",
+    "source": "LED_SMD:LED_0603_1608Metric",
+    "models": [
+      "LED_SMD__LED_0603_1608Metric.step"
+    ],
+    "quality": "modelo comunitario KiCad",
+    "custom_footprint": false
+  },
+  {
+    "footprint": "Diode_SMD__D_SMB",
+    "source": "Biblioteca oficial KiCad instalada localmente",
+    "models": [
+      "Diode_SMD__D_SMB.step"
+    ],
+    "quality": "STEP oficial do encapsulamento",
+    "custom_footprint": false,
+    "sha256": {
+      "Diode_SMD__D_SMB.step": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4"
+    }
+  },
+  {
+    "footprint": "TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+    "source": "Biblioteca oficial KiCad instalada localmente",
+    "models": [
+      "TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal.step"
+    ],
+    "quality": "STEP oficial do encapsulamento",
+    "custom_footprint": false,
+    "sha256": {
+      "TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal.step": "d0406f315db440b3136dd1a79e3602cdcc9bac757de7900d3d49b1d32aa5a1d4"
+    }
+  },
+  {
+    "footprint": "LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+    "source": "Biblioteca oficial KiCad instalada localmente",
+    "models": [
+      "LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+    ],
+    "quality": "STEP generico do encapsulamento LED 5050 PLCC4",
+    "custom_footprint": false,
+    "sha256": {
+      "LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step": "637199c792cc5581f13c630b8ea641c3d770ebc3f87475da122d395f340d713a"
+    }
+  },
+  {
+    "footprint": "SW_CK_1101M2S2CQE2",
+    "source": "https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-1000-series-datasheet?assetguid=68a2b41e-19a4-4cf4-821b-aca78a430f00",
+    "models": [
+      "SW_CK_1101M2S2CQE2_RECONSTRUCTED.wrl"
+    ],
+    "quality": "Reconstrucao local; corpo, atuador e terminais. Dimensoes cosméticas aproximadas; nao CAD do fabricante.",
+    "custom_footprint": true
+  }
+]

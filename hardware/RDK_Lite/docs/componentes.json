@@ -1,0 +1,1782 @@
+[
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(J1-CC1)"
+    },
+    "value": "5.1k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R126",
+    "mpn": "5.1k 1%",
+    "note": "",
+    "dnp": false,
+    "page": "01_USB",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(J1-CC2)"
+    },
+    "value": "5.1k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R127",
+    "mpn": "5.1k 1%",
+    "note": "",
+    "dnp": false,
+    "page": "01_USB",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBUS_USB"
+    },
+    "value": "1u 50V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C3",
+    "mpn": "1u 50V",
+    "note": "",
+    "dnp": false,
+    "page": "01_USB",
+    "on_board": true
+  },
+  {
+    "key": "USB_C_Receptacle_USB2.0_16P",
+    "net": {
+      "A1": "GND",
+      "A12": "GND",
+      "B1": "GND",
+      "B12": "GND",
+      "S1": "GND",
+      "A5": "Net-(J1-CC1)",
+      "B5": "Net-(J1-CC2)",
+      "A7": "USB_DM",
+      "B7": "USB_DM",
+      "A6": "USB_DP",
+      "B6": "USB_DP",
+      "A4": "VBUS_USB",
+      "A9": "VBUS_USB",
+      "B4": "VBUS_USB",
+      "B9": "VBUS_USB",
+      "A8": null,
+      "B8": null
+    },
+    "value": "USB-C 5V + dados",
+    "fp": "RDK_Lite:Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "ref": "J1",
+    "mpn": "HRO TYPE-C-31-M-12",
+    "note": "Sem PD. Fonte USB-C 5 V/3 A dedicada; corrente total compartilhada. Sem deteccao de Rp ou bloqueio de servos; nao assume disponibilidade de 3 A em portas de PC.",
+    "dnp": false,
+    "page": "01_USB",
+    "on_board": true
+  },
+  {
+    "key": "XT30PW_M_Polarized",
+    "net": {
+      "1": "GND",
+      "2": "VBAT_RAW"
+    },
+    "value": "BAT 2S XT30",
+    "fp": "RDK_Lite:Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal",
+    "ref": "J4",
+    "mpn": "AMASS XT30PW-M",
+    "note": "XT30PW-M: pino 2 positivo; pino 1 GND. Polaridade alinhada ao footprint.",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "CK_1101M2S2CQE2",
+    "net": {
+      "1": null,
+      "2": "VBAT_RAW",
+      "3": "VBAT_SYSTEM"
+    },
+    "value": "1101M2S2CQE2 / 6A DC",
+    "fp": "RDK_Lite:SW_CK_1101M2S2CQE2",
+    "ref": "SW1",
+    "mpn": "1101M2S2CQE2",
+    "note": "Chave deslizante na PCB; 6 A a 28 V DC. 2 comum bateria; 3 saida; 1 NC. Corrente total bateria ate 6 A, incluindo buck.",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "22u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C36",
+    "mpn": "22u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "Fuse",
+    "net": {
+      "1": "VBAT_SYSTEM",
+      "2": "VM_MOTOR"
+    },
+    "value": "6A 24V lento",
+    "fp": "RDK_Lite:Fuse__Fuse_1206_3216Metric",
+    "ref": "F1",
+    "mpn": "0469006.WR",
+    "note": "Littelfuse 469; exclusivo das duas pontes H; interrupcao 60 A a 24 VDC. Confirmar corrente de curto da bateria e I2t de partida; 4.8 A continuo a 25 C antes de derating termico.",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "VBAT_ADC",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "100k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R128",
+    "mpn": "100k 1%",
+    "note": "Divisor superior ADC; leitura apos chave geral",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_ADC"
+    },
+    "value": "47k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R129",
+    "mpn": "47k 1%",
+    "note": "Divisor inferior ADC; ganho nominal 147/47",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_ADC"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C104",
+    "mpn": "100n 10V",
+    "note": "Filtro ADC; instalar junto ao GPIO3",
+    "dnp": false,
+    "page": "02_Bateria",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "Net-(U7-BOOT)",
+      "2": "Net-(U7-SW)"
+    },
+    "value": "100n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C49",
+    "mpn": "100n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "Net-(C50-Pad1)",
+      "2": "Net-(U7-FB)"
+    },
+    "value": "150p",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C50",
+    "mpn": "150p",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C_Polarized",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "470u 10V low ESR",
+    "fp": "RDK_Lite:Capacitor_SMD__CP_Elec_8x10",
+    "ref": "C59",
+    "mpn": "470u 10V low ESR 8x10.2 - selecionar serie",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "10u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C51",
+    "mpn": "10u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "22u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C57",
+    "mpn": "22u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "100n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C53",
+    "mpn": "100n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "Net-(U7-FB)"
+    },
+    "value": "82k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R46",
+    "mpn": "82k 1%",
+    "note": "Vbuck=0.6*(1+82k/10k)=5.52 V nominal; compensacao aproximada da queda em D9.",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "Net-(C50-Pad1)"
+    },
+    "value": "20k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R49",
+    "mpn": "20k",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "22u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C54",
+    "mpn": "22u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "10u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C52",
+    "mpn": "10u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "22u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C55",
+    "mpn": "22u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "22u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C56",
+    "mpn": "22u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "C_Polarized",
+    "net": {
+      "1": "5V_BUCK",
+      "2": "GND"
+    },
+    "value": "470u 10V low ESR",
+    "fp": "RDK_Lite:Capacitor_SMD__CP_Elec_8x10",
+    "ref": "C58",
+    "mpn": "470u 10V low ESR 8x10.2 - selecionar serie",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "L",
+    "net": {
+      "2": "5V_BUCK",
+      "1": "Net-(U7-SW)"
+    },
+    "value": "3.3u Isat>=10A",
+    "fp": "RDK_Lite:Inductor_SMD__L_Vishay_IHLP-3232",
+    "ref": "L3",
+    "mpn": "IHLP3232DZER3R3M11",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "TPS56637RPAR",
+    "net": {
+      "10": "GND",
+      "3": "GND",
+      "9": "GND",
+      "7": "Net-(U7-BOOT)",
+      "2": "Net-(U7-FB)",
+      "4": null,
+      "6": "Net-(U7-SW)",
+      "8": "VBAT_SYSTEM",
+      "1": null,
+      "5": null
+    },
+    "value": "TPS56637RPAR",
+    "fp": "RDK_Lite:TPS56637_RPA0010A",
+    "ref": "U7",
+    "mpn": "TPS56637RPAR",
+    "note": "EN intencionalmente aberto: habilitacao automatica por pull-up interno, conforme tabela de pinos TI. Evita dependencia circular 5V/3V3.",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(U7-FB)"
+    },
+    "value": "10k 1%",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R47",
+    "mpn": "10k 1%",
+    "note": "",
+    "dnp": false,
+    "page": "03_Buck_5V",
+    "on_board": true
+  },
+  {
+    "key": "D_Schottky",
+    "net": {
+      "1": "5V_OR",
+      "2": "VBUS_USB"
+    },
+    "value": "SS54B 5A 40V",
+    "fp": "RDK_Lite:Diode_SMD__D_SMB",
+    "ref": "D8",
+    "mpn": "SS54B00000S040",
+    "note": "Schottky SMB 5 A/40 V. 1 catodo / 2 anodo. Corrente util depende da dissipacao e temperatura.",
+    "dnp": false,
+    "page": "04_Seletor_5V",
+    "on_board": true
+  },
+  {
+    "key": "D_Schottky",
+    "net": {
+      "1": "5V_OR",
+      "2": "5V_BUCK"
+    },
+    "value": "SS54B 5A 40V",
+    "fp": "RDK_Lite:Diode_SMD__D_SMB",
+    "ref": "D9",
+    "mpn": "SS54B00000S040",
+    "note": "Schottky SMB 5 A/40 V. 1 catodo / 2 anodo. Corrente util depende da dissipacao e temperatura.",
+    "dnp": false,
+    "page": "04_Seletor_5V",
+    "on_board": true
+  },
+  {
+    "key": "Fuse",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "5V_OR"
+    },
+    "value": "5A 32V lento",
+    "fp": "RDK_Lite:Fuse__Fuse_1206_3216Metric",
+    "ref": "F2",
+    "mpn": "0469005.WR",
+    "note": "Littelfuse 469; fusivel comum apos os diodos USB/buck. Referencia continua de 4 A a 25 C antes de derating termico.",
+    "dnp": false,
+    "page": "04_Seletor_5V",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "GND"
+    },
+    "value": "10u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C62",
+    "mpn": "10u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "05_Regulador_3V3",
+    "on_board": true
+  },
+  {
+    "key": "AMS1117-3.3",
+    "net": {
+      "2": "3V3",
+      "3": "5V_SERVO",
+      "1": "GND"
+    },
+    "value": "AMS1117-3.3",
+    "fp": "RDK_Lite:Package_TO_SOT_SMD__SOT-223-3_TabPin2",
+    "ref": "U8",
+    "mpn": "AMS1117-3.3",
+    "note": "Entrada 5V; pino 1 GND, 2/aba 3V3, 3 VIN. Dissipacao aproximada 1.7 x Iout; corrente continua depende do cobre e temperatura.",
+    "dnp": false,
+    "page": "05_Regulador_3V3",
+    "on_board": true
+  },
+  {
+    "key": "C_Polarized",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "22u 10V tantalo",
+    "fp": "RDK_Lite:Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B",
+    "ref": "C64",
+    "mpn": "22uF 10V tantalo solido EIA3528-21",
+    "note": "Capacitor de estabilidade AMS1117; tantalo convencional, nao substituir por apenas ceramico sem validar o CI do fornecedor.",
+    "dnp": false,
+    "page": "05_Regulador_3V3",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "GND"
+    },
+    "value": "100n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C63",
+    "mpn": "100n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "05_Regulador_3V3",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "2": "GND",
+      "1": "Net-(U9-IO0)"
+    },
+    "value": "BOOT",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW3",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "ESP_EN",
+      "2": "GND"
+    },
+    "value": "1u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C69",
+    "mpn": "1u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "3V3",
+      "2": "Net-(U9-IO0)"
+    },
+    "value": "10k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R55",
+    "mpn": "10k",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(J28-Pin_6)"
+    },
+    "value": "10k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R124",
+    "mpn": "10k",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C68",
+    "mpn": "100n 10V",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(J28-Pin_5)"
+    },
+    "value": "10k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R123",
+    "mpn": "10k",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "1": "ESP_EN",
+      "2": "GND"
+    },
+    "value": "RESET",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW2",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "3V3",
+      "2": "ESP_EN"
+    },
+    "value": "10k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R54",
+    "mpn": "10k",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x06",
+    "net": {
+      "2": "3V3",
+      "3": "5V_SERVO",
+      "1": "GND",
+      "5": "Net-(J28-Pin_5)",
+      "6": "Net-(J28-Pin_6)",
+      "4": null
+    },
+    "value": "GPIO45/46 / pino 4 NC",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical",
+    "ref": "J28",
+    "mpn": "GPIO LIVRES / STRAP",
+    "note": "GPIO3 reservado exclusivamente ao ADC da bateria; pino 4 nao conectado.",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "10u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C66",
+    "mpn": "10u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "ESP32-S3-WROOM-1",
+    "net": {
+      "10": "ENC3_B",
+      "11": "ENC4_A",
+      "2": "3V3",
+      "20": "ENC1_A",
+      "21": "ENC1_B",
+      "22": "ENC2_A",
+      "23": "ENC4_B",
+      "8": "ENC2_B",
+      "9": "ENC3_A",
+      "34": "BTN1",
+      "35": "BTN2",
+      "24": "BTN3",
+      "25": "BTN4",
+      "36": "BUZZER_PWM",
+      "3": "ESP_EN",
+      "1": "GND",
+      "40": "GND",
+      "41": "GND",
+      "38": "I2C_SCL",
+      "39": "I2C_SDA",
+      "4": "M1_IN1",
+      "5": "M1_IN2",
+      "6": "M2_IN1",
+      "7": "M2_IN2",
+      "12": "M3_IN1",
+      "17": "M3_IN2",
+      "18": "M4_IN1",
+      "19": "M4_IN2",
+      "26": "Net-(J28-Pin_5)",
+      "16": "Net-(J28-Pin_6)",
+      "27": "Net-(U9-IO0)",
+      "37": "RGB_DATA",
+      "28": "SERVO1_PWM",
+      "29": "SERVO2_PWM",
+      "30": "SERVO3_PWM",
+      "31": "SERVO4_PWM",
+      "32": "SERVO5_PWM",
+      "33": "SERVO6_PWM",
+      "13": "USB_DM",
+      "14": "USB_DP",
+      "15": "VBAT_ADC"
+    },
+    "value": "ESP32-S3-WROOM-1-N8R2",
+    "fp": "RDK_Lite:RF_Module__ESP32-S3-WROOM-1",
+    "ref": "U9",
+    "mpn": "ESP32-S3-WROOM-1-N8R2",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "1u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C67",
+    "mpn": "1u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "06_ESP32",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "22u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C73",
+    "mpn": "22u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x06",
+    "net": {
+      "2": "3V3",
+      "3": "ENC1_A",
+      "4": "ENC1_B",
+      "5": "GND",
+      "1": "Net-(J9-Pin_1)",
+      "6": "Net-(J9-Pin_6)"
+    },
+    "value": "M1 MOTOR + ENCODER",
+    "fp": "RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "ref": "J9",
+    "mpn": "B6B-XH-A",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "Net-(U10-VINT)"
+    },
+    "value": "2.2u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C71",
+    "mpn": "2.2u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C_Polarized",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "100u 16V low ESR",
+    "fp": "RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7",
+    "ref": "C74",
+    "mpn": "100u 16V low ESR",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "100n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C72",
+    "mpn": "100n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "Net-(U10-VCP)",
+      "2": "VM_MOTOR"
+    },
+    "value": "10n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C70",
+    "mpn": "10n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "DRV8833PWP",
+    "net": {
+      "1": "ESP_EN",
+      "13": "GND",
+      "17": "GND",
+      "3": "GND",
+      "6": "GND",
+      "16": "M1_IN1",
+      "15": "M1_IN2",
+      "9": "M2_IN1",
+      "10": "M2_IN2",
+      "8": null,
+      "2": "Net-(J9-Pin_1)",
+      "4": "Net-(J9-Pin_6)",
+      "7": "Net-(J10-Pin_1)",
+      "5": "Net-(J10-Pin_6)",
+      "11": "Net-(U10-VCP)",
+      "14": "Net-(U10-VINT)",
+      "12": "VM_MOTOR"
+    },
+    "value": "DRV8833PWP",
+    "fp": "RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias",
+    "ref": "U10",
+    "mpn": "DRV8833PWPR",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x06",
+    "net": {
+      "2": "3V3",
+      "3": "ENC2_A",
+      "4": "ENC2_B",
+      "5": "GND",
+      "1": "Net-(J10-Pin_1)",
+      "6": "Net-(J10-Pin_6)"
+    },
+    "value": "M2 MOTOR + ENCODER",
+    "fp": "RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "ref": "J10",
+    "mpn": "B6B-XH-A",
+    "note": "",
+    "dnp": false,
+    "page": "07_Motores",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x06",
+    "net": {
+      "2": "3V3",
+      "3": "ENC4_A",
+      "4": "ENC4_B",
+      "5": "GND",
+      "1": "Net-(J13-Pin_1)",
+      "6": "Net-(J13-Pin_6)"
+    },
+    "value": "M4 MOTOR + ENCODER",
+    "fp": "RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "ref": "J13",
+    "mpn": "B6B-XH-A",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "Net-(U11-VINT)"
+    },
+    "value": "2.2u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C76",
+    "mpn": "2.2u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "100n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C77",
+    "mpn": "100n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "Net-(U11-VCP)",
+      "2": "VM_MOTOR"
+    },
+    "value": "10n 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C75",
+    "mpn": "10n 16V",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "DRV8833PWP",
+    "net": {
+      "1": "ESP_EN",
+      "13": "GND",
+      "17": "GND",
+      "3": "GND",
+      "6": "GND",
+      "16": "M3_IN1",
+      "15": "M3_IN2",
+      "9": "M4_IN1",
+      "10": "M4_IN2",
+      "8": null,
+      "2": "Net-(J12-Pin_1)",
+      "4": "Net-(J12-Pin_6)",
+      "7": "Net-(J13-Pin_1)",
+      "5": "Net-(J13-Pin_6)",
+      "11": "Net-(U11-VCP)",
+      "14": "Net-(U11-VINT)",
+      "12": "VM_MOTOR"
+    },
+    "value": "DRV8833PWP",
+    "fp": "RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias",
+    "ref": "U11",
+    "mpn": "DRV8833PWPR",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C_Polarized",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "100u 16V low ESR",
+    "fp": "RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7",
+    "ref": "C79",
+    "mpn": "100u 16V low ESR",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x06",
+    "net": {
+      "2": "3V3",
+      "3": "ENC3_A",
+      "4": "ENC3_B",
+      "5": "GND",
+      "1": "Net-(J12-Pin_1)",
+      "6": "Net-(J12-Pin_6)"
+    },
+    "value": "M3 MOTOR + ENCODER",
+    "fp": "RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical",
+    "ref": "J12",
+    "mpn": "B6B-XH-A",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "2": "GND",
+      "1": "VM_MOTOR"
+    },
+    "value": "22u 16V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_1210_3225Metric",
+    "ref": "C78",
+    "mpn": "22u 16V",
+    "note": "",
+    "dnp": false,
+    "page": "08_Motores",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO3_PWM"
+    },
+    "value": "SERVO 3 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J16",
+    "mpn": "SERVO 3 SG90",
+    "note": "",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO1_PWM"
+    },
+    "value": "SERVO 1 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J14",
+    "mpn": "SERVO 1 SG90",
+    "note": "",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO4_PWM"
+    },
+    "value": "SERVO 4 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J17",
+    "mpn": "SERVO 4 SG90",
+    "note": "",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO5_PWM"
+    },
+    "value": "SERVO 5 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J29",
+    "mpn": "SERVO 5 SG90",
+    "note": "PWM direto GPIO39; mesmo pinout dos quatro servos existentes.",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO2_PWM"
+    },
+    "value": "SERVO 2 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J15",
+    "mpn": "SERVO 2 SG90",
+    "note": "",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x03",
+    "net": {
+      "2": "5V_SERVO",
+      "1": "GND",
+      "3": "SERVO6_PWM"
+    },
+    "value": "SERVO 6 SG90",
+    "fp": "RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical",
+    "ref": "J30",
+    "mpn": "SERVO 6 SG90",
+    "note": "PWM direto GPIO40; mesmo pinout dos quatro servos existentes.",
+    "dnp": false,
+    "page": "09_Servos",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J23-Pin_3)",
+      "4": "Net-(J23-Pin_4)"
+    },
+    "value": "I2C CH5",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J23",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "3V3",
+      "1": "I2C_SCL"
+    },
+    "value": "4.7k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R95",
+    "mpn": "4.7k",
+    "note": "Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J18-Pin_3)",
+      "4": "Net-(J18-Pin_4)"
+    },
+    "value": "I2C CH0",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J18",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J21-Pin_3)",
+      "4": "Net-(J21-Pin_4)"
+    },
+    "value": "I2C CH3",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J21",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J22-Pin_3)",
+      "4": "Net-(J22-Pin_4)"
+    },
+    "value": "I2C CH4",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J22",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "3V3",
+      "1": "I2C_SDA"
+    },
+    "value": "4.7k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R94",
+    "mpn": "4.7k",
+    "note": "Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J19-Pin_3)",
+      "4": "Net-(J19-Pin_4)"
+    },
+    "value": "I2C CH1",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J19",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C84",
+    "mpn": "100n 10V",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J20-Pin_3)",
+      "4": "Net-(J20-Pin_4)"
+    },
+    "value": "I2C CH2",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J20",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "1u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C85",
+    "mpn": "1u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "TCA9548APWR",
+    "net": {
+      "24": "3V3",
+      "3": "ESP_EN",
+      "1": "GND",
+      "12": "GND",
+      "2": "GND",
+      "21": "GND",
+      "22": "I2C_SCL",
+      "23": "I2C_SDA",
+      "4": "Net-(J18-Pin_3)",
+      "5": "Net-(J18-Pin_4)",
+      "6": "Net-(J19-Pin_3)",
+      "7": "Net-(J19-Pin_4)",
+      "8": "Net-(J20-Pin_3)",
+      "9": "Net-(J20-Pin_4)",
+      "10": "Net-(J21-Pin_3)",
+      "11": "Net-(J21-Pin_4)",
+      "13": "Net-(J22-Pin_3)",
+      "14": "Net-(J22-Pin_4)",
+      "15": "Net-(J23-Pin_3)",
+      "16": "Net-(J23-Pin_4)",
+      "17": "Net-(J24-Pin_3)",
+      "18": "Net-(J24-Pin_4)",
+      "19": "Net-(J25-Pin_3)",
+      "20": "Net-(J25-Pin_4)"
+    },
+    "value": "TCA9548APWR",
+    "fp": "RDK_Lite:Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm",
+    "ref": "U12",
+    "mpn": "TCA9548APWR",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J24-Pin_3)",
+      "4": "Net-(J24-Pin_4)"
+    },
+    "value": "I2C CH6",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J24",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "Net-(J25-Pin_3)",
+      "4": "Net-(J25-Pin_4)"
+    },
+    "value": "I2C CH7",
+    "fp": "RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",
+    "ref": "J25",
+    "mpn": "B4B-PH-K",
+    "note": "",
+    "dnp": false,
+    "page": "10_Expansor_I2C",
+    "on_board": true
+  },
+  {
+    "key": "LSM6DS3TR-C",
+    "net": {
+      "12": "3V3",
+      "5": "3V3",
+      "8": "3V3",
+      "1": "GND",
+      "2": "GND",
+      "3": "GND",
+      "6": "GND",
+      "7": "GND",
+      "13": "I2C_SCL",
+      "14": "I2C_SDA",
+      "4": null,
+      "9": null,
+      "10": null,
+      "11": null
+    },
+    "value": "LSM6DS3TR-C",
+    "fp": "RDK_Lite:Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+    "ref": "U13",
+    "mpn": "LSM6DS3TR-C",
+    "note": "",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "10u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0805_2012Metric",
+    "ref": "C97",
+    "mpn": "10u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C94",
+    "mpn": "100n 10V",
+    "note": "",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "1u 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C96",
+    "mpn": "1u 10V",
+    "note": "",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "Conn_01x04",
+    "net": {
+      "2": "3V3",
+      "1": "GND",
+      "3": "I2C_SCL",
+      "4": "I2C_SDA"
+    },
+    "value": "OLED 128x64 I2C",
+    "fp": "RDK_Lite:OLED_096_GENERIC_4PIN",
+    "ref": "J27",
+    "mpn": "Modulo OLED SSD1306 3V3 - pinout GND VCC SCL SDA",
+    "note": "Modelo 3D do conector; modulo exato ainda nao escolhido",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C95",
+    "mpn": "100n 10V",
+    "note": "",
+    "dnp": false,
+    "page": "11_IMU_OLED",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "1": "BTN4",
+      "2": "GND"
+    },
+    "value": "BTN4",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW7",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "12_Botoes",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "1": "BTN3",
+      "2": "GND"
+    },
+    "value": "BTN3",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW6",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "12_Botoes",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "1": "BTN1",
+      "2": "GND"
+    },
+    "value": "BTN1",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW4",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "12_Botoes",
+    "on_board": true
+  },
+  {
+    "key": "SW_Push",
+    "net": {
+      "1": "BTN2",
+      "2": "GND"
+    },
+    "value": "BTN2",
+    "fp": "RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342",
+    "ref": "SW5",
+    "mpn": "TL3342F160QG",
+    "note": "",
+    "dnp": false,
+    "page": "12_Botoes",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "RGB_DATA"
+    },
+    "value": "100k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R119",
+    "mpn": "100k",
+    "note": "",
+    "dnp": false,
+    "page": "13_RGB",
+    "on_board": true
+  },
+  {
+    "key": "C",
+    "net": {
+      "1": "3V3",
+      "2": "GND"
+    },
+    "value": "100n 10V",
+    "fp": "RDK_Lite:Capacitor_SMD__C_0603_1608Metric",
+    "ref": "C103",
+    "mpn": "100n 10V",
+    "note": "",
+    "dnp": false,
+    "page": "13_RGB",
+    "on_board": true
+  },
+  {
+    "key": "WS2812B-V6",
+    "net": {
+      "1": "3V3",
+      "2": null,
+      "3": "GND",
+      "4": "RGB_DIN"
+    },
+    "value": "WS2812B-V6",
+    "fp": "RDK_Lite:LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+    "ref": "D3",
+    "mpn": "WS2812B-V6",
+    "note": "V6 obrigatorio; 5050. 1 VDD=3V3, 2 DOUT NC, 3 GND, 4 DIN. Sem conversor de nivel.",
+    "dnp": false,
+    "page": "13_RGB",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "RGB_DATA",
+      "2": "RGB_DIN"
+    },
+    "value": "330",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R118",
+    "mpn": "330",
+    "note": "",
+    "dnp": false,
+    "page": "13_RGB",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "Net-(BZ1--)"
+    },
+    "value": "1k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R122",
+    "mpn": "1k",
+    "note": "Descarga do piezo quando MOSFET desliga",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "Q_NMOS_GSD",
+    "net": {
+      "2": "GND",
+      "3": "Net-(BZ1--)",
+      "1": "Net-(Q10-G)"
+    },
+    "value": "AO3400A",
+    "fp": "RDK_Lite:Package_TO_SOT_SMD__SOT-23",
+    "ref": "Q10",
+    "mpn": "AO3400A",
+    "note": "",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "D_Schottky",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "Net-(BZ1--)"
+    },
+    "value": "SS14",
+    "fp": "RDK_Lite:Diode_SMD__D_SMA",
+    "ref": "D4",
+    "mpn": "SS14",
+    "note": "",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "GND",
+      "1": "Net-(Q10-G)"
+    },
+    "value": "100k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R121",
+    "mpn": "100k",
+    "note": "",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "BUZZER_PWM",
+      "2": "Net-(Q10-G)"
+    },
+    "value": "1k",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R120",
+    "mpn": "1k",
+    "note": "",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "Buzzer",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "Net-(BZ1--)"
+    },
+    "value": "Buzzer passivo 5V",
+    "fp": "RDK_Lite:Buzzer_Beeper__Buzzer_Murata_PKMCS0909E",
+    "ref": "BZ1",
+    "mpn": "PKMCS0909E4000-R1",
+    "note": "",
+    "dnp": false,
+    "page": "14_Buzzer",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "3V3",
+      "2": "Net-(D7-A)"
+    },
+    "value": "680 1% 0.1W",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R137",
+    "mpn": "680 1% 0.1W",
+    "note": "Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  },
+  {
+    "key": "LED",
+    "net": {
+      "1": "GND",
+      "2": "Net-(D5-A)"
+    },
+    "value": "Verde 0603",
+    "fp": "RDK_Lite:LED_SMD__LED_0603_1608Metric",
+    "ref": "D5",
+    "mpn": "APT1608SGC",
+    "note": "Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SGC",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  },
+  {
+    "key": "LED",
+    "net": {
+      "1": "GND",
+      "2": "Net-(D6-A)"
+    },
+    "value": "Amarelo 0603",
+    "fp": "RDK_Lite:LED_SMD__LED_0603_1608Metric",
+    "ref": "D6",
+    "mpn": "APT1608YC",
+    "note": "Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608YC",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  },
+  {
+    "key": "LED",
+    "net": {
+      "1": "GND",
+      "2": "Net-(D7-A)"
+    },
+    "value": "Vermelho 0603",
+    "fp": "RDK_Lite:LED_SMD__LED_0603_1608Metric",
+    "ref": "D7",
+    "mpn": "APT1608SURCK",
+    "note": "Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SURCK",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "2": "Net-(D5-A)",
+      "1": "VBAT_SYSTEM"
+    },
+    "value": "3.3k 1% 0.1W",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R135",
+    "mpn": "3.3k 1% 0.1W",
+    "note": "Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  },
+  {
+    "key": "R",
+    "net": {
+      "1": "5V_SERVO",
+      "2": "Net-(D6-A)"
+    },
+    "value": "1.5k 1% 0.1W",
+    "fp": "RDK_Lite:Resistor_SMD__R_0603_1608Metric",
+    "ref": "R136",
+    "mpn": "1.5k 1% 0.1W",
+    "note": "Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.",
+    "dnp": false,
+    "page": "15_Indicadores",
+    "on_board": true
+  }
+]

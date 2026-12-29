@@ -1,2 +1,4 @@
 * text=auto
 *.step binary
+# Preserve the original bytes of imported KiCad sources and review evidence.
+hardware/RDK_Lite/** -text

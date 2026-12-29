@@ -1,0 +1,136 @@
+{
+  "assumptions_not_confirmed": {
+    "copper_um": 35,
+    "dielectric_height_mm": 1.53,
+    "Er_range": [
+      4.1,
+      4.5
+    ],
+    "ambient_C": 40,
+    "via_wall_um": 25,
+    "buck_efficiency": 0.9
+  },
+  "illustrative_microstrip_only": [
+    {
+      "Er": 4.1,
+      "Z0_ohm": 142.63582790667775,
+      "Zdiff_ohm": 164.49022763736022
+    },
+    {
+      "Er": 4.3,
+      "Z0_ohm": 140.11556183015443,
+      "Zdiff_ohm": 161.58381101877214
+    },
+    {
+      "Er": 4.5,
+      "Z0_ohm": 137.7243356891748,
+      "Zdiff_ohm": 158.8262055977871
+    }
+  ],
+  "AMS1117_at_5V": [
+    {
+      "Iout_A": 0.3,
+      "P_W": 0.51,
+      "Tj_if_90C_per_W_and_Ta40_C": 85.9
+    },
+    {
+      "Iout_A": 0.5,
+      "P_W": 0.8500000000000001,
+      "Tj_if_90C_per_W_and_Ta40_C": 116.50000000000001
+    },
+    {
+      "Iout_A": 0.8,
+      "P_W": 1.3600000000000003,
+      "Tj_if_90C_per_W_and_Ta40_C": 162.40000000000003
+    },
+    {
+      "Iout_A": 1,
+      "P_W": 1.7000000000000002,
+      "Tj_if_90C_per_W_and_Ta40_C": 193.00000000000003
+    }
+  ],
+  "SS54B_screening": [
+    {
+      "current_A": 3,
+      "P_W_if_Vf_0p55": 1.6500000000000001,
+      "Tj_if_50C_per_W_and_Ta40_C": 122.5
+    },
+    {
+      "current_A": 4,
+      "P_W_if_Vf_0p55": 2.2,
+      "Tj_if_50C_per_W_and_Ta40_C": 150.0
+    },
+    {
+      "current_A": 5,
+      "P_W_if_Vf_0p55": 2.75,
+      "Tj_if_50C_per_W_and_Ta40_C": 177.5
+    }
+  ],
+  "battery_budget_at_4A_buck_output": [
+    {
+      "Vbat_V": 6,
+      "buck_input_A": 4.088888888888889,
+      "remaining_of_6A_switch_for_motors_A": 1.9111111111111114
+    },
+    {
+      "Vbat_V": 6.4,
+      "buck_input_A": 3.8333333333333326,
+      "remaining_of_6A_switch_for_motors_A": 2.1666666666666674
+    },
+    {
+      "Vbat_V": 7.4,
+      "buck_input_A": 3.315315315315315,
+      "remaining_of_6A_switch_for_motors_A": 2.684684684684685
+    },
+    {
+      "Vbat_V": 8.4,
+      "buck_input_A": 2.92063492063492,
+      "remaining_of_6A_switch_for_motors_A": 3.07936507936508
+    }
+  ],
+  "illustrative_rail_voltage": {
+    "warning": "Whole segment sum, remote load scenario; unequal distributed loads, ground/cable/contact losses, temperature and dynamics not solved. Vf values are scenarios, not a diode model. Fuse uses nominal cold resistance 0.033 ohm.",
+    "usb_copper_R": 0.0484345449832899,
+    "buck_copper_R": 0.0515444242526677,
+    "cases": [
+      {
+        "source": "USB",
+        "V_source": 5,
+        "load_A": 3,
+        "Vf_scenario": 0.35,
+        "Vload": 4.40569636505013
+      },
+      {
+        "source": "USB",
+        "V_source": 5,
+        "load_A": 3,
+        "Vf_scenario": 0.55,
+        "Vload": 4.20569636505013
+      },
+      {
+        "source": "BUCK",
+        "V_source": 5.52,
+        "load_A": 4,
+        "Vf_scenario": 0.35,
+        "Vload": 4.8318223029893295
+      },
+      {
+        "source": "BUCK",
+        "V_source": 5.52,
+        "load_A": 4,
+        "Vf_scenario": 0.55,
+        "Vload": 4.631822302989329
+      }
+    ]
+  },
+  "buck_inductor_ripple_600kHz_if_selected": [
+    {
+      "Vin_V": 6.4,
+      "deltaI_A": 0.38333333333333347
+    },
+    {
+      "Vin_V": 8.4,
+      "deltaI_A": 0.9558441558441559
+    }
+  ]
+}

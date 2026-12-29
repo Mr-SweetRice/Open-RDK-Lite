@@ -1,0 +1,28 @@
+{
+  "revision": "I",
+  "added": [
+    "D5",
+    "D6",
+    "D7",
+    "R135",
+    "R136",
+    "R137"
+  ],
+  "rails": [
+    "VBAT_SYSTEM",
+    "5V_SERVO",
+    "3V3"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "red"
+  ],
+  "resistance_ohms": [
+    3300,
+    1500,
+    680
+  ],
+  "footprint": "0603",
+  "gpio_changes": false
+}

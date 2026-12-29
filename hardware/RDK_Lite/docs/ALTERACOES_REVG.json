@@ -1,0 +1,9 @@
+{
+  "revision": "G",
+  "motor_fuse": "F1 6 A VBAT_SYSTEM -> VM_MOTOR; buck bypasses fuse",
+  "common_5v_fuse": "F2 5 A 5V_MUX -> 5V_SERVO",
+  "power_mux": "U15 TPS2121RUXR",
+  "servo_gating": false,
+  "usb_pd": false,
+  "six_servo_pwm": "pending user choice"
+}

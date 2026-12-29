@@ -1,0 +1,86 @@
+{
+  "USB_DP": {
+    "total_planar_segments_mm": 45.68910971872978,
+    "opposite_ground_centerline_mm": 22.551446081814387,
+    "opposite_ground_centerline_percent": 49.35847124324608,
+    "largest_unreferenced_run_within_single_segment_mm": 2.3999999999999915,
+    "vias": [
+      {
+        "position": [
+          180.0,
+          85.7
+        ],
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3
+      },
+      {
+        "position": [
+          210.0,
+          85.7
+        ],
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  "USB_DM": {
+    "total_planar_segments_mm": 45.65853600114048,
+    "opposite_ground_centerline_mm": 26.359386645522985,
+    "opposite_ground_centerline_percent": 57.731563370460606,
+    "largest_unreferenced_run_within_single_segment_mm": 2.5706975560538106,
+    "vias": [
+      {
+        "position": [
+          180.0,
+          84.9
+        ],
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3
+      },
+      {
+        "position": [
+          210.0,
+          84.9
+        ],
+        "diameter_mm": 0.6,
+        "drill_mm": 0.3
+      }
+    ]
+  },
+  "J4_polarity": {
+    "pads": [
+      {
+        "pin": "1",
+        "net": "GND",
+        "position": [
+          184.3,
+          119.3
+        ]
+      },
+      {
+        "pin": "2",
+        "net": "Net-(J4-+)",
+        "position": [
+          184.3,
+          124.3
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "text": "+",
+        "position": [
+          184.3,
+          127.3
+        ]
+      },
+      {
+        "text": "-",
+        "position": [
+          184.3,
+          116.3
+        ]
+      }
+    ]
+  }
+}

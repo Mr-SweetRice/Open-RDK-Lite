@@ -1,0 +1,37 @@
+{
+  "source_sha256": "cba1264fe81e10feb3a310cba866ec4644d6c89070bc34d1e70003b4741a783e",
+  "removed": [
+    "C100",
+    "C101",
+    "C98",
+    "C99",
+    "R48",
+    "R58",
+    "R65"
+  ],
+  "remaining_footprints": 95,
+  "preserved_positions_and_UUIDs": 95,
+  "usb_position_mm": [
+    173.955,
+    85.79
+  ],
+  "removed_tracks": 0,
+  "remaining_tracks": 56,
+  "missing_from_pcb": [
+    "C102",
+    "C103",
+    "C104",
+    "C67",
+    "D3",
+    "D8",
+    "D9",
+    "F2",
+    "J31",
+    "R118",
+    "R119",
+    "R128",
+    "R129",
+    "U14"
+  ],
+  "note": "Limpeza solicitada. Componentes ausentes nao inseridos automaticamente. PCB ainda precisa atualizacao, posicionamento e roteamento."
+}

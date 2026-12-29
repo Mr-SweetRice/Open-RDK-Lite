@@ -1,0 +1,10 @@
+{
+  "removed": [
+    "C100",
+    "C101",
+    "C98",
+    "C99"
+  ],
+  "other_pin_connections_preserved": true,
+  "direct_button_gpio_connections_verified": 4
+}

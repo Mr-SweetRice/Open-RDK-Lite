@@ -1,0 +1,19 @@
+{
+  "changed_files": {
+    "02_Bateria.kicad_sch": "2fb88233ea57f0e81702ed695ef113a56516746c02dc301c948492a1e5807bdc",
+    "04_Seletor_5V.kicad_sch": "e224b8f08f68432c8699b43f5e7b4e07d3a79855f267ba449c3d800dc3565f97",
+    "libraries/RDK_Lite.kicad_sym": "8896cf25eb0830895f52e1c52f66c78f8f67eb13445b38f58ac82c9d921867d1",
+    "docs/componentes.json": "5d6b15ddc8dc511dd6f4945fa26960005b219c301883214bf06739330d51870f",
+    "docs/BOM.csv": "d92ba05017c0a5822d6e0bb4078bda4aed46048412f6bfd78c16ac11270dcaed",
+    "RDK_Lite.kicad_pcb": "91851b618bf85432664e29b4e09b7c54482e3de38b69ddacad55c132c078e372",
+    "STATUS_PROJETO.md": "7f21f43deb408822e2e65bbfa2c2bb08f0caf39f4b28aa070f8a3857ce0fba5e",
+    "LEIA-ME.md": "7f21f43deb408822e2e65bbfa2c2bb08f0caf39f4b28aa070f8a3857ce0fba5e"
+  },
+  "backup": "/home/henrique/Documents/ChatGPT/Open-RDK Lite/RDK_Lite/docs/historico_Antes_Correcao_Potencia_2026-10-03",
+  "pcb_footprints_preserved": true,
+  "erc_occurrences": 0,
+  "drc_occurrences": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "fabrication_release": false
+}

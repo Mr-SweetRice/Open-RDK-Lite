@@ -1,0 +1,99 @@
+{
+  "revision": "N",
+  "pins_checked": 389,
+  "components": 107,
+  "placements_preserved": true,
+  "tracks_before": 599,
+  "tracks_after": 593,
+  "removed_wrong_3V3_tracks": [
+    "96031370-18c5-4d91-8a6a-a3f107a50cbf",
+    "4a2bf77e-a4d7-474f-acef-b58a6351c1b3",
+    "03f61fb3-08db-435d-ae88-7a1adee8e9e4",
+    "857d9c8a-6ee3-4cb4-a7e8-f48e3c0ccec1",
+    "d51f9131-f467-4e8a-ac00-07b7227c2193",
+    "37a49225-43f9-4ffb-a99d-786e245e2fd9"
+  ],
+  "encoder_nets": {
+    "ENC4_A": [
+      [
+        "J13",
+        "3"
+      ],
+      [
+        "U9",
+        "11"
+      ]
+    ],
+    "ENC4_B": [
+      [
+        "J13",
+        "4"
+      ],
+      [
+        "U9",
+        "23"
+      ]
+    ],
+    "ENC3_A": [
+      [
+        "J12",
+        "3"
+      ],
+      [
+        "U9",
+        "9"
+      ]
+    ],
+    "ENC3_B": [
+      [
+        "J12",
+        "4"
+      ],
+      [
+        "U9",
+        "10"
+      ]
+    ],
+    "ENC1_A": [
+      [
+        "J9",
+        "3"
+      ],
+      [
+        "U9",
+        "20"
+      ]
+    ],
+    "ENC1_B": [
+      [
+        "J9",
+        "4"
+      ],
+      [
+        "U9",
+        "21"
+      ]
+    ],
+    "ENC2_A": [
+      [
+        "J10",
+        "3"
+      ],
+      [
+        "U9",
+        "22"
+      ]
+    ],
+    "ENC2_B": [
+      [
+        "J10",
+        "4"
+      ],
+      [
+        "U9",
+        "8"
+      ]
+    ]
+  },
+  "encoder_routing_complete": false
+}

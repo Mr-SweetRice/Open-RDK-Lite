@@ -1,0 +1,3671 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/rdk-resolve-2026-10-03/RDK_Lite.kicad_sch</source>
+    <date>2026-10-03T19:19:12-0300</date>
+    <tool>Eeschema 9.0.7-9.0.7~ubuntu24.04.1</tool>
+    <textvar name="REVISION">I</textvar>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Open-RDK Lite / circuitos completos</title>
+        <company>Open-RDK Lite</company>
+        <rev>N</rev>
+        <date>2026-10-02</date>
+        <source>RDK_Lite.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/01_USB/" tstamps="/8bd377ba-c025-5100-a6da-89424791e2f0/">
+      <title_block>
+        <title>USB-C / dados e protecao</title>
+        <company>Open-RDK Lite</company>
+        <rev>K</rev>
+        <date>2026-10-01</date>
+        <source>01_USB.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/">
+      <title_block>
+        <title>Bateria / chave deslizante / fusivel dos motores / ADC</title>
+        <company>Open-RDK Lite</company>
+        <rev>M</rev>
+        <date>2026-10-01</date>
+        <source>02_Bateria.kicad_sch</source>
+        <comment number="1" value="Chave deslizante direta, sem MOSFET de alimentacao."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/">
+      <title_block>
+        <title>Conversor buck / TPS56637 / 5,52 V</title>
+        <company>Open-RDK Lite</company>
+        <rev>K</rev>
+        <date>2026-10-01</date>
+        <source>03_Buck_5V.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/04_Seletor_5V/" tstamps="/639cd310-ce83-5b84-b09a-474c18eb8d39/">
+      <title_block>
+        <title>Alimentacao USB / buck / OR por diodos</title>
+        <company>Open-RDK Lite</company>
+        <rev>K</rev>
+        <date>2026-10-01</date>
+        <source>04_Seletor_5V.kicad_sch</source>
+        <comment number="1" value="Chave direta e OR por diodos; revisar PCB antes de fabricar."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/05_Regulador_3V3/" tstamps="/51d9e695-c461-5f82-84e5-6a6c488bc977/">
+      <title_block>
+        <title>Regulador linear / AMS1117-3.3</title>
+        <company>Open-RDK Lite</company>
+        <rev>J</rev>
+        <date>2026-09-29</date>
+        <source>05_Regulador_3V3.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/">
+      <title_block>
+        <title>ESP32-S3 / alimentacao / BOOT e RESET</title>
+        <company>Open-RDK Lite</company>
+        <rev>N</rev>
+        <date>2026-10-02</date>
+        <source>06_ESP32.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/">
+      <title_block>
+        <title>Ponte H / motores 1 e 2</title>
+        <company>Open-RDK Lite</company>
+        <rev>N</rev>
+        <date>2026-10-02</date>
+        <source>07_Motores.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/">
+      <title_block>
+        <title>Ponte H / motores 3 e 4</title>
+        <company>Open-RDK Lite</company>
+        <rev>N</rev>
+        <date>2026-10-02</date>
+        <source>08_Motores.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/">
+      <title_block>
+        <title>Seis servos / SG90</title>
+        <company>Open-RDK Lite</company>
+        <rev>J</rev>
+        <date>2026-09-29</date>
+        <source>09_Servos.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="11" name="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/">
+      <title_block>
+        <title>I2C / TCA9548A / oito portas</title>
+        <company>Open-RDK Lite</company>
+        <rev>J</rev>
+        <date>2026-09-29</date>
+        <source>10_Expansor_I2C.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="12" name="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/">
+      <title_block>
+        <title>IMU / LSM6DS3 / modulo OLED</title>
+        <company>Open-RDK Lite</company>
+        <rev>K</rev>
+        <date>2026-10-01</date>
+        <source>11_IMU_OLED.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="13" name="/12_Botoes/" tstamps="/6d0dadf3-8042-5bd8-89c8-85cd1468413f/">
+      <title_block>
+        <title>Botoes de usuario / BTN1 a BTN4</title>
+        <company>Open-RDK Lite</company>
+        <rev>K</rev>
+        <date>2026-10-01</date>
+        <source>12_Botoes.kicad_sch</source>
+        <comment number="1" value="Revisao K: chave direta, diodos de alimentacao e remocao de diagnosticos."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="14" name="/13_RGB/" tstamps="/27078543-fd48-53ac-bd9e-a9fa62c9c3c6/">
+      <title_block>
+        <title>LED RGB / WS2812B-V6 / 3,3 V</title>
+        <company>Open-RDK Lite</company>
+        <rev>L</rev>
+        <date>2026-10-01</date>
+        <source>13_RGB.kicad_sch</source>
+        <comment number="1" value="RGB em 3,3 V; componentes faltantes incluidos na PCB."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="15" name="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/">
+      <title_block>
+        <title>Buzzer / acionamento por MOSFET</title>
+        <company>Open-RDK Lite</company>
+        <rev>J</rev>
+        <date>2026-09-29</date>
+        <source>14_Buzzer.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="16" name="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/">
+      <title_block>
+        <title>Indicadores de alimentacao</title>
+        <company>Open-RDK Lite</company>
+        <rev>J</rev>
+        <date>2026-09-29</date>
+        <source>15_Indicadores.kicad_sch</source>
+        <comment number="1" value="Reorganizacao grafica; conectividade preservada da revisao local."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C3">
+      <value>1u 50V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1u 50V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="1u 50V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="01_USB"/>
+      <property name="Sheetfile" value="01_USB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/01_USB/" tstamps="/8bd377ba-c025-5100-a6da-89424791e2f0/"/>
+      <tstamps>8a19ee35-c53b-5642-8940-c91beee84688</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C 5V + dados</value>
+      <footprint>RDK_Lite:Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12</footprint>
+      <datasheet>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</datasheet>
+      <fields>
+        <field name="MPN">HRO TYPE-C-31-M-12</field>
+        <field name="Nota">Sem PD. Fonte USB-C 5 V/3 A dedicada; corrente total compartilhada. Sem deteccao de Rp ou bloqueio de servos; nao assume disponibilidade de 3 A em portas de PC.</field>
+        <field name="Footprint">RDK_Lite:Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
+      <property name="MPN" value="HRO TYPE-C-31-M-12"/>
+      <property name="Nota" value="Sem PD. Fonte USB-C 5 V/3 A dedicada; corrente total compartilhada. Sem deteccao de Rp ou bloqueio de servos; nao assume disponibilidade de 3 A em portas de PC."/>
+      <property name="Sheetname" value="01_USB"/>
+      <property name="Sheetfile" value="01_USB.kicad_sch"/>
+      <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>
+      <property name="ki_fp_filters" value="USB*C*Receptacle*"/>
+      <sheetpath names="/01_USB/" tstamps="/8bd377ba-c025-5100-a6da-89424791e2f0/"/>
+      <tstamps>f75053fa-9857-5e7b-9e30-8fee1eb4841f</tstamps>
+    </comp>
+    <comp ref="R126">
+      <value>5.1k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">5.1k 1%</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="5.1k 1%"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="01_USB"/>
+      <property name="Sheetfile" value="01_USB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/01_USB/" tstamps="/8bd377ba-c025-5100-a6da-89424791e2f0/"/>
+      <tstamps>70d7141c-02d8-5e72-86da-1f902fbad977</tstamps>
+    </comp>
+    <comp ref="R127">
+      <value>5.1k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">5.1k 1%</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="5.1k 1%"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="01_USB"/>
+      <property name="Sheetfile" value="01_USB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/01_USB/" tstamps="/8bd377ba-c025-5100-a6da-89424791e2f0/"/>
+      <tstamps>84503c81-f0c0-5d59-8f7f-9a6a04957474</tstamps>
+    </comp>
+    <comp ref="C36">
+      <value>22u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>d237714f-0925-5eb8-af97-97b3b0bce2d9</tstamps>
+    </comp>
+    <comp ref="C104">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota">Filtro ADC; instalar junto ao GPIO3</field>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value="Filtro ADC; instalar junto ao GPIO3"/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>e593ac49-6826-5f26-9e4a-d705e406f0f8</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>6A 24V lento</value>
+      <footprint>RDK_Lite:Fuse__Fuse_1206_3216Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">0469006.WR</field>
+        <field name="Nota">Littelfuse 469; exclusivo das duas pontes H; interrupcao 60 A a 24 VDC. Confirmar corrente de curto da bateria e I2t de partida; 4.8 A continuo a 25 C antes de derating termico.</field>
+        <field name="Footprint">RDK_Lite:Fuse__Fuse_1206_3216Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Fuse" description="Fuse"/>
+      <property name="MPN" value="0469006.WR"/>
+      <property name="Nota" value="Littelfuse 469; exclusivo das duas pontes H; interrupcao 60 A a 24 VDC. Confirmar corrente de curto da bateria e I2t de partida; 4.8 A continuo a 25 C antes de derating termico."/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>9aaaaa0f-3d7f-5c7a-969f-1f7ea4946b81</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>BAT 2S XT30</value>
+      <footprint>RDK_Lite:Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">AMASS XT30PW-M</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="XT30PW_M_Polarized" description="XT30PW-M: pad 2 positivo, pad 1 negativo; conforme polaridade do footprint AMASS."/>
+      <property name="MPN" value="AMASS XT30PW-M"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>60b5645e-4977-5b94-9723-9a2077db071f</tstamps>
+    </comp>
+    <comp ref="R128">
+      <value>100k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100k 1%</field>
+        <field name="Nota">Divisor superior ADC; leitura apos chave geral</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="100k 1%"/>
+      <property name="Nota" value="Divisor superior ADC; leitura apos chave geral"/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>ca9d6916-7d7f-540d-afac-610a8f6b9776</tstamps>
+    </comp>
+    <comp ref="R129">
+      <value>47k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">47k 1%</field>
+        <field name="Nota">Divisor inferior ADC; ganho nominal 147/47</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="47k 1%"/>
+      <property name="Nota" value="Divisor inferior ADC; ganho nominal 147/47"/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>80b6354e-9c85-5a52-8d44-07bdc90065ca</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>1101M2S2CQE2 / 6A DC</value>
+      <footprint>RDK_Lite:SW_CK_1101M2S2CQE2</footprint>
+      <datasheet>https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-1000-series-datasheet?assetguid=68a2b41e-19a4-4cf4-821b-aca78a430f00</datasheet>
+      <fields>
+        <field name="MPN">1101M2S2CQE2</field>
+        <field name="Nota">Chave deslizante na PCB; 6 A a 28 V DC. 2 comum bateria; 3 saida; 1 NC. Corrente total bateria ate 6 A, incluindo buck.</field>
+        <field name="Footprint">RDK_Lite:SW_CK_1101M2S2CQE2</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-1000-series-datasheet?assetguid=68a2b41e-19a4-4cf4-821b-aca78a430f00</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="CK_1101M2S2CQE2" description="Switch, single pole double throw"/>
+      <property name="MPN" value="1101M2S2CQE2"/>
+      <property name="Nota" value="Chave deslizante na PCB; 6 A a 28 V DC. 2 comum bateria; 3 saida; 1 NC. Corrente total bateria ate 6 A, incluindo buck."/>
+      <property name="Sheetname" value="02_Bateria"/>
+      <property name="Sheetfile" value="02_Bateria.kicad_sch"/>
+      <property name="ki_keywords" value="switch single-pole double-throw spdt ON-ON"/>
+      <sheetpath names="/02_Bateria/" tstamps="/78b8d880-3d76-5c50-a70c-55a4b38e99fe/"/>
+      <tstamps>51978a75-c9df-5804-b1dd-72829b63b300</tstamps>
+    </comp>
+    <comp ref="C49">
+      <value>100n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>0fa692fb-9ac6-5146-900e-88880f389d22</tstamps>
+    </comp>
+    <comp ref="C50">
+      <value>150p</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">150p</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="150p"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>2134f590-5ee8-530d-bfca-5048240b4d6a</tstamps>
+    </comp>
+    <comp ref="C51">
+      <value>10u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>33e0a04a-fdf5-5248-baaf-cd76ab0073e9</tstamps>
+    </comp>
+    <comp ref="C52">
+      <value>10u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>94b69b7c-9e19-5ec5-8021-954ead3a590d</tstamps>
+    </comp>
+    <comp ref="C53">
+      <value>100n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>5c1fc1ba-8f2c-52bd-9989-35e4b997562a</tstamps>
+    </comp>
+    <comp ref="C54">
+      <value>22u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>82b6c53b-a4eb-5615-adf0-f7630ee2364d</tstamps>
+    </comp>
+    <comp ref="C55">
+      <value>22u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>9d549bbe-dd26-5a13-9639-9ed2e84391a4</tstamps>
+    </comp>
+    <comp ref="C56">
+      <value>22u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>a92a7433-ac2d-57c9-86ac-25548d14deab</tstamps>
+    </comp>
+    <comp ref="C57">
+      <value>22u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>3f154eb7-75ea-53bd-950e-1870db398ec6</tstamps>
+    </comp>
+    <comp ref="C58">
+      <value>470u 10V low ESR</value>
+      <footprint>RDK_Lite:Capacitor_SMD__CP_Elec_8x10</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">470u 10V low ESR 8x10.2 - selecionar serie</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__CP_Elec_8x10</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="470u 10V low ESR 8x10.2 - selecionar serie"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>b5ef2b68-4105-58b5-95fa-466bbbe5aaee</tstamps>
+    </comp>
+    <comp ref="C59">
+      <value>470u 10V low ESR</value>
+      <footprint>RDK_Lite:Capacitor_SMD__CP_Elec_8x10</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">470u 10V low ESR 8x10.2 - selecionar serie</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__CP_Elec_8x10</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="470u 10V low ESR 8x10.2 - selecionar serie"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>3169a27e-77ec-519f-b45c-e55fe5026ca4</tstamps>
+    </comp>
+    <comp ref="L3">
+      <value>3.3u Isat&gt;=10A</value>
+      <footprint>RDK_Lite:Inductor_SMD__L_Vishay_IHLP-3232</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">IHLP3232DZER3R3M11</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Inductor_SMD__L_Vishay_IHLP-3232</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="L" description="Inductor"/>
+      <property name="MPN" value="IHLP3232DZER3R3M11"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>cbad0153-b0fc-5148-b7b3-138f5cceaa55</tstamps>
+    </comp>
+    <comp ref="R46">
+      <value>82k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">82k 1%</field>
+        <field name="Nota">Vbuck=0.6*(1+82k/10k)=5.52 V nominal; compensacao aproximada da queda em D9.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="82k 1%"/>
+      <property name="Nota" value="Vbuck=0.6*(1+82k/10k)=5.52 V nominal; compensacao aproximada da queda em D9."/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>5c603145-0c94-5e81-9188-7289eea40128</tstamps>
+    </comp>
+    <comp ref="R47">
+      <value>10k 1%</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10k 1%</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="10k 1%"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>d29d5891-2fd9-5bb7-91e9-e769a9f897c4</tstamps>
+    </comp>
+    <comp ref="R49">
+      <value>20k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">20k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="20k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>5ee28131-063a-5dea-99be-adb9bf0d6e71</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>TPS56637RPAR</value>
+      <footprint>RDK_Lite:TPS56637_RPA0010A</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps56637.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS56637RPAR</field>
+        <field name="Nota">EN intencionalmente aberto: habilitacao automatica por pull-up interno, conforme tabela de pinos TI. Evita dependencia circular 5V/3V3.</field>
+        <field name="Footprint">RDK_Lite:TPS56637_RPA0010A</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps56637.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="TPS56637RPAR" description=""/>
+      <property name="MPN" value="TPS56637RPAR"/>
+      <property name="Nota" value="EN intencionalmente aberto: habilitacao automatica por pull-up interno, conforme tabela de pinos TI. Evita dependencia circular 5V/3V3."/>
+      <property name="Sheetname" value="03_Buck_5V"/>
+      <property name="Sheetfile" value="03_Buck_5V.kicad_sch"/>
+      <sheetpath names="/03_Buck_5V/" tstamps="/2a1f987c-b476-53f2-bee5-92e06015f8e1/"/>
+      <tstamps>d0e3762a-a9da-5049-a237-b0ae99c6524b</tstamps>
+    </comp>
+    <comp ref="D8">
+      <value>SS54B 5A 40V</value>
+      <footprint>RDK_Lite:Diode_SMD__D_SMB</footprint>
+      <datasheet>https://www.mdddiodes.com/wp-content/uploads/2022/08/SS54B00000S040.pdf</datasheet>
+      <fields>
+        <field name="MPN">SS54B00000S040</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Diode_SMD__D_SMB</field>
+        <field name="Datasheet">https://www.mdddiodes.com/wp-content/uploads/2022/08/SS54B00000S040.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="SS54B00000S040"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="04_Seletor_5V"/>
+      <property name="Sheetfile" value="04_Seletor_5V.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/04_Seletor_5V/" tstamps="/639cd310-ce83-5b84-b09a-474c18eb8d39/"/>
+      <tstamps>f3737a1f-fe38-5396-b58c-f86439b29a0c</tstamps>
+    </comp>
+    <comp ref="D9">
+      <value>SS54B 5A 40V</value>
+      <footprint>RDK_Lite:Diode_SMD__D_SMB</footprint>
+      <datasheet>https://www.mdddiodes.com/wp-content/uploads/2022/08/SS54B00000S040.pdf</datasheet>
+      <fields>
+        <field name="MPN">SS54B00000S040</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Diode_SMD__D_SMB</field>
+        <field name="Datasheet">https://www.mdddiodes.com/wp-content/uploads/2022/08/SS54B00000S040.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="SS54B00000S040"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="04_Seletor_5V"/>
+      <property name="Sheetfile" value="04_Seletor_5V.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/04_Seletor_5V/" tstamps="/639cd310-ce83-5b84-b09a-474c18eb8d39/"/>
+      <tstamps>c31cbdf7-0c69-5e6e-bf13-5d4a603e8afe</tstamps>
+    </comp>
+    <comp ref="F2">
+      <value>5A 32V lento</value>
+      <footprint>RDK_Lite:Fuse__Fuse_1206_3216Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">0469005.WR</field>
+        <field name="Nota">Littelfuse 469; comum a USB e buck. 4 A continuo a 25 C antes de derating termico; protecao primaria de curto pelo TPS2121, que pode atuar antes do fusivel.</field>
+        <field name="Footprint">RDK_Lite:Fuse__Fuse_1206_3216Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Fuse" description="Fuse"/>
+      <property name="MPN" value="0469005.WR"/>
+      <property name="Nota" value="Littelfuse 469; comum a USB e buck. 4 A continuo a 25 C antes de derating termico; protecao primaria de curto pelo TPS2121, que pode atuar antes do fusivel."/>
+      <property name="Sheetname" value="04_Seletor_5V"/>
+      <property name="Sheetfile" value="04_Seletor_5V.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/04_Seletor_5V/" tstamps="/639cd310-ce83-5b84-b09a-474c18eb8d39/"/>
+      <tstamps>5ec20fc5-787b-54ae-9059-bc5e71930656</tstamps>
+    </comp>
+    <comp ref="C62">
+      <value>10u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="05_Regulador_3V3"/>
+      <property name="Sheetfile" value="05_Regulador_3V3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/05_Regulador_3V3/" tstamps="/51d9e695-c461-5f82-84e5-6a6c488bc977/"/>
+      <tstamps>0ae97514-c417-5696-a710-77df8bb5aa34</tstamps>
+    </comp>
+    <comp ref="C63">
+      <value>100n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="05_Regulador_3V3"/>
+      <property name="Sheetfile" value="05_Regulador_3V3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/05_Regulador_3V3/" tstamps="/51d9e695-c461-5f82-84e5-6a6c488bc977/"/>
+      <tstamps>fb7e4482-df34-5408-b18f-c03e6d0033fb</tstamps>
+    </comp>
+    <comp ref="C64">
+      <value>22u 10V tantalo</value>
+      <footprint>RDK_Lite:Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22uF 10V tantalo solido EIA3528-21</field>
+        <field name="Nota">Capacitor de estabilidade AMS1117; tantalo convencional, nao substituir por apenas ceramico sem validar o CI do fornecedor.</field>
+        <field name="Footprint">RDK_Lite:Capacitor_Tantalum_SMD__CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="22uF 10V tantalo solido EIA3528-21"/>
+      <property name="Nota" value="Capacitor de estabilidade AMS1117; tantalo convencional, nao substituir por apenas ceramico sem validar o CI do fornecedor."/>
+      <property name="Sheetname" value="05_Regulador_3V3"/>
+      <property name="Sheetfile" value="05_Regulador_3V3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/05_Regulador_3V3/" tstamps="/51d9e695-c461-5f82-84e5-6a6c488bc977/"/>
+      <tstamps>a8adf78b-9f5b-5c3e-825c-d02b25a30e80</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>AMS1117-3.3</value>
+      <footprint>RDK_Lite:Package_TO_SOT_SMD__SOT-223-3_TabPin2</footprint>
+      <datasheet>http://www.advanced-monolithic.com/pdf/ds1117.pdf</datasheet>
+      <fields>
+        <field name="MPN">AMS1117-3.3</field>
+        <field name="Nota">Entrada 5V; pino 1 GND, 2/aba 3V3, 3 VIN. Dissipacao aproximada 1.7 x Iout; corrente continua depende do cobre e temperatura.</field>
+        <field name="Footprint">RDK_Lite:Package_TO_SOT_SMD__SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="AMS1117-3.3" description="1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"/>
+      <property name="MPN" value="AMS1117-3.3"/>
+      <property name="Nota" value="Entrada 5V; pino 1 GND, 2/aba 3V3, 3 VIN. Dissipacao aproximada 1.7 x Iout; corrente continua depende do cobre e temperatura."/>
+      <property name="Sheetname" value="05_Regulador_3V3"/>
+      <property name="Sheetfile" value="05_Regulador_3V3.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?223*TabPin2*"/>
+      <sheetpath names="/05_Regulador_3V3/" tstamps="/51d9e695-c461-5f82-84e5-6a6c488bc977/"/>
+      <tstamps>96cd1e6b-4620-5118-ad70-7313fc850a70</tstamps>
+    </comp>
+    <comp ref="C66">
+      <value>10u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>a69bd682-3c23-5d71-b105-d546199a285b</tstamps>
+    </comp>
+    <comp ref="C67">
+      <value>1u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="1u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>c17c1ca0-bef2-5da1-b0cd-190c8ff5c52a</tstamps>
+    </comp>
+    <comp ref="C68">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>3547b341-774d-55b6-ab14-1bf2c6d7866a</tstamps>
+    </comp>
+    <comp ref="C69">
+      <value>1u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="1u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>0c3b4cf5-f5a2-5fed-a2e1-52f15517cb58</tstamps>
+    </comp>
+    <comp ref="J28">
+      <value>GPIO45/46 / pino 4 NC</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">GPIO LIVRES / STRAP</field>
+        <field name="Nota">GPIO3 reservado exclusivamente ao ADC da bateria; pino 4 nao conectado.</field>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="GPIO LIVRES / STRAP"/>
+      <property name="Nota" value="GPIO3 reservado exclusivamente ao ADC da bateria; pino 4 nao conectado."/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>982de479-ee3d-593a-b96c-9dc160f00a1c</tstamps>
+    </comp>
+    <comp ref="R54">
+      <value>10k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="10k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>955158bd-50a1-5bda-abb0-60f4a135d563</tstamps>
+    </comp>
+    <comp ref="R55">
+      <value>10k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="10k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>0d7d48c5-a6ee-583e-a527-187578bc53c9</tstamps>
+    </comp>
+    <comp ref="R123">
+      <value>10k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="10k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>62e131c9-40c4-55ca-b92f-c8983060548b</tstamps>
+    </comp>
+    <comp ref="R124">
+      <value>10k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="10k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>0f7f3e8d-c99c-5499-a239-632114c0d451</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>RESET</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>8fe2fec7-209c-587f-b98d-85b711166cd5</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>BOOT</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>042a5aa1-1fbe-578c-836c-3948b24618d7</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>ESP32-S3-WROOM-1-N8R2</value>
+      <footprint>RDK_Lite:RF_Module__ESP32-S3-WROOM-1</footprint>
+      <datasheet>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</datasheet>
+      <fields>
+        <field name="MPN">ESP32-S3-WROOM-1-N8R2</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:RF_Module__ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="ESP32-S3-WROOM-1" description="RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"/>
+      <property name="MPN" value="ESP32-S3-WROOM-1-N8R2"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="06_ESP32"/>
+      <property name="Sheetfile" value="06_ESP32.kicad_sch"/>
+      <property name="ki_keywords" value="RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna"/>
+      <property name="ki_fp_filters" value="ESP32?S3?WROOM?1*"/>
+      <sheetpath names="/06_ESP32/" tstamps="/dcafeb9f-b1fe-50a2-8d1c-b3c8a6da8374/"/>
+      <tstamps>aa9df2fc-0f2c-53fb-af29-e4de074234b1</tstamps>
+    </comp>
+    <comp ref="C70">
+      <value>10n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>c738d91c-6e2c-550d-904d-1a0453718384</tstamps>
+    </comp>
+    <comp ref="C71">
+      <value>2.2u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">2.2u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="2.2u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>49db634d-2582-5b16-bf6e-36cd036c847e</tstamps>
+    </comp>
+    <comp ref="C72">
+      <value>100n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>9a145e11-bd5c-50e1-96aa-12009cf64f82</tstamps>
+    </comp>
+    <comp ref="C73">
+      <value>22u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>25b81f65-ad6e-5546-bbd5-e1e631307fc7</tstamps>
+    </comp>
+    <comp ref="C74">
+      <value>100u 16V low ESR</value>
+      <footprint>RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100u 16V low ESR</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="100u 16V low ESR"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>6ad388e8-97de-5f06-9a1c-db217d97a223</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>M1 MOTOR + ENCODER</value>
+      <footprint>RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B6B-XH-A</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B6B-XH-A"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>37bff962-ee29-530f-845f-7641add8b0a6</tstamps>
+    </comp>
+    <comp ref="J10">
+      <value>M2 MOTOR + ENCODER</value>
+      <footprint>RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B6B-XH-A</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B6B-XH-A"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>f49a5f94-5992-5322-ac2e-31b076c8ca21</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>DRV8833PWP</value>
+      <footprint>RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/drv8833.pdf</datasheet>
+      <fields>
+        <field name="MPN">DRV8833PWPR</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/drv8833.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="DRV8833PWP" description="Dual H-Bridge Motor Driver, HTSSOP-16"/>
+      <property name="MPN" value="DRV8833PWPR"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="07_Motores"/>
+      <property name="Sheetfile" value="07_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="H-bridge motor driver"/>
+      <property name="ki_fp_filters" value="HTSSOP*1EP*4.4x5mm*P0.65mm*EP3.4x5mm*"/>
+      <sheetpath names="/07_Motores/" tstamps="/2f1c72d2-d527-515e-b30c-c54403afbae5/"/>
+      <tstamps>ed878ce2-e86a-51ef-8242-23e4b0b5604d</tstamps>
+    </comp>
+    <comp ref="C75">
+      <value>10n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>5909c1f9-3762-5b54-a8eb-1fe78dfcf4c3</tstamps>
+    </comp>
+    <comp ref="C76">
+      <value>2.2u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">2.2u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="2.2u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>11aada66-cb00-573e-89b2-92c007865e74</tstamps>
+    </comp>
+    <comp ref="C77">
+      <value>100n 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>52314f91-02c6-5b01-8298-d934ad41bd3b</tstamps>
+    </comp>
+    <comp ref="C78">
+      <value>22u 16V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_1210_3225Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">22u 16V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_1210_3225Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="22u 16V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>d623bb02-1c2c-51e5-bb5d-427d54a1c890</tstamps>
+    </comp>
+    <comp ref="C79">
+      <value>100u 16V low ESR</value>
+      <footprint>RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100u 16V low ESR</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__CP_Elec_6.3x7.7</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="100u 16V low ESR"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>c4793769-08f7-568f-90bd-ba500714ab5f</tstamps>
+    </comp>
+    <comp ref="J12">
+      <value>M3 MOTOR + ENCODER</value>
+      <footprint>RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B6B-XH-A</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B6B-XH-A"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>c6e01005-626e-5ed1-b8b0-df91c0c8fd42</tstamps>
+    </comp>
+    <comp ref="J13">
+      <value>M4 MOTOR + ENCODER</value>
+      <footprint>RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B6B-XH-A</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B6B-XH-A"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>0eaf1ccf-dd82-5f33-8f94-94b4ac8ff438</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>DRV8833PWP</value>
+      <footprint>RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/drv8833.pdf</datasheet>
+      <fields>
+        <field name="MPN">DRV8833PWPR</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/drv8833.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="DRV8833PWP" description="Dual H-Bridge Motor Driver, HTSSOP-16"/>
+      <property name="MPN" value="DRV8833PWPR"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="08_Motores"/>
+      <property name="Sheetfile" value="08_Motores.kicad_sch"/>
+      <property name="ki_keywords" value="H-bridge motor driver"/>
+      <property name="ki_fp_filters" value="HTSSOP*1EP*4.4x5mm*P0.65mm*EP3.4x5mm*"/>
+      <sheetpath names="/08_Motores/" tstamps="/e85b545f-c677-5886-9ed5-52c4ea3ada2e/"/>
+      <tstamps>79ce5a7a-ba23-5ce8-af3b-437e22c9ae49</tstamps>
+    </comp>
+    <comp ref="J14">
+      <value>SERVO 1 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 1 SG90</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 1 SG90"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>4ab05f21-6b68-5360-87d3-f3ddabfbec7f</tstamps>
+    </comp>
+    <comp ref="J15">
+      <value>SERVO 2 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 2 SG90</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 2 SG90"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>993ee896-ce85-54e5-a960-7eb3e02ae77f</tstamps>
+    </comp>
+    <comp ref="J16">
+      <value>SERVO 3 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 3 SG90</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 3 SG90"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>0cfa8bc6-5c57-5297-ba21-85f07aaf8296</tstamps>
+    </comp>
+    <comp ref="J17">
+      <value>SERVO 4 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 4 SG90</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 4 SG90"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>4b1c1170-1f7d-5521-8038-5af7cb84dd8f</tstamps>
+    </comp>
+    <comp ref="J29">
+      <value>SERVO 5 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 5 SG90</field>
+        <field name="Nota">PWM direto GPIO39; mesmo pinout dos quatro servos existentes.</field>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 5 SG90"/>
+      <property name="Nota" value="PWM direto GPIO39; mesmo pinout dos quatro servos existentes."/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>50197b63-bda7-5d33-b01b-45d63c4bae17</tstamps>
+    </comp>
+    <comp ref="J30">
+      <value>SERVO 6 SG90</value>
+      <footprint>RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SERVO 6 SG90</field>
+        <field name="Nota">PWM direto GPIO40; mesmo pinout dos quatro servos existentes.</field>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SERVO 6 SG90"/>
+      <property name="Nota" value="PWM direto GPIO40; mesmo pinout dos quatro servos existentes."/>
+      <property name="Sheetname" value="09_Servos"/>
+      <property name="Sheetfile" value="09_Servos.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/09_Servos/" tstamps="/7ca6e83c-b0cd-51e8-ab28-837098c1cca5/"/>
+      <tstamps>f3a88ef3-e29f-528a-856d-3570eefdd75a</tstamps>
+    </comp>
+    <comp ref="C84">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>c76c2850-433f-5db8-8991-ee52416b8f61</tstamps>
+    </comp>
+    <comp ref="C85">
+      <value>1u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="1u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>d8120e2f-493d-5fa4-bec9-ab0604b1c0f0</tstamps>
+    </comp>
+    <comp ref="J18">
+      <value>I2C CH0</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>4e56b8fc-b763-5439-95ee-84ea0ba08942</tstamps>
+    </comp>
+    <comp ref="J19">
+      <value>I2C CH1</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>b4c16f1e-f686-5223-b960-829f25a3df2b</tstamps>
+    </comp>
+    <comp ref="J20">
+      <value>I2C CH2</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>d2c7fb8e-a591-5287-ba73-38e323954e09</tstamps>
+    </comp>
+    <comp ref="J21">
+      <value>I2C CH3</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>70574a28-e592-5a02-a05c-44de91c03fb1</tstamps>
+    </comp>
+    <comp ref="J22">
+      <value>I2C CH4</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>717643b0-3e00-5304-bf21-cd88571c7a27</tstamps>
+    </comp>
+    <comp ref="J23">
+      <value>I2C CH5</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>48614909-1216-564b-acf7-df9b4b4b42e4</tstamps>
+    </comp>
+    <comp ref="J24">
+      <value>I2C CH6</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>f111e474-de43-5097-9a67-af64a6e03f65</tstamps>
+    </comp>
+    <comp ref="J25">
+      <value>I2C CH7</value>
+      <footprint>RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>ff2a3d7e-5129-5aec-9917-93fc5b3f9df5</tstamps>
+    </comp>
+    <comp ref="R94">
+      <value>4.7k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">4.7k</field>
+        <field name="Nota">Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="4.7k"/>
+      <property name="Nota" value="Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V."/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>84c70c2e-7a4c-5813-b60b-98cfcd718860</tstamps>
+    </comp>
+    <comp ref="R95">
+      <value>4.7k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">4.7k</field>
+        <field name="Nota">Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="4.7k"/>
+      <property name="Nota" value="Unico par de pull-ups do barramento principal compartilhado. Modulos externos mantem seus proprios pull-ups 3.3 V."/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>4db9992a-14ad-505c-93db-e4de99d7e196</tstamps>
+    </comp>
+    <comp ref="U12">
+      <value>TCA9548APWR</value>
+      <footprint>RDK_Lite:Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/tca9548a.pdf</datasheet>
+      <fields>
+        <field name="MPN">TCA9548APWR</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tca9548a.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="TCA9548APWR" description="Low voltage 8-channel I2C switch with reset, TSSOP-24"/>
+      <property name="MPN" value="TCA9548APWR"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="10_Expansor_I2C"/>
+      <property name="Sheetfile" value="10_Expansor_I2C.kicad_sch"/>
+      <property name="ki_keywords" value="Low voltage 8-channel I2C switch with reset"/>
+      <property name="ki_fp_filters" value="TSSOP*4.4x7.8mm*P0.65mm*"/>
+      <sheetpath names="/10_Expansor_I2C/" tstamps="/bba5aee0-fdc8-5465-8c97-005736b09550/"/>
+      <tstamps>e97b78ef-6906-53eb-8e42-476172993f4b</tstamps>
+    </comp>
+    <comp ref="C94">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>7f71b82e-723a-59c0-a369-653438e41f1a</tstamps>
+    </comp>
+    <comp ref="C95">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>e87c32c9-3f31-5e63-86a0-3b67ccd754ad</tstamps>
+    </comp>
+    <comp ref="C96">
+      <value>1u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="1u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>8a6d9f4d-488d-53a5-abaa-e7d72a32f258</tstamps>
+    </comp>
+    <comp ref="C97">
+      <value>10u 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">10u 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="10u 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>4f09b9ed-84c8-5387-9bc2-8146462069bc</tstamps>
+    </comp>
+    <comp ref="J27">
+      <value>OLED 128x64 I2C</value>
+      <footprint>RDK_Lite:OLED_096_GENERIC_4PIN</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">Modulo OLED SSD1306 3V3 - pinout GND VCC SCL SDA</field>
+        <field name="Nota">Modelo 3D do conector; modulo exato ainda nao escolhido</field>
+        <field name="Footprint">RDK_Lite:OLED_096_GENERIC_4PIN</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="Modulo OLED SSD1306 3V3 - pinout GND VCC SCL SDA"/>
+      <property name="Nota" value="Modelo 3D do conector; modulo exato ainda nao escolhido"/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>c248e5cf-3f16-5e7d-b2f5-30ec7b2806d6</tstamps>
+    </comp>
+    <comp ref="U13">
+      <value>LSM6DS3TR-C</value>
+      <footprint>RDK_Lite:Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf</datasheet>
+      <fields>
+        <field name="MPN">LSM6DS3TR-C</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="LSM6DS3TR-C" description="I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope"/>
+      <property name="MPN" value="LSM6DS3TR-C"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="11_IMU_OLED"/>
+      <property name="Sheetfile" value="11_IMU_OLED.kicad_sch"/>
+      <property name="ki_keywords" value="Accelerometer Gyroscope MEMS"/>
+      <property name="ki_fp_filters" value="LGA*3x2.5mm*P0.5mm*LayoutBorder3x4y*"/>
+      <sheetpath names="/11_IMU_OLED/" tstamps="/2cd08472-1349-5280-ac4d-e2643fbd5d90/"/>
+      <tstamps>24ef0746-a748-5fc6-b020-e3ace3b0c7cd</tstamps>
+    </comp>
+    <comp ref="SW4">
+      <value>BTN1</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="12_Botoes"/>
+      <property name="Sheetfile" value="12_Botoes.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/12_Botoes/" tstamps="/6d0dadf3-8042-5bd8-89c8-85cd1468413f/"/>
+      <tstamps>5de10194-9f62-51b6-9372-eb04f983045b</tstamps>
+    </comp>
+    <comp ref="SW5">
+      <value>BTN2</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="12_Botoes"/>
+      <property name="Sheetfile" value="12_Botoes.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/12_Botoes/" tstamps="/6d0dadf3-8042-5bd8-89c8-85cd1468413f/"/>
+      <tstamps>b3eaf7a1-fa33-55b0-abce-16c6bd0ceb5b</tstamps>
+    </comp>
+    <comp ref="SW6">
+      <value>BTN3</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="12_Botoes"/>
+      <property name="Sheetfile" value="12_Botoes.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/12_Botoes/" tstamps="/6d0dadf3-8042-5bd8-89c8-85cd1468413f/"/>
+      <tstamps>5b9e767a-96b4-5112-8f12-60629656053c</tstamps>
+    </comp>
+    <comp ref="SW7">
+      <value>BTN4</value>
+      <footprint>RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">TL3342F160QG</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="TL3342F160QG"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="12_Botoes"/>
+      <property name="Sheetfile" value="12_Botoes.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/12_Botoes/" tstamps="/6d0dadf3-8042-5bd8-89c8-85cd1468413f/"/>
+      <tstamps>156355a1-d834-5058-a0a4-66a195ca921b</tstamps>
+    </comp>
+    <comp ref="C103">
+      <value>100n 10V</value>
+      <footprint>RDK_Lite:Capacitor_SMD__C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100n 10V</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="100n 10V"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="13_RGB"/>
+      <property name="Sheetfile" value="13_RGB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/13_RGB/" tstamps="/27078543-fd48-53ac-bd9e-a9fa62c9c3c6/"/>
+      <tstamps>a0741cca-575a-5da7-b58f-c0a6a43e13f8</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>WS2812B-V6</value>
+      <footprint>RDK_Lite:LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</footprint>
+      <datasheet>https://datasheet.lcsc.com/datasheet/pdf/0689d8fd6dabfc7959e82552d4ffad8b.pdf</datasheet>
+      <fields>
+        <field name="MPN">WS2812B-V6</field>
+        <field name="Nota">V6 obrigatorio; 5050. 1 VDD=3V3, 2 DOUT NC, 3 GND, 4 DIN. Sem conversor de nivel.</field>
+        <field name="Footprint">RDK_Lite:LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/datasheet/pdf/0689d8fd6dabfc7959e82552d4ffad8b.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="WS2812B-V6" description="RGB LED with integrated controller"/>
+      <property name="MPN" value="WS2812B-V6"/>
+      <property name="Nota" value="V6 obrigatorio; 5050. 1 VDD=3V3, 2 DOUT NC, 3 GND, 4 DIN. Sem conversor de nivel."/>
+      <property name="Sheetname" value="13_RGB"/>
+      <property name="Sheetfile" value="13_RGB.kicad_sch"/>
+      <property name="ki_keywords" value="RGB LED NeoPixel addressable"/>
+      <property name="ki_fp_filters" value="LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"/>
+      <sheetpath names="/13_RGB/" tstamps="/27078543-fd48-53ac-bd9e-a9fa62c9c3c6/"/>
+      <tstamps>aef0a73d-7a93-5604-9ad7-cec86d6ace44</tstamps>
+    </comp>
+    <comp ref="R118">
+      <value>330</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">330</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="330"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="13_RGB"/>
+      <property name="Sheetfile" value="13_RGB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/13_RGB/" tstamps="/27078543-fd48-53ac-bd9e-a9fa62c9c3c6/"/>
+      <tstamps>cea4af70-da91-57c3-980c-7070e55134de</tstamps>
+    </comp>
+    <comp ref="R119">
+      <value>100k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="100k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="13_RGB"/>
+      <property name="Sheetfile" value="13_RGB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/13_RGB/" tstamps="/27078543-fd48-53ac-bd9e-a9fa62c9c3c6/"/>
+      <tstamps>1c432afa-31af-53a9-b9f3-3497d0c518a5</tstamps>
+    </comp>
+    <comp ref="BZ1">
+      <value>Buzzer passivo 5V</value>
+      <footprint>RDK_Lite:Buzzer_Beeper__Buzzer_Murata_PKMCS0909E</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">PKMCS0909E4000-R1</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Buzzer_Beeper__Buzzer_Murata_PKMCS0909E</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Buzzer" description="Buzzer, polarized"/>
+      <property name="MPN" value="PKMCS0909E4000-R1"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="quartz resonator ceramic"/>
+      <property name="ki_fp_filters" value="*Buzzer*"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>e106d283-8683-5438-a2b7-16cceeb6f2e1</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>SS14</value>
+      <footprint>RDK_Lite:Diode_SMD__D_SMA</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">SS14</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Diode_SMD__D_SMA</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="SS14"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>0bb7e28d-9124-5e52-8322-e18ae0a46944</tstamps>
+    </comp>
+    <comp ref="Q10">
+      <value>AO3400A</value>
+      <footprint>RDK_Lite:Package_TO_SOT_SMD__SOT-23</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">AO3400A</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Package_TO_SOT_SMD__SOT-23</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="MPN" value="AO3400A"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>091360bb-c515-5e7c-a273-96b8e78ee26a</tstamps>
+    </comp>
+    <comp ref="R120">
+      <value>1k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="1k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>8d9d2f3e-1ef1-52a6-a66b-2303bf24946b</tstamps>
+    </comp>
+    <comp ref="R121">
+      <value>100k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Nota"/>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="100k"/>
+      <property name="Nota" value=""/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>85988d66-0d82-52be-b39d-852f45d3cee9</tstamps>
+    </comp>
+    <comp ref="R122">
+      <value>1k</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1k</field>
+        <field name="Nota">Descarga do piezo quando MOSFET desliga</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="1k"/>
+      <property name="Nota" value="Descarga do piezo quando MOSFET desliga"/>
+      <property name="Sheetname" value="14_Buzzer"/>
+      <property name="Sheetfile" value="14_Buzzer.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/14_Buzzer/" tstamps="/8485ee33-bf09-5614-9c31-8f1f919a58c5/"/>
+      <tstamps>038eeffb-21d3-5429-916b-2289f5daec90</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>Verde 0603</value>
+      <footprint>RDK_Lite:LED_SMD__LED_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">APT1608SGC</field>
+        <field name="Nota">Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SGC</field>
+        <field name="Footprint">RDK_Lite:LED_SMD__LED_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="APT1608SGC"/>
+      <property name="Nota" value="Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SGC"/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>ae8a5682-19a5-5ade-8525-91ba8be68827</tstamps>
+    </comp>
+    <comp ref="D6">
+      <value>Amarelo 0603</value>
+      <footprint>RDK_Lite:LED_SMD__LED_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">APT1608YC</field>
+        <field name="Nota">Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608YC</field>
+        <field name="Footprint">RDK_Lite:LED_SMD__LED_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="APT1608YC"/>
+      <property name="Nota" value="Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608YC"/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>b1e3d2f5-59d9-522b-a2d2-d66e7c643899</tstamps>
+    </comp>
+    <comp ref="D7">
+      <value>Vermelho 0603</value>
+      <footprint>RDK_Lite:LED_SMD__LED_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">APT1608SURCK</field>
+        <field name="Nota">Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SURCK</field>
+        <field name="Footprint">RDK_Lite:LED_SMD__LED_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="APT1608SURCK"/>
+      <property name="Nota" value="Indicador de presenca de tensao; catodo pino 1 em GND, anodo pino 2 no resistor. Kingbright APT1608SURCK"/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>b6082d36-08bd-58ed-8f1d-480a819c9084</tstamps>
+    </comp>
+    <comp ref="R135">
+      <value>3.3k 1% 0.1W</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">3.3k 1% 0.1W</field>
+        <field name="Nota">Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="3.3k 1% 0.1W"/>
+      <property name="Nota" value="Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo."/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>db4ca362-bb5e-559d-a194-3b2208e95323</tstamps>
+    </comp>
+    <comp ref="R136">
+      <value>1.5k 1% 0.1W</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">1.5k 1% 0.1W</field>
+        <field name="Nota">Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="1.5k 1% 0.1W"/>
+      <property name="Nota" value="Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo."/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>f57f3222-b804-5b07-9875-bef71cef095e</tstamps>
+    </comp>
+    <comp ref="R137">
+      <value>680 1% 0.1W</value>
+      <footprint>RDK_Lite:Resistor_SMD__R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="MPN">680 1% 0.1W</field>
+        <field name="Nota">Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo.</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RDK_Lite" part="R" description="Resistor"/>
+      <property name="MPN" value="680 1% 0.1W"/>
+      <property name="Nota" value="Resistor individual obrigatorio para limitar corrente do LED; brilho a conferir em prototipo."/>
+      <property name="Sheetname" value="15_Indicadores"/>
+      <property name="Sheetfile" value="15_Indicadores.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/15_Indicadores/" tstamps="/baf89c4e-9791-54f5-80d1-95b57ccc474c/"/>
+      <tstamps>89b1f3d1-9073-5e6a-8608-de2f38283e2d</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="RDK_Lite" part="AMS1117-3.3">
+      <description>1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223</description>
+      <docs>http://www.advanced-monolithic.com/pdf/ds1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*TabPin2*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AMS1117-3.3</field>
+        <field name="Footprint">RDK_Lite:Package_TO_SOT_SMD__SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description">1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Buzzer">
+      <description>Buzzer, polarized</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*Buzzer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">BZ</field>
+        <field name="Value">Buzzer</field>
+        <field name="Footprint">RDK_Lite:Buzzer_Beeper__Buzzer_Murata_PKMCS0909E</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Buzzer, polarized</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__C_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="CK_1101M2S2CQE2">
+      <description>Switch, single pole double throw</description>
+      <docs>https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-1000-series-datasheet?assetguid=68a2b41e-19a4-4cf4-821b-aca78a430f00</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">1101M2S2CQE2 / 6A DC</field>
+        <field name="Footprint">RDK_Lite:SW_CK_1101M2S2CQE2</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/littelfuse-ck-slide-1000-series-datasheet?assetguid=68a2b41e-19a4-4cf4-821b-aca78a430f00</field>
+        <field name="Description">Switch, single pole double throw</field>
+        <field name="MPN">1101M2S2CQE2</field>
+        <field name="Nota">Chave deslizante na PCB; 6 A a 28 V DC. 2 comum bateria; 3 saida; 1 NC. Corrente total bateria ate 6 A, incluindo buck.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint">RDK_Lite:Capacitor_SMD__CP_Elec_8x10</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint">RDK_Lite:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Conn_01x06">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06</field>
+        <field name="Footprint">RDK_Lite:Connector_JST__JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="DRV8833PWP">
+      <description>Dual H-Bridge Motor Driver, HTSSOP-16</description>
+      <docs>http://www.ti.com/lit/ds/symlink/drv8833.pdf</docs>
+      <footprints>
+        <fp>HTSSOP*1EP*4.4x5mm*P0.65mm*EP3.4x5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DRV8833PWP</field>
+        <field name="Footprint">RDK_Lite:Package_SO__HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/drv8833.pdf</field>
+        <field name="Description">Dual H-Bridge Motor Driver, HTSSOP-16</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{SLEEP}" type="input"/>
+        <pin num="2" name="AOUT1" type="power_out"/>
+        <pin num="3" name="AISEN" type="passive"/>
+        <pin num="4" name="AOUT2" type="power_out"/>
+        <pin num="5" name="BOUT2" type="power_out"/>
+        <pin num="6" name="BISEN" type="passive"/>
+        <pin num="7" name="BOUT1" type="power_out"/>
+        <pin num="8" name="~{FAULT}" type="open_collector"/>
+        <pin num="9" name="BIN1" type="input"/>
+        <pin num="10" name="BIN2" type="input"/>
+        <pin num="11" name="VCP" type="bidirectional"/>
+        <pin num="12" name="VM" type="power_in"/>
+        <pin num="13" name="GND" type="power_in"/>
+        <pin num="14" name="VINT" type="power_in"/>
+        <pin num="15" name="AIN2" type="input"/>
+        <pin num="16" name="AIN1" type="input"/>
+        <pin num="17" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="D_Schottky">
+      <description>Schottky diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint">RDK_Lite:Diode_SMD__D_SMA</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="ESP32-S3-WROOM-1">
+      <description>RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</description>
+      <docs>https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</docs>
+      <footprints>
+        <fp>ESP32?S3?WROOM?1*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3-WROOM-1</field>
+        <field name="Footprint">RDK_Lite:RF_Module__ESP32-S3-WROOM-1</field>
+        <field name="Datasheet">https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf</field>
+        <field name="Description">RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="USB_D-" type="bidirectional"/>
+        <pin num="14" name="USB_D+" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO46" type="bidirectional"/>
+        <pin num="17" name="IO9" type="bidirectional"/>
+        <pin num="18" name="IO10" type="bidirectional"/>
+        <pin num="19" name="IO11" type="bidirectional"/>
+        <pin num="20" name="IO12" type="bidirectional"/>
+        <pin num="21" name="IO13" type="bidirectional"/>
+        <pin num="22" name="IO14" type="bidirectional"/>
+        <pin num="23" name="IO21" type="bidirectional"/>
+        <pin num="24" name="IO47" type="bidirectional"/>
+        <pin num="25" name="IO48" type="bidirectional"/>
+        <pin num="26" name="IO45" type="bidirectional"/>
+        <pin num="27" name="IO0" type="bidirectional"/>
+        <pin num="28" name="IO35" type="bidirectional"/>
+        <pin num="29" name="IO36" type="bidirectional"/>
+        <pin num="30" name="IO37" type="bidirectional"/>
+        <pin num="31" name="IO38" type="bidirectional"/>
+        <pin num="32" name="IO39" type="bidirectional"/>
+        <pin num="33" name="IO40" type="bidirectional"/>
+        <pin num="34" name="IO41" type="bidirectional"/>
+        <pin num="35" name="IO42" type="bidirectional"/>
+        <pin num="36" name="RXD0" type="bidirectional"/>
+        <pin num="37" name="TXD0" type="bidirectional"/>
+        <pin num="38" name="IO2" type="bidirectional"/>
+        <pin num="39" name="IO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="passive"/>
+        <pin num="41" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Fuse">
+      <description>Fuse</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint">RDK_Lite:Fuse__Fuse_1812_4532Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="L">
+      <description>Inductor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint">RDK_Lite:Inductor_SMD__L_Coilcraft_XAL1010-XXX</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="LSM6DS3TR-C">
+      <description>I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope</description>
+      <docs>https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf</docs>
+      <footprints>
+        <fp>LGA*3x2.5mm*P0.5mm*LayoutBorder3x4y*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LSM6DS3</field>
+        <field name="Footprint">RDK_Lite:Package_LGA__LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf</field>
+        <field name="Description">I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SDO/SA0" type="input"/>
+        <pin num="2" name="SDX" type="input"/>
+        <pin num="3" name="SCX" type="input"/>
+        <pin num="4" name="INT1" type="output"/>
+        <pin num="5" name="VDDIO" type="power_in"/>
+        <pin num="6" name="GND" type="power_in"/>
+        <pin num="7" name="GND" type="passive"/>
+        <pin num="8" name="VDD" type="power_in"/>
+        <pin num="9" name="INT2" type="output"/>
+        <pin num="10" name="NC" type="no_connect"/>
+        <pin num="11" name="NC" type="no_connect"/>
+        <pin num="12" name="CS" type="input"/>
+        <pin num="13" name="SCL" type="input"/>
+        <pin num="14" name="SDA" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="Q_NMOS_GSD">
+      <description>N-MOSFET transistor, gate/source/drain</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GSD</field>
+        <field name="Footprint">RDK_Lite:Package_TO_SOT_SMD__SOT-23</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">N-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">RDK_Lite:Resistor_SMD__R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint">RDK_Lite:Button_Switch_SMD__SW_SPST_TL3342</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="TCA9548APWR">
+      <description>Low voltage 8-channel I2C switch with reset, TSSOP-24</description>
+      <docs>http://www.ti.com/lit/ds/symlink/tca9548a.pdf</docs>
+      <footprints>
+        <fp>TSSOP*4.4x7.8mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TCA9548APWR</field>
+        <field name="Footprint">RDK_Lite:Package_SO__TSSOP-24_4.4x7.8mm_P0.65mm</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tca9548a.pdf</field>
+        <field name="Description">Low voltage 8-channel I2C switch with reset, TSSOP-24</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A0" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="~{RESET}" type="input"/>
+        <pin num="4" name="SD0" type="bidirectional"/>
+        <pin num="5" name="SC0" type="output"/>
+        <pin num="6" name="SD1" type="bidirectional"/>
+        <pin num="7" name="SC1" type="output"/>
+        <pin num="8" name="SD2" type="bidirectional"/>
+        <pin num="9" name="SC2" type="output"/>
+        <pin num="10" name="SD3" type="bidirectional"/>
+        <pin num="11" name="SC3" type="output"/>
+        <pin num="12" name="GND" type="power_in"/>
+        <pin num="13" name="SD4" type="bidirectional"/>
+        <pin num="14" name="SC4" type="output"/>
+        <pin num="15" name="SD5" type="bidirectional"/>
+        <pin num="16" name="SC5" type="output"/>
+        <pin num="17" name="SD6" type="bidirectional"/>
+        <pin num="18" name="SC6" type="output"/>
+        <pin num="19" name="SD7" type="bidirectional"/>
+        <pin num="20" name="SC7" type="output"/>
+        <pin num="21" name="A2" type="input"/>
+        <pin num="22" name="SCL" type="input"/>
+        <pin num="23" name="SDA" type="bidirectional"/>
+        <pin num="24" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="TPS56637RPAR">
+      <docs>https://www.ti.com/lit/ds/symlink/tps56637.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS56637RPAR</field>
+        <field name="Footprint">RDK_Lite:TPS56637_RPA0010A</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps56637.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="EN" type="input"/>
+        <pin num="2" name="FB" type="input"/>
+        <pin num="3" name="AGND" type="power_in"/>
+        <pin num="4" name="PG" type="open_collector"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="SW" type="power_out"/>
+        <pin num="7" name="BOOT" type="passive"/>
+        <pin num="8" name="VIN" type="power_in"/>
+        <pin num="9" name="PGND" type="power_in"/>
+        <pin num="10" name="MODE" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="USB_C_Receptacle_USB2.0_16P">
+      <description>USB 2.0-only 16P Type-C Receptacle connector</description>
+      <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
+      <footprints>
+        <fp>USB*C*Receptacle*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_Receptacle_USB2.0_16P</field>
+        <field name="Footprint">RDK_Lite:Connector_USB__USB_C_Receptacle_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet">https://www.usb.org/sites/default/files/documents/usb_type-c.zip</field>
+        <field name="Description">USB 2.0-only 16P Type-C Receptacle connector</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="D+" type="bidirectional"/>
+        <pin num="A7" name="D-" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="D+" type="bidirectional"/>
+        <pin num="B7" name="D-" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="WS2812B-V6">
+      <description>RGB LED with integrated controller</description>
+      <docs>https://datasheet.lcsc.com/datasheet/pdf/0689d8fd6dabfc7959e82552d4ffad8b.pdf</docs>
+      <footprints>
+        <fp>LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">WS2812B-V6</field>
+        <field name="Footprint">RDK_Lite:LED_SMD__LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/datasheet/pdf/0689d8fd6dabfc7959e82552d4ffad8b.pdf</field>
+        <field name="Description">RGB LED with integrated controller</field>
+        <field name="MPN">WS2812B-V6</field>
+        <field name="Nota">V6 obrigatorio; 5050. 1 VDD=3V3, 2 DOUT NC, 3 GND, 4 DIN. Sem conversor de nivel.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DOUT" type="output"/>
+        <pin num="3" name="VSS" type="power_in"/>
+        <pin num="4" name="DIN" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="RDK_Lite" part="XT30PW_M_Polarized">
+      <description>XT30PW-M: pad 2 positivo, pad 1 negativo; conforme polaridade do footprint AMASS.</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">XT30PW_M_Polarized</field>
+        <field name="Footprint">RDK_Lite:Connector_AMASS__AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">XT30PW-M: pad 2 positivo, pad 1 negativo; conforme polaridade do footprint AMASS.</field>
+      </fields>
+      <pins>
+        <pin num="1" name="-" type="passive"/>
+        <pin num="2" name="+" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="RDK_Lite">
+      <uri>/tmp/rdk-resolve-2026-10-03/libraries/RDK_Lite.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3" class="Default">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="C64" pin="1" pintype="passive"/>
+      <node ref="C66" pin="1" pintype="passive"/>
+      <node ref="C67" pin="1" pintype="passive"/>
+      <node ref="C68" pin="1" pintype="passive"/>
+      <node ref="C84" pin="1" pintype="passive"/>
+      <node ref="C85" pin="1" pintype="passive"/>
+      <node ref="C94" pin="1" pintype="passive"/>
+      <node ref="C95" pin="1" pintype="passive"/>
+      <node ref="C96" pin="1" pintype="passive"/>
+      <node ref="C97" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="J10" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J18" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J19" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J20" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J21" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J22" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J23" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J24" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J25" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J27" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J28" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R137" pin="1" pintype="passive"/>
+      <node ref="R54" pin="1" pintype="passive"/>
+      <node ref="R55" pin="1" pintype="passive"/>
+      <node ref="R94" pin="2" pintype="passive"/>
+      <node ref="R95" pin="2" pintype="passive"/>
+      <node ref="U12" pin="24" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U13" pin="12" pinfunction="CS" pintype="input"/>
+      <node ref="U13" pin="5" pinfunction="VDDIO" pintype="power_in"/>
+      <node ref="U13" pin="8" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U8" pin="2" pinfunction="VO" pintype="power_out"/>
+      <node ref="U9" pin="2" pinfunction="3V3" pintype="power_in"/>
+    </net>
+    <net code="2" name="5V_BUCK" class="Default">
+      <node ref="C54" pin="1" pintype="passive"/>
+      <node ref="C55" pin="1" pintype="passive"/>
+      <node ref="C56" pin="1" pintype="passive"/>
+      <node ref="C57" pin="1" pintype="passive"/>
+      <node ref="C58" pin="1" pintype="passive"/>
+      <node ref="C59" pin="1" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="L3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+      <node ref="R49" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="5V_SERVO" class="Default">
+      <node ref="BZ1" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="C62" pin="1" pintype="passive"/>
+      <node ref="C63" pin="1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J15" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J16" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J17" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J28" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J29" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J30" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R122" pin="1" pintype="passive"/>
+      <node ref="R136" pin="1" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="VI" pintype="power_in"/>
+    </net>
+    <net code="4" name="BTN1" class="Default">
+      <node ref="SW4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="34" pinfunction="IO41" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="BTN2" class="Default">
+      <node ref="SW5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="35" pinfunction="IO42" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="BTN3" class="Default">
+      <node ref="SW6" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="24" pinfunction="IO47" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="BTN4" class="Default">
+      <node ref="SW7" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="25" pinfunction="IO48" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="BUZZER_PWM" class="Default">
+      <node ref="R120" pin="1" pintype="passive"/>
+      <node ref="U9" pin="36" pinfunction="RXD0" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="ENC1_A" class="Default">
+      <node ref="J9" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="20" pinfunction="IO12" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="ENC1_B" class="Default">
+      <node ref="J9" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U9" pin="21" pinfunction="IO13" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="ENC2_A" class="Default">
+      <node ref="J10" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="22" pinfunction="IO14" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="ENC2_B" class="Default">
+      <node ref="J10" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U9" pin="8" pinfunction="IO15" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="ENC3_A" class="Default">
+      <node ref="J12" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="9" pinfunction="IO16" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="ENC3_B" class="Default">
+      <node ref="J12" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U9" pin="10" pinfunction="IO17" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="ENC4_A" class="Default">
+      <node ref="J13" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="11" pinfunction="IO18" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="ENC4_B" class="Default">
+      <node ref="J13" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U9" pin="23" pinfunction="IO21" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="ESP_EN" class="Default">
+      <node ref="C69" pin="1" pintype="passive"/>
+      <node ref="R54" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="~{SLEEP}" pintype="input"/>
+      <node ref="U11" pin="1" pinfunction="~{SLEEP}" pintype="input"/>
+      <node ref="U12" pin="3" pinfunction="~{RESET}" pintype="input"/>
+      <node ref="U9" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="18" name="GND" class="Default">
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C51" pin="2" pintype="passive"/>
+      <node ref="C52" pin="2" pintype="passive"/>
+      <node ref="C53" pin="2" pintype="passive"/>
+      <node ref="C54" pin="2" pintype="passive"/>
+      <node ref="C55" pin="2" pintype="passive"/>
+      <node ref="C56" pin="2" pintype="passive"/>
+      <node ref="C57" pin="2" pintype="passive"/>
+      <node ref="C58" pin="2" pintype="passive"/>
+      <node ref="C59" pin="2" pintype="passive"/>
+      <node ref="C62" pin="2" pintype="passive"/>
+      <node ref="C63" pin="2" pintype="passive"/>
+      <node ref="C64" pin="2" pintype="passive"/>
+      <node ref="C66" pin="2" pintype="passive"/>
+      <node ref="C67" pin="2" pintype="passive"/>
+      <node ref="C68" pin="2" pintype="passive"/>
+      <node ref="C69" pin="2" pintype="passive"/>
+      <node ref="C71" pin="2" pintype="passive"/>
+      <node ref="C72" pin="2" pintype="passive"/>
+      <node ref="C73" pin="2" pintype="passive"/>
+      <node ref="C74" pin="2" pintype="passive"/>
+      <node ref="C76" pin="2" pintype="passive"/>
+      <node ref="C77" pin="2" pintype="passive"/>
+      <node ref="C78" pin="2" pintype="passive"/>
+      <node ref="C79" pin="2" pintype="passive"/>
+      <node ref="C84" pin="2" pintype="passive"/>
+      <node ref="C85" pin="2" pintype="passive"/>
+      <node ref="C94" pin="2" pintype="passive"/>
+      <node ref="C95" pin="2" pintype="passive"/>
+      <node ref="C96" pin="2" pintype="passive"/>
+      <node ref="C97" pin="2" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="VSS" pintype="power_in"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="S1" pinfunction="SHIELD" pintype="passive"/>
+      <node ref="J10" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J12" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J13" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J14" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J15" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J16" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J17" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J18" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J19" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J20" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J21" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J22" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J23" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J24" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J25" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J27" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J28" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J29" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J30" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="-" pintype="passive"/>
+      <node ref="J9" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="Q10" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R119" pin="2" pintype="passive"/>
+      <node ref="R121" pin="2" pintype="passive"/>
+      <node ref="R123" pin="2" pintype="passive"/>
+      <node ref="R124" pin="2" pintype="passive"/>
+      <node ref="R126" pin="2" pintype="passive"/>
+      <node ref="R127" pin="2" pintype="passive"/>
+      <node ref="R129" pin="2" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW6" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW7" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U10" pin="13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="17" pinfunction="GND" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="AISEN" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="BISEN" pintype="passive"/>
+      <node ref="U11" pin="13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U11" pin="17" pinfunction="GND" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="AISEN" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="BISEN" pintype="passive"/>
+      <node ref="U12" pin="1" pinfunction="A0" pintype="input"/>
+      <node ref="U12" pin="12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U12" pin="2" pinfunction="A1" pintype="input"/>
+      <node ref="U12" pin="21" pinfunction="A2" pintype="input"/>
+      <node ref="U13" pin="1" pinfunction="SDO/SA0" pintype="input"/>
+      <node ref="U13" pin="2" pinfunction="SDX" pintype="input"/>
+      <node ref="U13" pin="3" pinfunction="SCX" pintype="input"/>
+      <node ref="U13" pin="6" pinfunction="GND" pintype="power_in"/>
+      <node ref="U13" pin="7" pinfunction="GND" pintype="passive"/>
+      <node ref="U7" pin="10" pinfunction="MODE" pintype="input"/>
+      <node ref="U7" pin="3" pinfunction="AGND" pintype="power_in"/>
+      <node ref="U7" pin="9" pinfunction="PGND" pintype="power_in"/>
+      <node ref="U8" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U9" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U9" pin="40" pinfunction="GND" pintype="passive"/>
+      <node ref="U9" pin="41" pinfunction="GND" pintype="passive"/>
+    </net>
+    <net code="19" name="I2C_SCL" class="Default">
+      <node ref="J27" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="R95" pin="1" pintype="passive"/>
+      <node ref="U12" pin="22" pinfunction="SCL" pintype="input"/>
+      <node ref="U13" pin="13" pinfunction="SCL" pintype="input"/>
+      <node ref="U9" pin="38" pinfunction="IO2" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="I2C_SDA" class="Default">
+      <node ref="J27" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="R94" pin="1" pintype="passive"/>
+      <node ref="U12" pin="23" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="U13" pin="14" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="U9" pin="39" pinfunction="IO1" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="M1_IN1" class="Default">
+      <node ref="U10" pin="16" pinfunction="AIN1" pintype="input"/>
+      <node ref="U9" pin="4" pinfunction="IO4" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="M1_IN2" class="Default">
+      <node ref="U10" pin="15" pinfunction="AIN2" pintype="input"/>
+      <node ref="U9" pin="5" pinfunction="IO5" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="M2_IN1" class="Default">
+      <node ref="U10" pin="9" pinfunction="BIN1" pintype="input"/>
+      <node ref="U9" pin="6" pinfunction="IO6" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="M2_IN2" class="Default">
+      <node ref="U10" pin="10" pinfunction="BIN2" pintype="input"/>
+      <node ref="U9" pin="7" pinfunction="IO7" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="M3_IN1" class="Default">
+      <node ref="U11" pin="16" pinfunction="AIN1" pintype="input"/>
+      <node ref="U9" pin="12" pinfunction="IO8" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="M3_IN2" class="Default">
+      <node ref="U11" pin="15" pinfunction="AIN2" pintype="input"/>
+      <node ref="U9" pin="17" pinfunction="IO9" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="M4_IN1" class="Default">
+      <node ref="U11" pin="9" pinfunction="BIN1" pintype="input"/>
+      <node ref="U9" pin="18" pinfunction="IO10" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="M4_IN2" class="Default">
+      <node ref="U11" pin="10" pinfunction="BIN2" pintype="input"/>
+      <node ref="U9" pin="19" pinfunction="IO11" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="Net-(BZ1--)" class="Default">
+      <node ref="BZ1" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="Q10" pin="3" pinfunction="D" pintype="passive"/>
+      <node ref="R122" pin="2" pintype="passive"/>
+    </net>
+    <net code="30" name="Net-(C50-Pad1)" class="Default">
+      <node ref="C50" pin="1" pintype="passive"/>
+      <node ref="R49" pin="2" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(D3-DIN)" class="Default">
+      <node ref="D3" pin="4" pinfunction="DIN" pintype="input"/>
+      <node ref="R118" pin="2" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R135" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R136" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R137" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(D8-K)" class="Default">
+      <node ref="D8" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="F2" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(J1-CC1)" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1" pintype="bidirectional"/>
+      <node ref="R126" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(J1-CC2)" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2" pintype="bidirectional"/>
+      <node ref="R127" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(J4-+)" class="Default">
+      <node ref="J4" pin="2" pinfunction="+" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(J9-Pin_1)" class="Default">
+      <node ref="J9" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="AOUT1" pintype="power_out"/>
+    </net>
+    <net code="40" name="Net-(J9-Pin_6)" class="Default">
+      <node ref="J9" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="AOUT2" pintype="power_out"/>
+    </net>
+    <net code="41" name="Net-(J10-Pin_1)" class="Default">
+      <node ref="J10" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U10" pin="7" pinfunction="BOUT1" pintype="power_out"/>
+    </net>
+    <net code="42" name="Net-(J10-Pin_6)" class="Default">
+      <node ref="J10" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="BOUT2" pintype="power_out"/>
+    </net>
+    <net code="43" name="Net-(J12-Pin_1)" class="Default">
+      <node ref="J12" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="AOUT1" pintype="power_out"/>
+    </net>
+    <net code="44" name="Net-(J12-Pin_6)" class="Default">
+      <node ref="J12" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="AOUT2" pintype="power_out"/>
+    </net>
+    <net code="45" name="Net-(J13-Pin_1)" class="Default">
+      <node ref="J13" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U11" pin="7" pinfunction="BOUT1" pintype="power_out"/>
+    </net>
+    <net code="46" name="Net-(J13-Pin_6)" class="Default">
+      <node ref="J13" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="BOUT2" pintype="power_out"/>
+    </net>
+    <net code="47" name="Net-(J18-Pin_3)" class="Default">
+      <node ref="J18" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="4" pinfunction="SD0" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="Net-(J18-Pin_4)" class="Default">
+      <node ref="J18" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="5" pinfunction="SC0" pintype="output"/>
+    </net>
+    <net code="49" name="Net-(J19-Pin_3)" class="Default">
+      <node ref="J19" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="6" pinfunction="SD1" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="Net-(J19-Pin_4)" class="Default">
+      <node ref="J19" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="7" pinfunction="SC1" pintype="output"/>
+    </net>
+    <net code="51" name="Net-(J20-Pin_3)" class="Default">
+      <node ref="J20" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="8" pinfunction="SD2" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="Net-(J20-Pin_4)" class="Default">
+      <node ref="J20" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="9" pinfunction="SC2" pintype="output"/>
+    </net>
+    <net code="53" name="Net-(J21-Pin_3)" class="Default">
+      <node ref="J21" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="10" pinfunction="SD3" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="Net-(J21-Pin_4)" class="Default">
+      <node ref="J21" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="11" pinfunction="SC3" pintype="output"/>
+    </net>
+    <net code="55" name="Net-(J22-Pin_3)" class="Default">
+      <node ref="J22" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="13" pinfunction="SD4" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="Net-(J22-Pin_4)" class="Default">
+      <node ref="J22" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="14" pinfunction="SC4" pintype="output"/>
+    </net>
+    <net code="57" name="Net-(J23-Pin_3)" class="Default">
+      <node ref="J23" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="15" pinfunction="SD5" pintype="bidirectional"/>
+    </net>
+    <net code="58" name="Net-(J23-Pin_4)" class="Default">
+      <node ref="J23" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="16" pinfunction="SC5" pintype="output"/>
+    </net>
+    <net code="59" name="Net-(J24-Pin_3)" class="Default">
+      <node ref="J24" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="17" pinfunction="SD6" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="Net-(J24-Pin_4)" class="Default">
+      <node ref="J24" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="18" pinfunction="SC6" pintype="output"/>
+    </net>
+    <net code="61" name="Net-(J25-Pin_3)" class="Default">
+      <node ref="J25" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U12" pin="19" pinfunction="SD7" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="Net-(J25-Pin_4)" class="Default">
+      <node ref="J25" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U12" pin="20" pinfunction="SC7" pintype="output"/>
+    </net>
+    <net code="63" name="Net-(J28-Pin_5)" class="Default">
+      <node ref="J28" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="R123" pin="1" pintype="passive"/>
+      <node ref="U9" pin="26" pinfunction="IO45" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="Net-(J28-Pin_6)" class="Default">
+      <node ref="J28" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="R124" pin="1" pintype="passive"/>
+      <node ref="U9" pin="16" pinfunction="IO46" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="Net-(Q10-G)" class="Default">
+      <node ref="Q10" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R120" pin="2" pintype="passive"/>
+      <node ref="R121" pin="1" pintype="passive"/>
+    </net>
+    <net code="66" name="Net-(U7-BOOT)" class="Default">
+      <node ref="C49" pin="1" pintype="passive"/>
+      <node ref="U7" pin="7" pinfunction="BOOT" pintype="passive"/>
+    </net>
+    <net code="67" name="Net-(U7-FB)" class="Default">
+      <node ref="C50" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="FB" pintype="input"/>
+    </net>
+    <net code="68" name="Net-(U7-SW)" class="Default">
+      <node ref="C49" pin="2" pintype="passive"/>
+      <node ref="L3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="SW" pintype="power_out"/>
+    </net>
+    <net code="69" name="Net-(U9-IO0)" class="Default">
+      <node ref="R55" pin="2" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="27" pinfunction="IO0" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="Net-(U10-VCP)" class="Default">
+      <node ref="C70" pin="1" pintype="passive"/>
+      <node ref="U10" pin="11" pinfunction="VCP" pintype="bidirectional"/>
+    </net>
+    <net code="71" name="Net-(U10-VINT)" class="Default">
+      <node ref="C71" pin="1" pintype="passive"/>
+      <node ref="U10" pin="14" pinfunction="VINT" pintype="power_in"/>
+    </net>
+    <net code="72" name="Net-(U11-VCP)" class="Default">
+      <node ref="C75" pin="1" pintype="passive"/>
+      <node ref="U11" pin="11" pinfunction="VCP" pintype="bidirectional"/>
+    </net>
+    <net code="73" name="Net-(U11-VINT)" class="Default">
+      <node ref="C76" pin="1" pintype="passive"/>
+      <node ref="U11" pin="14" pinfunction="VINT" pintype="power_in"/>
+    </net>
+    <net code="74" name="RGB_DATA" class="Default">
+      <node ref="R118" pin="1" pintype="passive"/>
+      <node ref="R119" pin="1" pintype="passive"/>
+      <node ref="U9" pin="37" pinfunction="TXD0" pintype="bidirectional"/>
+    </net>
+    <net code="75" name="SERVO1_PWM" class="Default">
+      <node ref="J14" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="28" pinfunction="IO35" pintype="bidirectional"/>
+    </net>
+    <net code="76" name="SERVO2_PWM" class="Default">
+      <node ref="J15" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="29" pinfunction="IO36" pintype="bidirectional"/>
+    </net>
+    <net code="77" name="SERVO3_PWM" class="Default">
+      <node ref="J16" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="30" pinfunction="IO37" pintype="bidirectional"/>
+    </net>
+    <net code="78" name="SERVO4_PWM" class="Default">
+      <node ref="J17" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="31" pinfunction="IO38" pintype="bidirectional"/>
+    </net>
+    <net code="79" name="SERVO5_PWM" class="Default">
+      <node ref="J29" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="32" pinfunction="IO39" pintype="bidirectional"/>
+    </net>
+    <net code="80" name="SERVO6_PWM" class="Default">
+      <node ref="J30" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U9" pin="33" pinfunction="IO40" pintype="bidirectional"/>
+    </net>
+    <net code="81" name="USB_DM" class="Default">
+      <node ref="J1" pin="A7" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="J1" pin="B7" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="U9" pin="13" pinfunction="USB_D-" pintype="bidirectional"/>
+    </net>
+    <net code="82" name="USB_DP" class="Default">
+      <node ref="J1" pin="A6" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="J1" pin="B6" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="U9" pin="14" pinfunction="USB_D+" pintype="bidirectional"/>
+    </net>
+    <net code="83" name="VBAT_ADC" class="Default">
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="R128" pin="2" pintype="passive"/>
+      <node ref="R129" pin="1" pintype="passive"/>
+      <node ref="U9" pin="15" pinfunction="IO3" pintype="bidirectional"/>
+    </net>
+    <net code="84" name="VBAT_SYSTEM" class="Default">
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="R128" pin="1" pintype="passive"/>
+      <node ref="R135" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="C" pintype="passive"/>
+      <node ref="U7" pin="8" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="85" name="VBUS_USB" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS" pintype="passive"/>
+    </net>
+    <net code="86" name="VM_MOTOR" class="Default">
+      <node ref="C70" pin="2" pintype="passive"/>
+      <node ref="C72" pin="1" pintype="passive"/>
+      <node ref="C73" pin="1" pintype="passive"/>
+      <node ref="C74" pin="1" pintype="passive"/>
+      <node ref="C75" pin="2" pintype="passive"/>
+      <node ref="C77" pin="1" pintype="passive"/>
+      <node ref="C78" pin="1" pintype="passive"/>
+      <node ref="C79" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="U10" pin="12" pinfunction="VM" pintype="power_in"/>
+      <node ref="U11" pin="12" pinfunction="VM" pintype="power_in"/>
+    </net>
+    <net code="87" name="unconnected-(D3-DOUT-Pad2)" class="Default">
+      <node ref="D3" pin="2" pinfunction="DOUT" pintype="output+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(J28-Pin_4-Pad4)" class="Default">
+      <node ref="J28" pin="4" pinfunction="Pin_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(SW1-A-Pad1)" class="Default">
+      <node ref="SW1" pin="1" pinfunction="A" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U7-EN-Pad1)" class="Default">
+      <node ref="U7" pin="1" pinfunction="EN" pintype="input+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U7-NC-Pad5)" class="Default">
+      <node ref="U7" pin="5" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U7-PG-Pad4)" class="Default">
+      <node ref="U7" pin="4" pinfunction="PG" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U10-~{FAULT}-Pad8)" class="Default">
+      <node ref="U10" pin="8" pinfunction="~{FAULT}" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U11-~{FAULT}-Pad8)" class="Default">
+      <node ref="U11" pin="8" pinfunction="~{FAULT}" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U13-INT1-Pad4)" class="Default">
+      <node ref="U13" pin="4" pinfunction="INT1" pintype="output+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U13-INT2-Pad9)" class="Default">
+      <node ref="U13" pin="9" pinfunction="INT2" pintype="output+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U13-NC-Pad10)" class="Default">
+      <node ref="U13" pin="10" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U13-NC-Pad11)" class="Default">
+      <node ref="U13" pin="11" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>
