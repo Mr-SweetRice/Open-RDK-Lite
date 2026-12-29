@@ -27,8 +27,8 @@ Atualmente, ainda não foram integrados sensores externos à plataforma. Para a 
 - VL53L0X – sensor de distância por tempo de voo (ToF);
 - VL53L1X – sensor de distância de maior alcance por tempo de voo (ToF).
 - Também está previsto o desenvolvimento de um sensor de linha próprio, com oito canais de leitura e comunicação via I²C.
+- Adicionalmente, considera-se a integração de sensores de pressão, umidade, temperatura e frequência cardíaca.
 
-Adicionalmente, considera-se a integração de sensores de pressão, umidade, temperatura e frequência cardíaca.
 3. Atuadores
 Atualmente, a plataforma dispõe de um sistema de controle completo para os seguintes motores de corrente contínua (CC) com encoder:
 - JGA25-371;
