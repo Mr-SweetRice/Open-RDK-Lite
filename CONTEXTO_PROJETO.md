@@ -71,8 +71,5 @@ Ao modificar a placa, registrar revisão, decisão e motivo; atualizar BOM/GPIO 
 
 ## Licenças
 
-- **Hardware original e documentação técnica sob `hardware/`:** [CERN-OHL-P-2.0](hardware/LICENSE), com escopo em [hardware/NOTICE](hardware/NOTICE).
-- **Software, firmware, scripts de automação/auditoria e documentação geral original:** [Apache-2.0](LICENSE).
-- **Terceiros:** licenças próprias mantidas em [NOTICE](NOTICE) e [hardware/THIRD_PARTY.md](hardware/THIRD_PARTY.md), incluindo bibliotecas KiCad, modelos StepUp e modelo USB-C Keebio.
-
-Fonte oficial da licença de hardware: [CERN Open Hardware Licence](https://cern-ohl.web.cern.ch/). Não aplicar a licença do projeto aos materiais de terceiros.
+- Hardware, software, firmware, scripts e documentação originais usam [UPL-1.0](LICENSE). Consulte [lrgrwrks.txt](lrgrwrks.txt) e a permissão adicional no [NOTICE](NOTICE).
+- Materiais de terceiros seguem os respectivos termos. Consulte [hardware/THIRD_PARTY.md](hardware/THIRD_PARTY.md) e [docs/dependency-licenses.csv](docs/dependency-licenses.csv).

@@ -2,6 +2,7 @@
 name = "open-rdk-tuner"
 version = "0.1.0"
 edition = "2021"
+license = "UPL-1.0"
 
 [dependencies]
 eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }

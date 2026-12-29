@@ -1,0 +1,9 @@
+Open-RDK Lite
+
+The Open-RDK Lite controller board and hardware assemblies described by
+the original KiCad design files in hardware/RDK_Lite, including physical
+implementations of those designs, and the Open-RDK Lite robotics system
+combining this hardware with its firmware, Hub and tuning panel.
+
+This list identifies Larger Works under UPL-1.0. It grants no rights
+in third-party materials beyond those available from their licensors.

@@ -1,17 +1,22 @@
 Open-RDK Lite — Hardware
 Copyright 2026 Henrique Scander Coelho
 
-The original hardware design sources and accompanying technical documentation
-under hardware/ are explicitly licensed under CERN-OHL-P-2.0, except for
-third-party material and software as identified in README.md and THIRD_PARTY.md.
-See LICENSE for the complete licence and warranty disclaimer.
+UPL-1.0 covers original design files, technical documentation, scripts
+and design data. Keep LICENSE and lrgrwrks.txt together when copying
+this directory. Third-party materials retain their own terms as detailed
+in THIRD_PARTY.md.
 
 Source location:
 https://github.com/Mr-SweetRice/Open-RDK-Lite/tree/main/hardware
 
-Original Python automation and audit scripts remain under the repository's
-Apache-2.0 software licence. Third-party symbols, footprints, 3D models and
-reference documents retain their respective copyright and licence notices.
+Additional permission from Henrique Scander Coelho
+
+For original Open-RDK Lite material in this revision in which Henrique
+Scander Coelho holds the relevant rights, he also permits exercise of
+the rights granted by UPL-1.0 without retaining his copyright notice,
+the permission notice or a reference to the UPL. This permission does
+not apply to third-party material or other contributors' rights. The
+UPL warranty disclaimer and limitation of liability continue to apply.
 
 Publication notice — 2026-12-28:
 Imported the existing KiCad design into hardware/RDK_Lite, included portable

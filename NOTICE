@@ -1,11 +1,27 @@
 Open-RDK Lite
 Copyright 2026 Henrique Scander Coelho
 
-The original hardware design sources and technical documentation under
-hardware/ use CERN-OHL-P-2.0. See hardware/LICENSE and hardware/NOTICE.
-Software, firmware, original automation/audit scripts and general project
-documentation remain under Apache-2.0. Hardware libraries and reference
-models retain their own terms; see hardware/THIRD_PARTY.md.
+The original hardware designs, design data, software, firmware, scripts
+and documentation are licensed under the Universal Permissive License,
+Version 1.0 (UPL-1.0). See LICENSE and lrgrwrks.txt. Earlier releases
+remain available under the licenses that accompanied them.
+
+Additional permission from Henrique Scander Coelho
+
+For original Open-RDK Lite material in this revision in which Henrique
+Scander Coelho holds the relevant rights, he also permits exercise of
+the rights granted by UPL-1.0 without retaining his copyright notice,
+the permission notice or a reference to the UPL. This permission does
+not apply to third-party material or other contributors' rights. The
+UPL warranty disclaimer and limitation of liability continue to apply.
+
+Third-party materials
+
+See hardware/THIRD_PARTY.md for hardware libraries and models and
+docs/dependency-licenses.csv for the license metadata of locked npm
+and Cargo packages. The inventory includes build and platform-specific
+packages. It does not replace notices required for a distributed build.
+The ESP-IDF framework and its components retain their upstream terms.
 
 The Lua runtime in firmware/components/lua is distributed under its own license.
 Copyright (C) 1994-2026 Lua.org, PUC-Rio.
@@ -13,7 +29,6 @@ See firmware/components/lua/doc/readme.html#license.
 
 The visual CAD assemblies include StickyMAX wheels by RoboCore Engenharia and
 an N20 gearmotor by Turnabot as dimensional references.
-The Apache 2.0 license for Open-RDK Lite covers its original code and documentation.
 Third-party CAD references remain subject to their respective terms.
 
 RoboCore StickyMAX CAD references

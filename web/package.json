@@ -2,6 +2,7 @@
   "name": "rdk-lite-hub",
   "private": true,
   "version": "1.0.0",
+  "license": "UPL-1.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",

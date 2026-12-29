@@ -1,0 +1,568 @@
+ecosystem,package,version,declared_license
+cargo,ab_glyph,0.2.32,Apache-2.0
+cargo,ab_glyph_rasterizer,0.1.10,Apache-2.0
+cargo,adler2,2.0.1,0BSD OR MIT OR Apache-2.0
+cargo,ahash,0.8.12,MIT OR Apache-2.0
+cargo,android-activity,0.6.1,MIT OR Apache-2.0
+cargo,android-properties,0.2.2,MIT
+cargo,android_system_properties,0.1.6,MIT OR Apache-2.0
+cargo,arboard,3.7.0,MIT OR Apache-2.0
+cargo,arrayvec,0.7.8,MIT OR Apache-2.0
+cargo,as-raw-xcb-connection,1.0.1,MIT OR Apache-2.0
+cargo,ash,0.38.0+1.3.281,MIT OR Apache-2.0
+cargo,atomic-waker,1.1.2,Apache-2.0 OR MIT
+cargo,autocfg,1.5.1,Apache-2.0 OR MIT
+cargo,bit-set,0.8.0,Apache-2.0 OR MIT
+cargo,bit-vec,0.8.0,Apache-2.0 OR MIT
+cargo,bitflags,1.3.2,MIT/Apache-2.0
+cargo,bitflags,2.13.2,MIT OR Apache-2.0
+cargo,block,0.1.6,MIT
+cargo,block2,0.5.1,MIT
+cargo,bumpalo,3.20.4,MIT OR Apache-2.0
+cargo,bytemuck,1.25.2,Zlib OR Apache-2.0 OR MIT
+cargo,bytemuck_derive,1.12.1,Zlib OR Apache-2.0 OR MIT
+cargo,byteorder-lite,0.1.0,Unlicense OR MIT
+cargo,bytes,1.12.2,MIT
+cargo,calloop,0.13.0,MIT
+cargo,calloop,0.14.5,MIT
+cargo,calloop-wayland-source,0.3.0,MIT
+cargo,calloop-wayland-source,0.4.1,MIT
+cargo,cc,1.11.3,MIT OR Apache-2.0
+cargo,cfg-if,1.0.5,MIT OR Apache-2.0
+cargo,cfg_aliases,0.2.2,MIT
+cargo,cgl,0.3.2,MIT / Apache-2.0
+cargo,clipboard-win,5.4.3,BSL-1.0
+cargo,codespan-reporting,0.11.1,Apache-2.0
+cargo,combine,4.6.9,MIT
+cargo,concurrent-queue,2.5.0,Apache-2.0 OR MIT
+cargo,core-foundation,0.10.1,MIT OR Apache-2.0
+cargo,core-foundation,0.9.4,MIT OR Apache-2.0
+cargo,core-foundation-sys,0.8.7,MIT OR Apache-2.0
+cargo,core-graphics,0.23.2,MIT OR Apache-2.0
+cargo,core-graphics-types,0.1.3,MIT OR Apache-2.0
+cargo,crc32fast,1.5.5,MIT OR Apache-2.0
+cargo,crossbeam-utils,0.8.23,MIT OR Apache-2.0
+cargo,crunchy,0.2.4,MIT
+cargo,cursor-icon,1.2.0,MIT OR Apache-2.0 OR Zlib
+cargo,dispatch,0.2.0,MIT
+cargo,dispatch2,0.3.1,Zlib OR Apache-2.0 OR MIT
+cargo,displaydoc,0.2.7,MIT OR Apache-2.0
+cargo,dlib,0.5.3,MIT
+cargo,document-features,0.2.12,MIT OR Apache-2.0
+cargo,downcast-rs,1.2.1,MIT/Apache-2.0
+cargo,dpi,0.1.2,Apache-2.0 AND MIT
+cargo,ecolor,0.31.1,MIT OR Apache-2.0
+cargo,eframe,0.31.1,MIT OR Apache-2.0
+cargo,egui,0.31.1,MIT OR Apache-2.0
+cargo,egui-wgpu,0.31.1,MIT OR Apache-2.0
+cargo,egui-winit,0.31.1,MIT OR Apache-2.0
+cargo,egui_glow,0.31.1,MIT OR Apache-2.0
+cargo,egui_plot,0.31.0,MIT OR Apache-2.0
+cargo,emath,0.31.1,MIT OR Apache-2.0
+cargo,epaint,0.31.1,MIT OR Apache-2.0
+cargo,epaint_default_fonts,0.31.1,(MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0
+cargo,equivalent,1.0.3,Apache-2.0 OR MIT
+cargo,errno,0.3.15,MIT OR Apache-2.0
+cargo,error-code,3.4.0,BSL-1.0
+cargo,fax,0.2.7,MIT
+cargo,fdeflate,0.3.7,MIT OR Apache-2.0
+cargo,find-msvc-tools,0.1.15,MIT OR Apache-2.0
+cargo,flate2,1.1.11,MIT OR Apache-2.0
+cargo,foldhash,0.1.5,Zlib
+cargo,foreign-types,0.5.0,MIT/Apache-2.0
+cargo,foreign-types-macros,0.2.4,MIT/Apache-2.0
+cargo,foreign-types-shared,0.3.1,MIT/Apache-2.0
+cargo,form_urlencoded,1.2.3,MIT OR Apache-2.0
+cargo,futures-core,0.3.34,MIT OR Apache-2.0
+cargo,futures-task,0.3.34,MIT OR Apache-2.0
+cargo,futures-util,0.3.34,MIT OR Apache-2.0
+cargo,gethostname,1.1.0,Apache-2.0
+cargo,getrandom,0.3.4,MIT OR Apache-2.0
+cargo,getrandom,0.4.3,MIT OR Apache-2.0
+cargo,gl_generator,0.14.0,Apache-2.0
+cargo,glow,0.16.0,MIT OR Apache-2.0 OR Zlib
+cargo,glutin,0.32.3,Apache-2.0
+cargo,glutin-winit,0.5.0,MIT
+cargo,glutin_egl_sys,0.7.1,Apache-2.0
+cargo,glutin_glx_sys,0.6.1,Apache-2.0
+cargo,glutin_wgl_sys,0.6.1,Apache-2.0
+cargo,gpu-alloc,0.6.2,MIT OR Apache-2.0
+cargo,gpu-alloc-types,0.3.1,MIT OR Apache-2.0
+cargo,gpu-descriptor,0.3.2,MIT OR Apache-2.0
+cargo,gpu-descriptor-types,0.2.0,MIT OR Apache-2.0
+cargo,half,2.7.1,MIT OR Apache-2.0
+cargo,hashbrown,0.15.5,MIT OR Apache-2.0
+cargo,hashbrown,0.17.2,MIT OR Apache-2.0
+cargo,heck,0.5.0,MIT OR Apache-2.0
+cargo,hermit-abi,0.5.3,MIT OR Apache-2.0
+cargo,hexf-parse,0.2.1,CC0-1.0
+cargo,icu_collections,2.4.0,Unicode-3.0
+cargo,icu_locale_core,2.4.0,Unicode-3.0
+cargo,icu_normalizer,2.4.0,Unicode-3.0
+cargo,icu_normalizer_data,2.4.0,Unicode-3.0
+cargo,icu_properties,2.4.0,Unicode-3.0
+cargo,icu_properties_data,2.4.0,Unicode-3.0
+cargo,icu_provider,2.4.0,Unicode-3.0
+cargo,idna,1.1.0,MIT OR Apache-2.0
+cargo,idna_adapter,1.2.2,Apache-2.0 OR MIT
+cargo,image,0.25.10,MIT OR Apache-2.0
+cargo,indexmap,2.14.2,Apache-2.0 OR MIT
+cargo,io-kit-sys,0.4.1,MIT / Apache-2.0
+cargo,jni,0.22.4,MIT OR Apache-2.0
+cargo,jni-macros,0.22.4,MIT OR Apache-2.0
+cargo,jni-sys,0.3.1,MIT OR Apache-2.0
+cargo,jni-sys,0.4.1,MIT OR Apache-2.0
+cargo,jni-sys-macros,0.4.1,MIT OR Apache-2.0
+cargo,jobserver,0.1.35,MIT OR Apache-2.0
+cargo,js-sys,0.3.107,MIT OR Apache-2.0
+cargo,khronos-egl,6.0.0,MIT/Apache-2.0
+cargo,khronos_api,3.1.0,Apache-2.0
+cargo,libc,0.2.191,MIT OR Apache-2.0
+cargo,libloading,0.8.9,ISC
+cargo,libredox,0.1.25,MIT
+cargo,libudev,0.3.0,MIT
+cargo,libudev-sys,0.1.4,MIT
+cargo,linux-raw-sys,0.12.1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,linux-raw-sys,0.4.15,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,litemap,0.8.3,Unicode-3.0
+cargo,litrs,1.0.1,MIT OR Apache-2.0
+cargo,lock_api,0.4.14,MIT OR Apache-2.0
+cargo,log,0.4.35,MIT OR Apache-2.0
+cargo,mach2,0.4.3,BSD-2-Clause OR MIT OR Apache-2.0
+cargo,malloc_buf,0.0.6,MIT
+cargo,memchr,2.7.6,Unlicense OR MIT
+cargo,memmap2,0.9.12,MIT OR Apache-2.0
+cargo,memoffset,0.9.1,MIT
+cargo,metal,0.31.0,MIT OR Apache-2.0
+cargo,miniz_oxide,0.8.9,MIT OR Zlib OR Apache-2.0
+cargo,miniz_oxide,0.9.1,MIT OR Zlib OR Apache-2.0
+cargo,moxcms,0.8.1,BSD-3-Clause OR Apache-2.0
+cargo,naga,24.0.0,MIT OR Apache-2.0
+cargo,ndk,0.9.0,MIT OR Apache-2.0
+cargo,ndk-context,0.1.1,MIT OR Apache-2.0
+cargo,ndk-sys,0.5.0+25.2.9519653,MIT OR Apache-2.0
+cargo,ndk-sys,0.6.0+11769913,MIT OR Apache-2.0
+cargo,nix,0.26.4,MIT
+cargo,nohash-hasher,0.2.0,Apache-2.0 OR MIT
+cargo,num-traits,0.2.19,MIT OR Apache-2.0
+cargo,num_enum,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0
+cargo,num_enum_derive,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0
+cargo,objc,0.2.7,MIT
+cargo,objc-sys,0.3.5,MIT
+cargo,objc2,0.5.3,MIT
+cargo,objc2,0.6.5,MIT
+cargo,objc2-app-kit,0.2.2,MIT
+cargo,objc2-app-kit,0.3.2,Zlib OR Apache-2.0 OR MIT
+cargo,objc2-cloud-kit,0.2.2,MIT
+cargo,objc2-contacts,0.2.2,MIT
+cargo,objc2-core-data,0.2.2,MIT
+cargo,objc2-core-foundation,0.3.2,Zlib OR Apache-2.0 OR MIT
+cargo,objc2-core-graphics,0.3.2,Zlib OR Apache-2.0 OR MIT
+cargo,objc2-core-image,0.2.2,MIT
+cargo,objc2-core-location,0.2.2,MIT
+cargo,objc2-encode,4.1.0,MIT
+cargo,objc2-foundation,0.2.2,MIT
+cargo,objc2-foundation,0.3.2,MIT
+cargo,objc2-io-surface,0.3.2,Zlib OR Apache-2.0 OR MIT
+cargo,objc2-link-presentation,0.2.2,MIT
+cargo,objc2-metal,0.2.2,MIT
+cargo,objc2-quartz-core,0.2.2,MIT
+cargo,objc2-symbols,0.2.2,MIT
+cargo,objc2-ui-kit,0.2.2,MIT
+cargo,objc2-uniform-type-identifiers,0.2.2,MIT
+cargo,objc2-user-notifications,0.2.2,MIT
+cargo,once_cell,1.21.4,MIT OR Apache-2.0
+cargo,orbclient,0.3.55,MIT
+cargo,ordered-float,4.6.0,MIT
+cargo,owned_ttf_parser,0.25.1,Apache-2.0
+cargo,parking_lot,0.12.5,MIT OR Apache-2.0
+cargo,parking_lot_core,0.9.12,MIT OR Apache-2.0
+cargo,paste,1.0.15,MIT OR Apache-2.0
+cargo,percent-encoding,2.3.2,MIT OR Apache-2.0
+cargo,pin-project,1.2.0,Apache-2.0 OR MIT
+cargo,pin-project-internal,1.2.0,Apache-2.0 OR MIT
+cargo,pin-project-lite,0.2.18,Apache-2.0 OR MIT
+cargo,pkg-config,0.3.34,MIT OR Apache-2.0
+cargo,plain,0.2.3,MIT/Apache-2.0
+cargo,png,0.18.1,MIT OR Apache-2.0
+cargo,polling,3.11.0,Apache-2.0 OR MIT
+cargo,potential_utf,0.1.6,Unicode-3.0
+cargo,proc-macro-crate,3.5.0,MIT OR Apache-2.0
+cargo,proc-macro2,1.0.107,MIT OR Apache-2.0
+cargo,profiling,1.0.18,MIT OR Apache-2.0
+cargo,pxfm,0.1.30,BSD-3-Clause OR Apache-2.0
+cargo,quick-error,2.0.1,MIT/Apache-2.0
+cargo,quick-xml,0.41.0,MIT
+cargo,quote,1.0.47,MIT OR Apache-2.0
+cargo,r-efi,5.3.0,MIT OR Apache-2.0 OR LGPL-2.1-or-later
+cargo,r-efi,6.0.0,MIT OR Apache-2.0 OR LGPL-2.1-or-later
+cargo,raw-window-handle,0.6.2,MIT OR Apache-2.0 OR Zlib
+cargo,redox_syscall,0.4.1,MIT
+cargo,redox_syscall,0.5.18,MIT
+cargo,redox_syscall,0.9.5,MIT
+cargo,renderdoc-sys,1.1.0,MIT OR Apache-2.0
+cargo,rustc-hash,1.1.0,Apache-2.0/MIT
+cargo,rustc-hash,2.1.3,Apache-2.0 OR MIT
+cargo,rustc_version,0.4.1,MIT OR Apache-2.0
+cargo,rustix,0.38.44,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,rustix,1.1.6,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,rustversion,1.0.23,MIT OR Apache-2.0
+cargo,same-file,1.0.6,Unlicense/MIT
+cargo,scoped-tls,1.0.1,MIT/Apache-2.0
+cargo,scopeguard,1.2.0,MIT OR Apache-2.0
+cargo,semver,1.0.28,MIT OR Apache-2.0
+cargo,serde,1.0.229,MIT OR Apache-2.0
+cargo,serde_core,1.0.229,MIT OR Apache-2.0
+cargo,serde_derive,1.0.229,MIT OR Apache-2.0
+cargo,serialport,4.10.1,MPL-2.0
+cargo,shlex,2.0.1,MIT OR Apache-2.0
+cargo,simd-adler32,0.3.10,MIT
+cargo,simd_cesu8,1.2.0,Apache-2.0 OR MIT
+cargo,simdutf8,0.1.5,MIT OR Apache-2.0
+cargo,slab,0.4.12,MIT
+cargo,slotmap,1.1.1,Zlib
+cargo,smallvec,1.16.6,MIT OR Apache-2.0
+cargo,smithay-client-toolkit,0.19.2,MIT
+cargo,smithay-client-toolkit,0.20.0,MIT
+cargo,smithay-clipboard,0.7.3,MIT
+cargo,smol_str,0.2.2,MIT OR Apache-2.0
+cargo,spirv,0.3.0+sdk-1.3.268.0,Apache-2.0
+cargo,stable_deref_trait,1.2.1,MIT OR Apache-2.0
+cargo,static_assertions,1.1.0,MIT OR Apache-2.0
+cargo,strum,0.26.3,MIT
+cargo,strum_macros,0.26.4,MIT
+cargo,syn,2.0.119,MIT OR Apache-2.0
+cargo,syn,3.0.10,MIT OR Apache-2.0
+cargo,synstructure,0.14.0,MIT
+cargo,termcolor,1.4.1,Unlicense OR MIT
+cargo,thiserror,1.0.69,MIT OR Apache-2.0
+cargo,thiserror,2.0.21,MIT OR Apache-2.0
+cargo,thiserror-impl,1.0.69,MIT OR Apache-2.0
+cargo,thiserror-impl,2.0.21,MIT OR Apache-2.0
+cargo,tiff,0.11.3,MIT
+cargo,tinystr,0.8.5,Unicode-3.0
+cargo,tokio,1.54.1,MIT
+cargo,toml_datetime,1.1.3+spec-1.1.0,MIT OR Apache-2.0
+cargo,toml_edit,0.25.20+spec-1.1.0,MIT OR Apache-2.0
+cargo,toml_parser,1.1.6+spec-1.1.0,MIT OR Apache-2.0
+cargo,tracing,0.1.44,MIT
+cargo,tracing-core,0.1.36,MIT
+cargo,ttf-parser,0.25.1,MIT OR Apache-2.0
+cargo,type-map,0.5.1,MIT/Apache-2.0
+cargo,unescaper,0.1.10,MIT OR GPL-3.0-only
+cargo,unicode-ident,1.0.27,(MIT OR Apache-2.0) AND Unicode-3.0
+cargo,unicode-segmentation,1.13.3,MIT OR Apache-2.0
+cargo,unicode-width,0.1.14,MIT OR Apache-2.0
+cargo,unicode-xid,0.2.6,MIT OR Apache-2.0
+cargo,url,2.5.9,MIT OR Apache-2.0
+cargo,utf8_iter,1.1.0,Apache-2.0 OR MIT
+cargo,utf_types,1.0.0,Apache-2.0 OR MIT
+cargo,version_check,0.9.5,MIT/Apache-2.0
+cargo,walkdir,2.5.1,Unlicense/MIT
+cargo,wasip2,1.0.4+wasi-0.2.12,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,wasm-bindgen,0.2.130,MIT OR Apache-2.0
+cargo,wasm-bindgen-futures,0.4.80,MIT OR Apache-2.0
+cargo,wasm-bindgen-macro,0.2.130,MIT OR Apache-2.0
+cargo,wasm-bindgen-macro-support,0.2.130,MIT OR Apache-2.0
+cargo,wasm-bindgen-shared,0.2.130,MIT OR Apache-2.0
+cargo,wayland-backend,0.3.17,MIT
+cargo,wayland-client,0.31.15,MIT
+cargo,wayland-csd-frame,0.3.0,MIT
+cargo,wayland-cursor,0.31.14,MIT
+cargo,wayland-protocols,0.32.13,MIT
+cargo,wayland-protocols-experimental,20250721.0.1,MIT
+cargo,wayland-protocols-misc,0.3.12,MIT
+cargo,wayland-protocols-plasma,0.3.12,MIT
+cargo,wayland-protocols-wlr,0.3.12,MIT
+cargo,wayland-scanner,0.31.11,MIT
+cargo,wayland-sys,0.31.11,MIT
+cargo,web-sys,0.3.107,MIT OR Apache-2.0
+cargo,web-time,1.1.0,MIT OR Apache-2.0
+cargo,webbrowser,1.2.7,MIT OR Apache-2.0
+cargo,weezl,0.1.12,MIT OR Apache-2.0
+cargo,wgpu,24.0.5,MIT OR Apache-2.0
+cargo,wgpu-core,24.0.5,MIT OR Apache-2.0
+cargo,wgpu-hal,24.0.4,MIT OR Apache-2.0
+cargo,wgpu-types,24.0.0,MIT OR Apache-2.0
+cargo,winapi,0.3.9,MIT/Apache-2.0
+cargo,winapi-i686-pc-windows-gnu,0.4.0,MIT/Apache-2.0
+cargo,winapi-util,0.1.11,Unlicense OR MIT
+cargo,winapi-x86_64-pc-windows-gnu,0.4.0,MIT/Apache-2.0
+cargo,windows,0.58.0,MIT OR Apache-2.0
+cargo,windows-core,0.58.0,MIT OR Apache-2.0
+cargo,windows-implement,0.58.0,MIT OR Apache-2.0
+cargo,windows-interface,0.58.0,MIT OR Apache-2.0
+cargo,windows-link,0.2.1,MIT OR Apache-2.0
+cargo,windows-result,0.2.0,MIT OR Apache-2.0
+cargo,windows-strings,0.1.0,MIT OR Apache-2.0
+cargo,windows-sys,0.52.0,MIT OR Apache-2.0
+cargo,windows-sys,0.59.0,MIT OR Apache-2.0
+cargo,windows-sys,0.61.2,MIT OR Apache-2.0
+cargo,windows-targets,0.52.6,MIT OR Apache-2.0
+cargo,windows_aarch64_gnullvm,0.52.6,MIT OR Apache-2.0
+cargo,windows_aarch64_msvc,0.52.6,MIT OR Apache-2.0
+cargo,windows_i686_gnu,0.52.6,MIT OR Apache-2.0
+cargo,windows_i686_gnullvm,0.52.6,MIT OR Apache-2.0
+cargo,windows_i686_msvc,0.52.6,MIT OR Apache-2.0
+cargo,windows_x86_64_gnu,0.52.6,MIT OR Apache-2.0
+cargo,windows_x86_64_gnullvm,0.52.6,MIT OR Apache-2.0
+cargo,windows_x86_64_msvc,0.52.6,MIT OR Apache-2.0
+cargo,winit,0.30.13,Apache-2.0
+cargo,winnow,1.0.5,MIT
+cargo,wit-bindgen,0.57.1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+cargo,writeable,0.6.4,Unicode-3.0
+cargo,x11-dl,2.21.0,MIT
+cargo,x11rb,0.13.2,MIT OR Apache-2.0
+cargo,x11rb-protocol,0.13.2,MIT OR Apache-2.0
+cargo,xcursor,0.3.11,MIT
+cargo,xkbcommon-dl,0.4.2,MIT
+cargo,xkeysym,0.2.1,MIT OR Apache-2.0 OR Zlib
+cargo,xml-rs,0.8.29,MIT
+cargo,yoke,0.8.4,Unicode-3.0
+cargo,yoke-derive,0.8.4,Unicode-3.0
+cargo,zerocopy,0.8.64,BSD-2-Clause OR Apache-2.0 OR MIT
+cargo,zerocopy-derive,0.8.64,BSD-2-Clause OR Apache-2.0 OR MIT
+cargo,zerofrom,0.1.8,Unicode-3.0
+cargo,zerofrom-derive,0.1.8,Unicode-3.0
+cargo,zerotrie,0.2.5,Unicode-3.0
+cargo,zerovec,0.11.9,Unicode-3.0
+cargo,zerovec-derive,0.11.7,Unicode-3.0
+cargo,zlib-rs,0.6.8,Zlib
+cargo,zune-core,0.5.3,MIT OR Apache-2.0 OR Zlib
+cargo,zune-jpeg,0.5.15,MIT OR Apache-2.0 OR Zlib
+npm,@asamuzakjp/css-color,3.2.0,MIT
+npm,@csstools/color-helpers,5.1.0,MIT-0
+npm,@csstools/css-calc,2.1.4,MIT
+npm,@csstools/css-color-parser,3.1.0,MIT
+npm,@csstools/css-parser-algorithms,3.0.5,MIT
+npm,@csstools/css-tokenizer,3.0.4,MIT
+npm,@dimforge/rapier3d-compat,0.12.0,Apache-2.0
+npm,@emnapi/runtime,1.11.3,MIT
+npm,@esbuild/aix-ppc64,0.25.12,MIT
+npm,@esbuild/android-arm,0.25.12,MIT
+npm,@esbuild/android-arm64,0.25.12,MIT
+npm,@esbuild/android-x64,0.25.12,MIT
+npm,@esbuild/darwin-arm64,0.25.12,MIT
+npm,@esbuild/darwin-x64,0.25.12,MIT
+npm,@esbuild/freebsd-arm64,0.25.12,MIT
+npm,@esbuild/freebsd-x64,0.25.12,MIT
+npm,@esbuild/linux-arm,0.25.12,MIT
+npm,@esbuild/linux-arm64,0.25.12,MIT
+npm,@esbuild/linux-ia32,0.25.12,MIT
+npm,@esbuild/linux-loong64,0.25.12,MIT
+npm,@esbuild/linux-mips64el,0.25.12,MIT
+npm,@esbuild/linux-ppc64,0.25.12,MIT
+npm,@esbuild/linux-riscv64,0.25.12,MIT
+npm,@esbuild/linux-s390x,0.25.12,MIT
+npm,@esbuild/linux-x64,0.25.12,MIT
+npm,@esbuild/netbsd-arm64,0.25.12,MIT
+npm,@esbuild/netbsd-x64,0.25.12,MIT
+npm,@esbuild/openbsd-arm64,0.25.12,MIT
+npm,@esbuild/openbsd-x64,0.25.12,MIT
+npm,@esbuild/openharmony-arm64,0.25.12,MIT
+npm,@esbuild/sunos-x64,0.25.12,MIT
+npm,@esbuild/win32-arm64,0.25.12,MIT
+npm,@esbuild/win32-ia32,0.25.12,MIT
+npm,@esbuild/win32-x64,0.25.12,MIT
+npm,@fontsource/dm-sans,5.2.6,OFL-1.1
+npm,@fontsource/space-grotesk,5.2.10,OFL-1.1
+npm,@gltf-transform/core,4.5.0,MIT
+npm,@gltf-transform/extensions,4.5.0,MIT
+npm,@gltf-transform/functions,4.5.0,MIT
+npm,@img/colour,1.1.0,MIT
+npm,@img/sharp-darwin-arm64,0.35.6,Apache-2.0
+npm,@img/sharp-darwin-x64,0.35.6,Apache-2.0
+npm,@img/sharp-freebsd-wasm32,0.35.6,Apache-2.0
+npm,@img/sharp-libvips-darwin-arm64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-darwin-x64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-arm,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-arm64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-ppc64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-riscv64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-s390x,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linux-x64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linuxmusl-arm64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-libvips-linuxmusl-x64,1.3.5,LGPL-3.0-or-later
+npm,@img/sharp-linux-arm,0.35.6,Apache-2.0
+npm,@img/sharp-linux-arm64,0.35.6,Apache-2.0
+npm,@img/sharp-linux-ppc64,0.35.6,Apache-2.0
+npm,@img/sharp-linux-riscv64,0.35.6,Apache-2.0
+npm,@img/sharp-linux-s390x,0.35.6,Apache-2.0
+npm,@img/sharp-linux-x64,0.35.6,Apache-2.0
+npm,@img/sharp-linuxmusl-arm64,0.35.6,Apache-2.0
+npm,@img/sharp-linuxmusl-x64,0.35.6,Apache-2.0
+npm,@img/sharp-wasm32,0.35.6,Apache-2.0 AND LGPL-3.0-or-later AND MIT
+npm,@img/sharp-webcontainers-wasm32,0.35.6,Apache-2.0
+npm,@img/sharp-win32-arm64,0.35.6,Apache-2.0 AND LGPL-3.0-or-later
+npm,@img/sharp-win32-ia32,0.35.6,Apache-2.0 AND LGPL-3.0-or-later
+npm,@img/sharp-win32-x64,0.35.6,Apache-2.0 AND LGPL-3.0-or-later
+npm,@jridgewell/resolve-uri,3.1.2,MIT
+npm,@jridgewell/sourcemap-codec,1.6.0,MIT
+npm,@jridgewell/trace-mapping,0.3.31,MIT
+npm,@jscadui/3mf-export,0.5.0,MIT
+npm,@napi-rs/lzma-linux-x64-gnu,1.5.1,MIT
+npm,@nodable/entities,3.1.0,MIT
+npm,@playwright/test,1.58.2,Apache-2.0
+npm,@rollup/rollup-android-arm-eabi,4.63.1,MIT
+npm,@rollup/rollup-android-arm64,4.63.1,MIT
+npm,@rollup/rollup-darwin-arm64,4.63.1,MIT
+npm,@rollup/rollup-darwin-x64,4.63.1,MIT
+npm,@rollup/rollup-freebsd-arm64,4.63.1,MIT
+npm,@rollup/rollup-freebsd-x64,4.63.1,MIT
+npm,@rollup/rollup-linux-arm-gnueabihf,4.63.1,MIT
+npm,@rollup/rollup-linux-arm-musleabihf,4.63.1,MIT
+npm,@rollup/rollup-linux-arm64-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-arm64-musl,4.63.1,MIT
+npm,@rollup/rollup-linux-loong64-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-loong64-musl,4.63.1,MIT
+npm,@rollup/rollup-linux-ppc64-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-ppc64-musl,4.63.1,MIT
+npm,@rollup/rollup-linux-riscv64-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-riscv64-musl,4.63.1,MIT
+npm,@rollup/rollup-linux-s390x-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-x64-gnu,4.63.1,MIT
+npm,@rollup/rollup-linux-x64-musl,4.63.1,MIT
+npm,@rollup/rollup-openbsd-x64,4.63.1,MIT
+npm,@rollup/rollup-openharmony-arm64,4.63.1,MIT
+npm,@rollup/rollup-win32-arm64-msvc,4.63.1,MIT
+npm,@rollup/rollup-win32-ia32-msvc,4.63.1,MIT
+npm,@rollup/rollup-win32-x64-gnu,4.63.1,MIT
+npm,@rollup/rollup-win32-x64-msvc,4.63.1,MIT
+npm,@tweenjs/tween.js,23.1.3,MIT
+npm,@types/chai,5.2.3,MIT
+npm,@types/deep-eql,4.0.2,MIT
+npm,@types/estree,1.0.9,MIT
+npm,@types/ndarray,1.1.0,MIT
+npm,@types/node,22.20.2,MIT
+npm,@types/pngjs,6.0.5,MIT
+npm,@types/react,19.1.10,MIT
+npm,@types/react-dom,19.1.9,MIT
+npm,@types/stats.js,0.17.4,MIT
+npm,@types/three,0.180.0,MIT
+npm,@types/webxr,0.5.24,MIT
+npm,@vitest/expect,3.2.7,MIT
+npm,@vitest/mocker,3.2.7,MIT
+npm,@vitest/pretty-format,3.2.7,MIT
+npm,@vitest/runner,3.2.7,MIT
+npm,@vitest/snapshot,3.2.7,MIT
+npm,@vitest/spy,3.2.7,MIT
+npm,@vitest/utils,3.2.7,MIT
+npm,@webgpu/types,0.1.72,BSD-3-Clause
+npm,agent-base,7.1.4,MIT
+npm,anynum,1.0.1,MIT
+npm,assertion-error,2.0.1,MIT
+npm,blockly,12.5.1,Apache-2.0
+npm,braces,3.0.3,MIT
+npm,cac,6.7.14,MIT
+npm,chai,5.3.3,MIT
+npm,check-error,2.1.3,MIT
+npm,commander,13.1.0,MIT
+npm,convert-source-map,2.0.0,MIT
+npm,cssstyle,4.6.0,MIT
+npm,csstype,3.2.3,MIT
+npm,cwise-compiler,1.1.3,MIT
+npm,data-urls,5.0.0,MIT
+npm,debug,4.4.3,MIT
+npm,decimal.js,10.6.0,MIT
+npm,deep-eql,5.0.2,MIT
+npm,detect-libc,2.1.2,Apache-2.0
+npm,entities,6.0.1,BSD-2-Clause
+npm,es-module-lexer,1.7.0,MIT
+npm,esbuild,0.25.12,MIT
+npm,esbuild-wasm,0.27.7,MIT
+npm,estree-walker,3.0.3,MIT
+npm,expect-type,1.4.0,Apache-2.0
+npm,fast-xml-builder,1.3.2,MIT
+npm,fast-xml-parser,5.12.1,MIT
+npm,fdir,6.5.0,MIT
+npm,fflate,0.8.3,MIT
+npm,fill-range,7.1.1,MIT
+npm,fsevents,2.3.2,MIT
+npm,fsevents,2.3.3,MIT
+npm,html-encoding-sniffer,4.0.0,MIT
+npm,http-proxy-agent,7.0.2,MIT
+npm,https-proxy-agent,7.0.6,MIT
+npm,iconv-lite,0.6.3,MIT
+npm,iota-array,1.0.0,MIT
+npm,is-buffer,1.1.6,MIT
+npm,is-number,7.0.0,MIT
+npm,is-potential-custom-element-name,1.0.1,MIT
+npm,is-unsafe,2.0.3,MIT
+npm,js-tokens,9.0.1,MIT
+npm,jsdom,26.1.0,MIT
+npm,ktx-parse,1.1.0,MIT
+npm,loupe,3.2.1,MIT
+npm,lru-cache,10.4.3,ISC
+npm,lucide-react,0.468.0,ISC
+npm,magic-string,0.30.21,MIT
+npm,manifold-3d,3.5.3,Apache-2.0
+npm,meshoptimizer,0.22.0,MIT
+npm,micromatch,4.0.8,MIT
+npm,ms,2.1.3,MIT
+npm,nanoid,3.3.18,MIT
+npm,ndarray,1.1.1,MIT
+npm,ndarray-lanczos,0.3.0,MIT
+npm,ndarray-ops,1.2.2,MIT
+npm,ndarray-pixels,5.2.0,MIT
+npm,nwsapi,2.2.28,MIT
+npm,occt-import-js,0.0.23,LGPL-2.1
+npm,parse5,7.3.0,MIT
+npm,path-expression-matcher,1.6.2,MIT
+npm,pathe,2.0.3,MIT
+npm,pathval,2.0.1,MIT
+npm,picocolors,1.1.1,ISC
+npm,picomatch,2.3.2,MIT
+npm,picomatch,4.0.7,MIT
+npm,playwright,1.58.2,Apache-2.0
+npm,playwright-core,1.58.2,Apache-2.0
+npm,pngjs,7.0.0,MIT
+npm,postcss,8.5.28,MIT
+npm,prettier,3.6.2,MIT
+npm,property-graph,4.1.0,MIT
+npm,punycode,2.3.1,MIT
+npm,react,19.1.1,MIT
+npm,react-dom,19.1.1,MIT
+npm,rollup,4.63.1,MIT
+npm,rrweb-cssom,0.8.0,MIT
+npm,safer-buffer,2.1.2,MIT
+npm,saxes,6.0.0,ISC
+npm,scheduler,0.26.0,MIT
+npm,semver,7.8.6,ISC
+npm,sharp,0.35.6,Apache-2.0
+npm,siginfo,2.0.0,ISC
+npm,source-map-js,1.2.1,BSD-3-Clause
+npm,stackback,0.0.2,MIT
+npm,std-env,3.10.0,MIT
+npm,strip-literal,3.1.0,MIT
+npm,strnum,2.5.1,MIT
+npm,symbol-tree,3.2.4,MIT
+npm,three,0.180.0,MIT
+npm,tinybench,2.9.0,MIT
+npm,tinyexec,0.3.2,MIT
+npm,tinyglobby,0.2.17,MIT
+npm,tinypool,1.1.1,MIT
+npm,tinyrainbow,2.0.0,MIT
+npm,tinyspy,4.0.6,MIT
+npm,tldts,6.1.86,MIT
+npm,tldts-core,6.1.86,MIT
+npm,to-regex-range,5.0.1,MIT
+npm,tough-cookie,5.1.2,BSD-3-Clause
+npm,tr46,5.1.1,MIT
+npm,tslib,2.9.1,0BSD
+npm,typescript,5.9.2,Apache-2.0
+npm,undici-types,6.21.0,MIT
+npm,uniq,1.0.1,MIT
+npm,vite,6.4.3,MIT
+npm,vite-node,3.2.4,MIT
+npm,vite-plugin-singlefile,2.3.0,MIT
+npm,vitest,3.2.7,MIT
+npm,w3c-xmlserializer,5.0.0,MIT
+npm,webidl-conversions,7.0.0,BSD-2-Clause
+npm,whatwg-encoding,3.1.1,MIT
+npm,whatwg-mimetype,4.0.0,MIT
+npm,whatwg-url,14.2.0,MIT
+npm,why-is-node-running,2.3.0,MIT
+npm,ws,8.23.1,MIT
+npm,xml-name-validator,5.0.0,Apache-2.0
+npm,xml-naming,0.3.1,MIT
+npm,xmlchars,2.2.0,MIT

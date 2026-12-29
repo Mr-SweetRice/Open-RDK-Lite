@@ -13,7 +13,7 @@ Projeto da controladora com ESP32-S3-WROOM-1-N8R2. Abra [RDK_Lite/RDK_Lite.kicad
 | `RDK_Lite/docs/` | BOM, mapa de GPIO, requisitos, decisões de engenharia e procedência dos modelos. |
 | `RDK_Lite/verification/` | Evidências técnicas e relatórios históricos, identificados por revisão/data. |
 | `RDK_Lite/scripts/` | Ferramentas históricas de geração e auditoria; veja as limitações abaixo. |
-| [LICENSE](LICENSE) | CERN-OHL-P-2.0 para o hardware original. |
+| [LICENSE](LICENSE) | UPL-1.0 para o hardware original. |
 | [NOTICE](NOTICE) e [THIRD_PARTY.md](THIRD_PARTY.md) | Escopo da licença, atribuições e exceções de terceiros. |
 
 ## Abrir e verificar
@@ -40,6 +40,6 @@ O diretório de plotagem salvo na PCB foi convertido de um caminho absoluto da m
 
 Copyright 2026 Henrique Scander Coelho.
 
-Os arquivos originais de projeto de hardware e sua documentação técnica nesta árvore são disponibilizados sob **CERN Open Hardware Licence Version 2 — Permissive**, identificador SPDX `CERN-OHL-P-2.0`, conforme [LICENSE](LICENSE). O hardware é fornecido sem garantias, nos termos dessa licença. Fonte: <https://github.com/Mr-SweetRice/Open-RDK-Lite/tree/main/hardware>.
+A [UPL-1.0](LICENSE) cobre o projeto original da placa, os dados de projeto, os scripts e a documentação. O arquivo [lrgrwrks.txt](lrgrwrks.txt) identifica a placa e o sistema integrado. O [NOTICE](NOTICE) registra a permissão adicional do autor para dispensar atribuição de seu próprio material.
 
-Os scripts Python originais de automação e auditoria continuam sob a [Apache 2.0 do software](../LICENSE). Bibliotecas e referências de terceiros conservam seus próprios termos, descritos em [THIRD_PARTY.md](THIRD_PARTY.md); não são relicenciadas pela CERN-OHL-P. A distinção entre as variantes da licença pode ser consultada na [página oficial do CERN](https://cern-ohl.web.cern.ch/).
+Os símbolos, footprints, modelos e documentos de terceiros conservam os termos descritos em [THIRD_PARTY.md](THIRD_PARTY.md).

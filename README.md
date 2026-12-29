@@ -169,4 +169,6 @@ interrompe o movimento.
 
 ## Licença
 
-O software, firmware, scripts e a documentação geral originais usam [Apache 2.0](LICENSE). O projeto de hardware original e sua documentação técnica em `hardware/` usam [CERN-OHL-P-2.0](hardware/LICENSE). O runtime Lua, as bibliotecas KiCad e os modelos de terceiros conservam seus próprios termos. [Créditos e avisos](NOTICE) · [Licenças de terceiros do hardware](hardware/THIRD_PARTY.md)
+O hardware, o firmware, o software, os scripts e a documentação originais usam a [Universal Permissive License 1.0](LICENSE). A [lista de obras abrangidas](lrgrwrks.txt) inclui a placa física e o sistema integrado. Você pode fabricar, modificar, distribuir e vender sem publicar suas alterações. O autor também permite omitir a atribuição para o material de sua titularidade, conforme o [NOTICE](NOTICE).
+
+O Lua, as bibliotecas, as fontes e os modelos de terceiros mantêm seus próprios termos. Consulte os [avisos do hardware](hardware/THIRD_PARTY.md) e o [inventário de dependências](docs/dependency-licenses.csv).
